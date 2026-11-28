@@ -1,9 +1,9 @@
 {
- "started": "2026-11-28T07:56:59+00:00",
+ "started": "2026-11-28T20:12:18+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 21
+   "events": 35
   },
   "cems": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "gdelt": {
    "ok": true,
-   "articles": 53
+   "articles": 57
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -27,22 +27,22 @@
   },
   "rss:news.mongabay.com": {
    "ok": true,
-   "articles": 2
+   "articles": 1
   }
  },
  "news": {
-  "read": 23,
+  "read": 22,
   "per_hazard": {
    "flood": 10,
    "wildfire": 10,
-   "vegetation": 3
+   "vegetation": 2
   },
-  "events": 8,
+  "events": 6,
   "model": "qwen3:8b"
  },
- "finished": "2026-11-28T08:58:43+00:00",
- "duration_s": 3703,
- "cases": 490,
- "new": 5,
+ "finished": "2026-11-28T21:40:12+00:00",
+ "duration_s": 5273,
+ "cases": 501,
+ "new": 11,
  "ok": true
 }
