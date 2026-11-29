@@ -32561,6 +32561,95 @@
   "status": "waiting for imagery"
  },
  {
+  "id": "wi-20261129-34.05_-118.24",
+  "hazard": "wildfire",
+  "lon": -118.2427676,
+  "lat": 34.0536923,
+  "bbox": [
+   -118.6681798,
+   33.659541,
+   -118.1552983,
+   34.337306
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-11-29",
+  "event_end": "2026-11-29",
+  "place": "Los Angeles, California",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.wral.com/news/ap/86bc2-new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance/",
+    "title": "New California insurance commissioner has a bold plan for state - run wildfire insurance",
+    "outlet": "wral.com",
+    "date": "2026-11-29",
+    "quote": "two wildfires destroyed nearly 17,000 structures in and around Los Angeles, resulting in nearly $4 billion in losses",
+    "detail": "economic loss"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.turnto23.com/news/state/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
+    "title": "New CA insurance commissioner has a bold plan for state - run wildfire insurance",
+    "outlet": "turnto23.com",
+    "date": "2026-11-29",
+    "quote": "two wildfires destroyed nearly 17,000 structures in and around Los Angeles, resulting in nearly $4 billion in losses",
+    "detail": "economic loss"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.wdbo.com/news/business/new-california/M56G6SKPOE3RRAYDLJXNKGIODA/",
+    "title": "California new insurance commissioner could reshape wildfire insurance",
+    "outlet": "wdbo.com",
+    "date": "2026-11-29",
+    "quote": "In January 2025, two wildfires destroyed nearly 17,000 structures in and around Los Angeles, resulting in nearly $4 billion in losses.",
+    "detail": "destruction of structures, financial losses"
+   },
+   {
+    "kind": "news",
+    "url": "https://cedarnews.net/newstasks/1212440/wildfire-free-home-evaluations-help-glendale-residents/",
+    "title": "Free Home Evaluations Help Glendale Residents Prepare for Wildfire Season",
+    "outlet": "cedarnews.net",
+    "date": "2026-11-29",
+    "quote": "Free Home Evaluations Help Glendale Residents Prepare for Wildfire Season",
+    "detail": "Residents are being evaluated to prepare for wildfire season."
+   }
+  ],
+  "first_seen": "2026-11-29",
+  "updated": "2026-11-29",
+  "score": 0.45,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Los Angeles, California, US (2026-11-29)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -118.4054,
+      33.91804
+     ],
+     [
+      -118.08013,
+      33.91804
+     ],
+     [
+      -118.08013,
+      34.18935
+     ],
+     [
+      -118.4054,
+      34.18935
+     ],
+     [
+      -118.4054,
+      33.91804
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "wi-20261106-44.11_-71.52",
   "hazard": "wildfire",
   "lon": -71.5180323,
@@ -33954,6 +34043,130 @@
   "aoi_km2": 32.26,
   "before": "2026-09-26/2026-11-03",
   "after": "2026-11-08/2026-11-29"
+ },
+ {
+  "id": "wi-20261129--28.92_114.72",
+  "hazard": "wildfire",
+  "lon": 114.7172748,
+  "lat": -28.9199695,
+  "bbox": [
+   114.663841,
+   -28.978193,
+   114.779062,
+   -28.862171
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-11-29",
+  "event_end": "2026-11-29",
+  "place": "Greenough, City of Greater Geraldton",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.perthnow.com.au/wa/bushfires/greenough-bushfire-residents-told-to-leave-as-fire-threatens-homes-c-23228136",
+    "title": "Greenough bushfire : Residents told to leave as fire threatens homes",
+    "outlet": "perthnow.com.au",
+    "date": "2026-11-29",
+    "quote": "Residents have been urged to stay alert, have their emergency kits ready and be prepared to leave if conditions deteriorate.",
+    "detail": "threat to lives and homes"
+   }
+  ],
+  "first_seen": "2026-11-29",
+  "updated": "2026-11-29",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Greenough, City of Greater Geraldton, Australia (2026-11-29)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      114.66384,
+      -28.97819
+     ],
+     [
+      114.77906,
+      -28.97819
+     ],
+     [
+      114.77906,
+      -28.86217
+     ],
+     [
+      114.66384,
+      -28.86217
+     ],
+     [
+      114.66384,
+      -28.97819
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "wi-20261129-32.14_-94.31",
+  "hazard": "wildfire",
+  "lon": -94.3130073,
+  "lat": 32.1367712,
+  "bbox": [
+   -94.6016788,
+   31.9732481,
+   -94.0159266,
+   32.3941218
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-11-29",
+  "event_end": "2026-11-29",
+  "place": "Panola County, Texas",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.kltv.com/2026/11/29/crews-responding-wildfire-panola-county/",
+    "title": "Crews responding to wildfire in Panola County",
+    "outlet": "kltv.com",
+    "date": "2026-11-29",
+    "quote": "Fire crews contained a wildfire in Panola County",
+    "detail": "burned a little over eight acres"
+   }
+  ],
+  "first_seen": "2026-11-29",
+  "updated": "2026-11-29",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Panola County, Texas, US (2026-11-29)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -94.47214,
+      32.00112
+     ],
+     [
+      -94.15388,
+      32.00112
+     ],
+     [
+      -94.15388,
+      32.27243
+     ],
+     [
+      -94.47214,
+      32.27243
+     ],
+     [
+      -94.47214,
+      32.00112
+     ]
+    ]
+   ]
+  }
  },
  {
   "id": "wi-20261128--34.21_21.59",

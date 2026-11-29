@@ -1,9 +1,9 @@
 {
- "started": "2026-11-29T07:36:09+00:00",
+ "started": "2026-11-29T20:38:27+00:00",
  "sources": {
   "gdacs": {
    "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "URLError: <urlopen error timed out>"
   },
   "cems": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "gdelt": {
    "ok": true,
-   "articles": 58
+   "articles": 65
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -27,22 +27,22 @@
   },
   "rss:news.mongabay.com": {
    "ok": true,
-   "articles": 1
+   "articles": 0
   }
  },
  "news": {
-  "read": 21,
+  "read": 20,
   "per_hazard": {
    "flood": 10,
    "wildfire": 10,
-   "vegetation": 1
+   "vegetation": 0
   },
-  "events": 7,
+  "events": 9,
   "model": "qwen3:8b"
  },
- "finished": "2026-11-29T08:26:34+00:00",
- "duration_s": 3025,
- "cases": 487,
- "new": 4,
+ "finished": "2026-11-29T21:30:57+00:00",
+ "duration_s": 3149,
+ "cases": 490,
+ "new": 3,
  "ok": true
 }
