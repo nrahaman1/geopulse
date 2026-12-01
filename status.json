@@ -1,9 +1,9 @@
 {
- "started": "2026-11-30T08:33:39+00:00",
+ "started": "2026-12-01T02:20:29+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 31
+   "events": 26
   },
   "cems": {
    "ok": true,
@@ -19,11 +19,11 @@
   },
   "rss:wildfiretoday.com": {
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   "rss:inciweb.wildfire.gov": {
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   "rss:news.mongabay.com": {
    "ok": true,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 2,
+  "read": 1,
   "per_hazard": {
    "flood": 0,
-   "wildfire": 2,
+   "wildfire": 1,
    "vegetation": 0
   },
   "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-11-30T08:41:50+00:00",
- "duration_s": 491,
- "cases": 492,
- "new": 11,
+ "finished": "2026-12-01T02:30:56+00:00",
+ "duration_s": 627,
+ "cases": 485,
+ "new": 3,
  "ok": true
 }
