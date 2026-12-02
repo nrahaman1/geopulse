@@ -276,7 +276,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-11-18",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "Garden Route, Garden Route District Municipality (GRDM)",
   "country": "South Africa",
   "sources": [
@@ -705,94 +705,143 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261013-54.14_-115.68",
-  "hazard": "wildfire",
-  "lon": -115.6846504,
-  "lat": 54.1424574,
+  "id": "fl-20261129-34.45_35.87",
+  "hazard": "flood",
+  "lon": 35.8673,
+  "lat": 34.4459,
   "bbox": [
-   -115.72668,
-   54.1086014,
-   -115.6014209,
-   54.1660348
+   35.8629,
+   34.4425,
+   35.8706,
+   34.4491
   ],
-  "geometry_from": "news",
-  "event_start": "2026-10-13",
-  "event_end": "2026-10-15",
-  "place": "Whitecourt, Alberta",
-  "country": "Canada",
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-29",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Lebanon",
   "sources": [
    {
-    "kind": "news",
-    "url": "https://www.fairviewpost.com:443/news/local-news/council-highlights-oct-13-2026",
-    "title": "Whitecourt council asked by province to join wildfire pilot program",
-    "outlet": "fairviewpost.com",
-    "date": "2026-10-15",
-    "quote": "The Alberta government is launching the FireSmart policy pathways pilot and has asked two towns, Whitecourt and Canmore, to participate.",
-    "detail": "The Town of Whitecourt will receive a policy 'roadmap' and bylaw and policy templates, according to the presentation. The pilot would run from November 2026 to March 2027."
-   },
-   {
-    "kind": "news",
-    "url": "https://www.dailyheraldtribune.com:443/news/local-news/council-highlights-oct-13-2026",
-    "title": "Whitecourt council asked by province to join wildfire pilot program | Grande Prairie Daily Herald Tribune",
-    "outlet": "dailyheraldtribune.com",
-    "date": "2026-10-15",
-    "quote": "The Alberta government is launching the FireSmart policy pathways pilot and has asked two towns, Whitecourt and Canmore, to participate.",
-    "detail": "The Town of Whitecourt will receive a policy 'roadmap' and bylaw and policy templates, according to the presentation. The pilot would run from November 2026 to March 2027."
-   },
-   {
-    "kind": "news",
-    "url": "https://www.coldlakesun.com:443/news/local-news/council-highlights-oct-13-2026",
-    "title": "Whitecourt council asked by province to join wildfire pilot program",
-    "outlet": "coldlakesun.com",
-    "date": "2026-10-15",
-    "quote": "The Alberta government is launching the FireSmart policy pathways pilot and has asked two towns, Whitecourt and Canmore, to participate.",
-    "detail": "The Town of Whitecourt will receive a policy 'roadmap' and bylaw and policy templates, according to the presentation. The pilot would run from November 2026 to March 2027."
+    "kind": "gdacs",
+    "id": "FL1104308",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104308&episodeid=1&eventtype=FL",
+    "title": "Flood in Lebanon (Green alert)",
+    "date": "2026-11-29",
+    "detail": "Magnitude 0"
    }
   ],
-  "first_seen": "2026-10-16",
-  "updated": "2026-10-17",
-  "score": 0.45,
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
   "confidence": "medium",
-  "title": "Wildfire \u00b7 Whitecourt, Alberta, Canada (2026-10-13)",
+  "title": "Flood \u00b7 Lebanon (2026-11-29)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      35.83952,
+      34.42319
+     ],
+     [
+      35.89398,
+      34.42319
+     ],
+     [
+      35.89398,
+      34.46841
+     ],
+     [
+      35.83952,
+      34.46841
+     ],
+     [
+      35.83952,
+      34.42319
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.129,
+  "before": "2026-10-25/2026-11-24",
+  "after": "2026-11-29/2026-12-02",
+  "scenes": {
+   "s1_before": 23,
+   "s1_after": 0,
+   "s2_before": 15,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261128--21.00_123.56",
+  "hazard": "wildfire",
+  "lon": 123.5639,
+  "lat": -20.9957,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-28",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034161",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034161&episodeid=7&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-28",
+    "detail": "Green impact for forestfire in 10186 ha"
+   }
+  ],
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-11-28)",
   "task": "wildfire",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      -115.72668,
-      54.1086
+      123.49174,
+      -21.06353
      ],
      [
-      -115.60142,
-      54.1086
+      123.63606,
+      -21.06353
      ],
      [
-      -115.60142,
-      54.16603
+      123.63606,
+      -20.92787
      ],
      [
-      -115.72668,
-      54.16603
+      123.49174,
+      -20.92787
      ],
      [
-      -115.72668,
-      54.1086
+      123.49174,
+      -21.06353
      ]
     ]
    ]
   },
-  "aoi_km2": 52.302,
-  "before": "2026-09-03/2026-10-11",
-  "after": "2026-10-15/2026-10-17",
+  "aoi_km2": 225.219,
+  "before": "2026-10-19/2026-11-26",
+  "after": "2026-11-30/2026-12-02",
   "scenes": {
-   "s1_before": 8,
-   "s1_after": 1,
-   "s2_before": 20,
-   "s2_after": 0
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 1
   },
   "sensors": [
-   "s1"
+   "s2"
   ],
   "status": "ready"
  },
@@ -1018,7 +1067,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-26",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Togo, Benin, Burkina Faso",
   "sources": [
@@ -1140,6 +1189,147 @@
    "s1_after": 0,
    "s2_before": 7,
    "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261125--17.40_-66.17",
+  "hazard": "flood",
+  "lon": -66.1676,
+  "lat": -17.4012,
+  "bbox": [
+   -66.2783,
+   -17.5258,
+   -66.0702,
+   -17.2781
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-25",
+  "event_end": "2026-11-27",
+  "place": "",
+  "country": "Bolivia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104303",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104303&episodeid=2&eventtype=FL",
+    "title": "Flood in Bolivia (Green alert)",
+    "date": "2026-11-25",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-11-28",
+  "updated": "2026-11-28",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Bolivia (2026-11-25)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -66.2783,
+      -17.5258
+     ],
+     [
+      -66.0702,
+      -17.5258
+     ],
+     [
+      -66.0702,
+      -17.2781
+     ],
+     [
+      -66.2783,
+      -17.2781
+     ],
+     [
+      -66.2783,
+      -17.5258
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 607.04,
+  "before": "2026-10-21/2026-11-20",
+  "after": "2026-11-25/2026-12-02",
+  "scenes": {
+   "s1_before": 14,
+   "s1_after": 0,
+   "s2_before": 16,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261124--20.31_134.92",
+  "hazard": "wildfire",
+  "lon": 134.9197,
+  "lat": -20.3142,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-24",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034145",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034145&episodeid=10&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-24",
+    "detail": "Green impact for forestfire in 10182 ha"
+   }
+  ],
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-11-24)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      134.84786,
+      -20.38203
+     ],
+     [
+      134.99154,
+      -20.38203
+     ],
+     [
+      134.99154,
+      -20.24637
+     ],
+     [
+      134.84786,
+      -20.24637
+     ],
+     [
+      134.84786,
+      -20.38203
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.185,
+  "before": "2026-10-15/2026-11-22",
+  "after": "2026-11-26/2026-12-02",
+  "scenes": {
+   "s1_before": 4,
+   "s1_after": 0,
+   "s2_before": 14,
+   "s2_after": 2
   },
   "sensors": [
    "s2"
@@ -1424,6 +1614,79 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261122-8.53_98.86",
+  "hazard": "flood",
+  "lon": 98.8649,
+  "lat": 8.5312,
+  "bbox": [
+   98.8199,
+   8.4861,
+   98.91,
+   8.5762
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-22",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Thailand",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104297",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104297&episodeid=5&eventtype=FL",
+    "title": "Flood in Thailand (Green alert)",
+    "date": "2026-11-22",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Thailand (2026-11-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      98.8199,
+      8.4861
+     ],
+     [
+      98.91,
+      8.4861
+     ],
+     [
+      98.91,
+      8.5762
+     ],
+     [
+      98.8199,
+      8.5762
+     ],
+     [
+      98.8199,
+      8.4861
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 98.77,
+  "before": "2026-10-18/2026-11-17",
+  "after": "2026-11-22/2026-12-02",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 2,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261121--12.92_-65.23",
   "hazard": "wildfire",
   "lon": -65.2348,
@@ -1567,7 +1830,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-21",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1635,7 +1898,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-21",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -2479,7 +2742,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-17",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Brazil",
   "sources": [
@@ -2690,7 +2953,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-17",
-  "event_end": "2026-11-29",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -2744,6 +3007,75 @@
    "s1_after": 1,
    "s2_before": 10,
    "s2_after": 2
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261117--0.36_-51.65",
+  "hazard": "wildfire",
+  "lon": -51.6525,
+  "lat": -0.3553,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-17",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Brazil",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034050",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034050&episodeid=27&eventtype=WF",
+    "title": "Forest fires in Brazil (Green alert)",
+    "date": "2026-11-17",
+    "detail": "Green impact for forestfire in 10860 ha"
+   }
+  ],
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Brazil (2026-11-17)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -51.71987,
+      -0.42313
+     ],
+     [
+      -51.58513,
+      -0.42313
+     ],
+     [
+      -51.58513,
+      -0.28747
+     ],
+     [
+      -51.71987,
+      -0.28747
+     ],
+     [
+      -51.71987,
+      -0.42313
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.841,
+  "before": "2026-10-08/2026-11-15",
+  "after": "2026-11-19/2026-12-02",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 2,
+   "s2_before": 8,
+   "s2_after": 3
   },
   "sensors": [
    "s1",
@@ -3199,7 +3531,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-15",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -4438,7 +4770,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-12",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Benin, Niger, Burkina Faso",
   "sources": [
@@ -15004,7 +15336,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-10-26",
-  "event_end": "2026-11-18",
+  "event_end": "2026-11-30",
   "place": "",
   "country": "Peru",
   "sources": [
@@ -22668,74 +23000,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261010--22.57_129.28",
-  "hazard": "wildfire",
-  "lon": 129.2772,
-  "lat": -22.575,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-10",
-  "event_end": "2026-10-20",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1032848",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1032848&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-10",
-    "detail": "Green impact for forestfire in 12295 ha"
-   }
-  ],
-  "first_seen": "2026-10-17",
-  "updated": "2026-10-17",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-10)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      129.20424,
-      -22.64283
-     ],
-     [
-      129.35016,
-      -22.64283
-     ],
-     [
-      129.35016,
-      -22.50717
-     ],
-     [
-      129.20424,
-      -22.50717
-     ],
-     [
-      129.20424,
-      -22.64283
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.263,
-  "before": "2026-08-31/2026-10-08",
-  "after": "2026-10-12/2026-10-17",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 0,
-   "s2_before": 35,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261010--15.08_129.79",
   "hazard": "wildfire",
   "lon": 129.7936,
@@ -24223,83 +24487,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261003--3.54_-54.66",
-  "hazard": "wildfire",
-  "lon": -54.6576,
-  "lat": -3.5408,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-03",
-  "event_end": "2026-10-20",
-  "place": "",
-  "country": "Brazil",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1032622",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1032622&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Brazil (Green alert)",
-    "date": "2026-10-03",
-    "detail": "Green impact for forestfire in 10272 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1032760",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1032760&episodeid=18&eventtype=WF",
-    "title": "Forest fires in Brazil (Green alert)",
-    "date": "2026-10-07",
-    "detail": "Green impact for forestfire in 10447 ha"
-   }
-  ],
-  "first_seen": "2026-10-10",
-  "updated": "2026-10-17",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Brazil (2026-10-03)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -54.7251,
-      -3.60863
-     ],
-     [
-      -54.5901,
-      -3.60863
-     ],
-     [
-      -54.5901,
-      -3.47297
-     ],
-     [
-      -54.7251,
-      -3.47297
-     ],
-     [
-      -54.7251,
-      -3.60863
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.208,
-  "before": "2026-08-24/2026-10-01",
-  "after": "2026-10-05/2026-10-17",
-  "scenes": {
-   "s1_before": 7,
-   "s1_after": 2,
-   "s2_before": 10,
-   "s2_after": 3
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "fl-20261001--22.12_-43.21",
   "hazard": "flood",
   "lon": -43.2087,
@@ -24680,7 +24867,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-10-01",
-  "event_end": "2026-11-20",
+  "event_end": "2026-11-30",
   "place": "",
   "country": "Brazil",
   "sources": [
@@ -25622,6 +25809,89 @@
   },
   "sensors": [
    "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261126--28.00_153.41",
+  "hazard": "flood",
+  "lon": 153.4145987,
+  "lat": -28.0023731,
+  "bbox": [
+   153.2545987,
+   -28.1623731,
+   153.5745987,
+   -27.8423731
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-11-26",
+  "event_end": "2026-11-28",
+  "place": "Gold Coast, Queensland",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.canberratimes.com.au/story/9399821/final-spring-deluge-delivers-storms-and-flood-warnings/",
+    "title": "Final spring deluge delivers storms and flood warnings",
+    "outlet": "canberratimes.com.au",
+    "date": "2026-11-28",
+    "quote": "Flash flooding submerged cars on the final weekend of Australia's wettest spring on record for an El Ni\u00f1o year.",
+    "detail": "Traffic on major roads ground to a halt and flash flooding submerged cars on the final weekend of Australia's wettest spring on record for an El Ni\u00f1o year."
+   },
+   {
+    "kind": "news",
+    "url": "https://www.smh.com.au/national/queensland/gold-coast-flooding-man-rescued-in-scenic-rim-as-hundreds-call-for-help-amid-downpours-20261128-p61i4o.html",
+    "title": "Gold Coast flooding , man rescued in Scenic Rim as hundreds call for help amid downpours",
+    "outlet": "smh.com.au",
+    "date": "2026-11-28",
+    "quote": "flash flooding submerged cars on the Gold Coast",
+    "detail": "Traffic on the M1 ground to a halt and flash flooding submerged cars on the Gold Coast on Saturday, with plenty more to come on Sunday. Traffic between the Gold Coast and Brisbane was brought to a standstill, and swift-water rescue crews saved a man from floodwaters in the Scenic Rim, 142 kilometres"
+   }
+  ],
+  "first_seen": "2026-11-28",
+  "updated": "2026-11-29",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Flood \u00b7 Gold Coast, Queensland, Australia (2026-11-26)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      153.26199,
+      -28.13803
+     ],
+     [
+      153.56721,
+      -28.13803
+     ],
+     [
+      153.56721,
+      -27.86672
+     ],
+     [
+      153.26199,
+      -27.86672
+     ],
+     [
+      153.26199,
+      -28.13803
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 901.95,
+  "before": "2026-10-22/2026-11-21",
+  "after": "2026-11-26/2026-12-02",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 2
+  },
+  "sensors": [
    "s2"
   ],
   "status": "ready"
@@ -30586,154 +30856,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261015-41.88_-87.62",
-  "hazard": "flood",
-  "lon": -87.6244212,
-  "lat": 41.8755616,
-  "bbox": [
-   -87.9400876,
-   41.644531,
-   -87.5241243,
-   42.0230529
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-10-15",
-  "event_end": "2026-10-15",
-  "place": "Chicago, Illinois",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.manilatimes.net/2026/10/16/tmt-newswire/globenewswire/show-flooring-helps-chicago-homeowners-with-flood-damaged-flooring-replacement-following-severe-storms/2447218",
-    "title": "Show Flooring Helps Chicago Homeowners With Flood - Damaged Flooring Replacement Following Severe Storms",
-    "outlet": "manilatimes.net",
-    "date": "2026-10-16",
-    "quote": "Heavy rainfall and flooding remain concerns for Chicago-area property owners",
-    "detail": "basement flooding, water-damaged flooring, disruption of business operations, renovation expenses"
-   }
-  ],
-  "first_seen": "2026-10-17",
-  "updated": "2026-10-17",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Chicago, Illinois, United States (2026-10-15)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -87.80539,
-      41.73991
-     ],
-     [
-      -87.44346,
-      41.73991
-     ],
-     [
-      -87.44346,
-      42.01122
-     ],
-     [
-      -87.80539,
-      42.01122
-     ],
-     [
-      -87.80539,
-      41.73991
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 904.715,
-  "before": "2026-09-10/2026-10-10",
-  "after": "2026-10-15/2026-10-18",
-  "scenes": {
-   "s1_before": 5,
-   "s1_after": 1,
-   "s2_before": 3,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261015-34.22_-101.31",
-  "hazard": "flood",
-  "lon": -101.3103214,
-  "lat": 34.2247015,
-  "bbox": [
-   -101.3303214,
-   34.2047015,
-   -101.2903214,
-   34.2447015
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-10-15",
-  "event_end": "2026-10-15",
-  "place": "South Plains, Texas",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.fox4news.com/news/cold-front-triggers-widespread-flooding-tornado-across-west-texas",
-    "title": "Cold front triggers widespread flooding , tornado across West Texas",
-    "outlet": "fox4news.com",
-    "date": "2026-10-15",
-    "quote": "A strong cold front and heavy rainfall triggered flooding and road closures across the South Plains and Rolling Plains.",
-    "detail": "road closures, high-water advisories, flooded roadways, severe weather, tornadoes"
-   }
-  ],
-  "first_seen": "2026-10-17",
-  "updated": "2026-10-17",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 South Plains, Texas, United States (2026-10-15)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -101.33748,
-      34.20209
-     ],
-     [
-      -101.28316,
-      34.20209
-     ],
-     [
-      -101.28316,
-      34.24731
-     ],
-     [
-      -101.33748,
-      34.24731
-     ],
-     [
-      -101.33748,
-      34.20209
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 25.114,
-  "before": "2026-09-10/2026-10-10",
-  "after": "2026-10-15/2026-10-19",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 24,
-   "s2_after": 4
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "fl-20261014-43.21_-77.70",
   "hazard": "flood",
   "lon": -77.704665,
@@ -31046,7 +31168,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-11-23",
-  "event_end": "2026-11-29",
+  "event_end": "2026-12-01",
   "place": "Flinders Island, Tasmania",
   "country": "Australia",
   "sources": [
@@ -31139,11 +31261,80 @@
   },
   "aoi_km2": 904.413,
   "before": "2026-10-14/2026-11-21",
-  "after": "2026-11-25/2026-12-01",
+  "after": "2026-11-25/2026-12-02",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
    "s2_before": 10,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "wi-20261130--18.86_142.11",
+  "hazard": "wildfire",
+  "lon": 142.11,
+  "lat": -18.8555,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-30",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034167",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034167&episodeid=6&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-30",
+    "detail": "Green impact for forestfire in 10543 ha"
+   }
+  ],
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-11-30)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      142.03881,
+      -18.92333
+     ],
+     [
+      142.18119,
+      -18.92333
+     ],
+     [
+      142.18119,
+      -18.78767
+     ],
+     [
+      142.03881,
+      -18.78767
+     ],
+     [
+      142.03881,
+      -18.92333
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.205,
+  "before": "2026-10-21/2026-11-28",
+  "after": "2026-12-02/2026-12-02",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 15,
    "s2_after": 0
   },
   "sensors": [
@@ -31160,7 +31351,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-11-30",
+  "event_end": "2026-12-01",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -31208,11 +31399,80 @@
   },
   "aoi_km2": 225.22,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-01/2026-12-01",
+  "after": "2026-12-01/2026-12-02",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
    "s2_before": 10,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "wi-20261128--17.09_126.28",
+  "hazard": "wildfire",
+  "lon": 126.2824,
+  "lat": -17.0873,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-28",
+  "event_end": "2026-12-01",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034143",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034143&episodeid=10&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-28",
+    "detail": "Green impact for forestfire in 11877 ha"
+   }
+  ],
+  "first_seen": "2026-12-02",
+  "updated": "2026-12-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-11-28)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      126.21192,
+      -17.15513
+     ],
+     [
+      126.35288,
+      -17.15513
+     ],
+     [
+      126.35288,
+      -17.01947
+     ],
+     [
+      126.21192,
+      -17.01947
+     ],
+     [
+      126.21192,
+      -17.15513
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.538,
+  "before": "2026-10-19/2026-11-26",
+  "after": "2026-11-30/2026-12-02",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 16,
    "s2_after": 0
   },
   "sensors": [
@@ -31282,85 +31542,11 @@
   },
   "aoi_km2": 901.442,
   "before": "2026-10-23/2026-11-22",
-  "after": "2026-11-27/2026-12-01",
+  "after": "2026-11-27/2026-12-02",
   "scenes": {
    "s1_before": 8,
    "s1_after": 0,
    "s2_before": 7,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261125--17.40_-66.17",
-  "hazard": "flood",
-  "lon": -66.1676,
-  "lat": -17.4012,
-  "bbox": [
-   -66.2783,
-   -17.5258,
-   -66.0702,
-   -17.2781
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-25",
-  "event_end": "2026-11-27",
-  "place": "",
-  "country": "Bolivia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104303",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104303&episodeid=2&eventtype=FL",
-    "title": "Flood in Bolivia (Green alert)",
-    "date": "2026-11-25",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-11-28",
-  "updated": "2026-11-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Bolivia (2026-11-25)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -66.2783,
-      -17.5258
-     ],
-     [
-      -66.0702,
-      -17.5258
-     ],
-     [
-      -66.0702,
-      -17.2781
-     ],
-     [
-      -66.2783,
-      -17.2781
-     ],
-     [
-      -66.2783,
-      -17.5258
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 607.04,
-  "before": "2026-10-21/2026-11-20",
-  "after": "2026-11-25/2026-12-01",
-  "scenes": {
-   "s1_before": 14,
-   "s1_after": 0,
-   "s2_before": 16,
    "s2_after": 0
   },
   "sensors": [
@@ -31430,7 +31616,7 @@
   },
   "aoi_km2": 899.764,
   "before": "2026-10-18/2026-11-17",
-  "after": "2026-11-22/2026-12-01",
+  "after": "2026-11-22/2026-12-02",
   "scenes": {
    "s1_before": 5,
    "s1_after": 0,
@@ -31504,95 +31690,11 @@
   },
   "aoi_km2": 900.109,
   "before": "2026-10-18/2026-11-17",
-  "after": "2026-11-22/2026-12-01",
+  "after": "2026-11-22/2026-12-02",
   "scenes": {
    "s1_before": 4,
    "s1_after": 0,
    "s2_before": 1,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261126--28.00_153.41",
-  "hazard": "flood",
-  "lon": 153.4145987,
-  "lat": -28.0023731,
-  "bbox": [
-   153.2545987,
-   -28.1623731,
-   153.5745987,
-   -27.8423731
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-11-26",
-  "event_end": "2026-11-28",
-  "place": "Gold Coast, Queensland",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.canberratimes.com.au/story/9399821/final-spring-deluge-delivers-storms-and-flood-warnings/",
-    "title": "Final spring deluge delivers storms and flood warnings",
-    "outlet": "canberratimes.com.au",
-    "date": "2026-11-28",
-    "quote": "Flash flooding submerged cars on the final weekend of Australia's wettest spring on record for an El Ni\u00f1o year.",
-    "detail": "Traffic on major roads ground to a halt and flash flooding submerged cars on the final weekend of Australia's wettest spring on record for an El Ni\u00f1o year."
-   },
-   {
-    "kind": "news",
-    "url": "https://www.smh.com.au/national/queensland/gold-coast-flooding-man-rescued-in-scenic-rim-as-hundreds-call-for-help-amid-downpours-20261128-p61i4o.html",
-    "title": "Gold Coast flooding , man rescued in Scenic Rim as hundreds call for help amid downpours",
-    "outlet": "smh.com.au",
-    "date": "2026-11-28",
-    "quote": "flash flooding submerged cars on the Gold Coast",
-    "detail": "Traffic on the M1 ground to a halt and flash flooding submerged cars on the Gold Coast on Saturday, with plenty more to come on Sunday. Traffic between the Gold Coast and Brisbane was brought to a standstill, and swift-water rescue crews saved a man from floodwaters in the Scenic Rim, 142 kilometres"
-   }
-  ],
-  "first_seen": "2026-11-28",
-  "updated": "2026-11-29",
-  "score": 0.3,
-  "confidence": "low",
-  "title": "Flood \u00b7 Gold Coast, Queensland, Australia (2026-11-26)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      153.26199,
-      -28.13803
-     ],
-     [
-      153.56721,
-      -28.13803
-     ],
-     [
-      153.56721,
-      -27.86672
-     ],
-     [
-      153.26199,
-      -27.86672
-     ],
-     [
-      153.26199,
-      -28.13803
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 901.95,
-  "before": "2026-10-22/2026-11-21",
-  "after": "2026-11-26/2026-12-01",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 9,
    "s2_after": 0
   },
   "sensors": [
@@ -31663,7 +31765,7 @@
   },
   "aoi_km2": 904.503,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-28/2026-12-01",
+  "after": "2026-11-28/2026-12-02",
   "scenes": {
    "s1_before": 5,
    "s1_after": 0,
@@ -31738,7 +31840,7 @@
   },
   "aoi_km2": 28.419,
   "before": "2026-10-22/2026-11-21",
-  "after": "2026-11-26/2026-12-01",
+  "after": "2026-11-26/2026-12-02",
   "scenes": {
    "s1_before": 2,
    "s1_after": 0,
@@ -31813,7 +31915,7 @@
   },
   "aoi_km2": 904.555,
   "before": "2026-10-21/2026-11-20",
-  "after": "2026-11-25/2026-12-01",
+  "after": "2026-11-25/2026-12-02",
   "scenes": {
    "s1_before": 7,
    "s1_after": 0,
@@ -31888,7 +31990,7 @@
   },
   "aoi_km2": 160.786,
   "before": "2026-10-20/2026-11-19",
-  "after": "2026-11-24/2026-12-01",
+  "after": "2026-11-24/2026-12-02",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -31963,7 +32065,7 @@
   },
   "aoi_km2": 902.452,
   "before": "2026-10-20/2026-11-19",
-  "after": "2026-11-24/2026-12-01",
+  "after": "2026-11-24/2026-12-02",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -32038,7 +32140,7 @@
   },
   "aoi_km2": 901.687,
   "before": "2026-10-19/2026-11-18",
-  "after": "2026-11-23/2026-12-01",
+  "after": "2026-11-23/2026-12-02",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -32113,7 +32215,7 @@
   },
   "aoi_km2": 25.127,
   "before": "2026-10-19/2026-11-18",
-  "after": "2026-11-23/2026-12-01",
+  "after": "2026-11-23/2026-12-02",
   "scenes": {
    "s1_before": 2,
    "s1_after": 0,
@@ -32188,7 +32290,7 @@
   },
   "aoi_km2": 902.136,
   "before": "2026-10-17/2026-11-16",
-  "after": "2026-11-21/2026-12-01",
+  "after": "2026-11-21/2026-12-02",
   "scenes": {
    "s1_before": 2,
    "s1_after": 0,
@@ -32291,7 +32393,7 @@
   },
   "aoi_km2": 903.343,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-01/2026-12-01"
+  "after": "2026-11-30/2026-12-02"
  },
  {
   "id": "wi-20261106-44.11_-71.52",
@@ -32374,7 +32476,7 @@
   },
   "aoi_km2": 906.043,
   "before": "2026-09-27/2026-11-04",
-  "after": "2026-11-08/2026-12-01"
+  "after": "2026-11-08/2026-12-02"
  },
  {
   "id": "wi-20261129--19.26_123.84",
@@ -32433,7 +32535,7 @@
   },
   "aoi_km2": 225.212,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-01/2026-12-01"
+  "after": "2026-12-01/2026-12-02"
  },
  {
   "id": "wi-20261127-15.82_-0.17",
@@ -32492,7 +32594,7 @@
   },
   "aoi_km2": 225.574,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-29/2026-12-01"
+  "after": "2026-11-30/2026-12-02"
  },
  {
   "id": "wi-20261118--15.52_142.81",
@@ -32551,7 +32653,7 @@
   },
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
-  "after": "2026-11-26/2026-12-01"
+  "after": "2026-11-26/2026-12-02"
  },
  {
   "id": "wi-20261107--19.70_124.79",
@@ -32642,7 +32744,7 @@
   },
   "aoi_km2": 225.364,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-10/2026-12-01"
+  "after": "2026-11-10/2026-12-02"
  },
  {
   "id": "wi-20261107--20.99_123.78",
@@ -32701,7 +32803,7 @@
   },
   "aoi_km2": 225.243,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-10/2026-12-01"
+  "after": "2026-11-10/2026-12-02"
  },
  {
   "id": "wi-20261105--19.12_125.17",
@@ -32784,7 +32886,7 @@
   },
   "aoi_km2": 225.453,
   "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-09/2026-12-01"
+  "after": "2026-11-09/2026-12-02"
  },
  {
   "id": "wi-20261104--20.12_136.55",
@@ -32851,7 +32953,7 @@
   },
   "aoi_km2": 225.329,
   "before": "2026-09-25/2026-11-02",
-  "after": "2026-11-09/2026-12-01"
+  "after": "2026-11-09/2026-12-02"
  },
  {
   "id": "wi-20261028--21.15_23.35",
@@ -32926,7 +33028,7 @@
   },
   "aoi_km2": 225.552,
   "before": "2026-09-18/2026-10-26",
-  "after": "2026-11-06/2026-12-01"
+  "after": "2026-11-06/2026-12-02"
  },
  {
   "id": "wi-20261028-31.09_-89.10",
@@ -32985,7 +33087,7 @@
   },
   "aoi_km2": 225.852,
   "before": "2026-09-18/2026-10-26",
-  "after": "2026-10-29/2026-12-01"
+  "after": "2026-10-29/2026-12-02"
  },
  {
   "id": "wi-20261027--21.07_24.03",
@@ -33068,7 +33170,7 @@
   },
   "aoi_km2": 225.745,
   "before": "2026-09-17/2026-10-25",
-  "after": "2026-11-07/2026-12-01"
+  "after": "2026-11-07/2026-12-02"
  },
  {
   "id": "wi-20261023--21.00_128.87",
@@ -33135,7 +33237,7 @@
   },
   "aoi_km2": 225.221,
   "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-29/2026-12-01"
+  "after": "2026-10-29/2026-12-02"
  },
  {
   "id": "wi-20261022-30.50_-82.86",
@@ -33194,7 +33296,7 @@
   },
   "aoi_km2": 225.783,
   "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-23/2026-12-01"
+  "after": "2026-10-23/2026-12-02"
  },
  {
   "id": "wi-20261022--19.74_26.20",
@@ -33253,7 +33355,7 @@
   },
   "aoi_km2": 225.208,
   "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-30/2026-12-01"
+  "after": "2026-10-30/2026-12-02"
  },
  {
   "id": "wi-20261022-13.80_0.14",
@@ -33320,7 +33422,7 @@
   },
   "aoi_km2": 225.547,
   "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-31/2026-12-01"
+  "after": "2026-10-31/2026-12-02"
  },
  {
   "id": "wi-20261021--20.76_136.58",
@@ -33379,7 +33481,7 @@
   },
   "aoi_km2": 225.357,
   "before": "2026-09-11/2026-10-19",
-  "after": "2026-10-23/2026-12-01"
+  "after": "2026-10-23/2026-12-02"
  },
  {
   "id": "wi-20261021--18.60_123.71",
@@ -33454,7 +33556,7 @@
   },
   "aoi_km2": 225.174,
   "before": "2026-09-11/2026-10-19",
-  "after": "2026-11-08/2026-12-01"
+  "after": "2026-11-08/2026-12-02"
  },
  {
   "id": "wi-20261020--21.61_122.34",
@@ -33513,7 +33615,7 @@
   },
   "aoi_km2": 225.267,
   "before": "2026-09-10/2026-10-18",
-  "after": "2026-10-24/2026-12-01"
+  "after": "2026-10-24/2026-12-02"
  },
  {
   "id": "wi-20261020--21.91_123.41",
@@ -33588,7 +33690,7 @@
   },
   "aoi_km2": 225.255,
   "before": "2026-09-10/2026-10-18",
-  "after": "2026-10-27/2026-12-01"
+  "after": "2026-10-27/2026-12-02"
  },
  {
   "id": "wi-20261108-47.66_-117.42",
@@ -33662,7 +33764,7 @@
   },
   "aoi_km2": 430.751,
   "before": "2026-09-29/2026-11-06",
-  "after": "2026-11-11/2026-12-01"
+  "after": "2026-11-11/2026-12-02"
  },
  {
   "id": "wi-20261105-48.01_-120.92",
@@ -33745,7 +33847,7 @@
   },
   "aoi_km2": 32.26,
   "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-08/2026-12-01"
+  "after": "2026-11-08/2026-12-02"
  },
  {
   "id": "wi-20261129--28.92_114.72",
@@ -33810,7 +33912,7 @@
   },
   "aoi_km2": 144.538,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-01/2026-12-01"
+  "after": "2026-11-30/2026-12-02"
  },
  {
   "id": "wi-20261129-32.14_-94.31",
@@ -33875,7 +33977,7 @@
   },
   "aoi_km2": 903.041,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-01/2026-12-01"
+  "after": "2026-11-30/2026-12-02"
  },
  {
   "id": "wi-20261128--34.21_21.59",
@@ -33940,7 +34042,7 @@
   },
   "aoi_km2": 65.381,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-29/2026-12-01"
+  "after": "2026-11-29/2026-12-02"
  },
  {
   "id": "wi-20261125-37.40_-8.32",
@@ -34005,7 +34107,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-10-16/2026-11-23",
-  "after": "2026-11-26/2026-12-01"
+  "after": "2026-11-26/2026-12-02"
  },
  {
   "id": "wi-20261124-38.47_-78.46",
@@ -34070,7 +34172,7 @@
   },
   "aoi_km2": 905.044,
   "before": "2026-10-15/2026-11-22",
-  "after": "2026-11-25/2026-12-01"
+  "after": "2026-11-25/2026-12-02"
  },
  {
   "id": "wi-20261121-36.50_-81.13",
@@ -34135,7 +34237,7 @@
   },
   "aoi_km2": 695.916,
   "before": "2026-10-12/2026-11-19",
-  "after": "2026-11-22/2026-12-01"
+  "after": "2026-11-22/2026-12-02"
  },
  {
   "id": "wi-20261120-36.17_-82.88",
@@ -34200,7 +34302,7 @@
   },
   "aoi_km2": 904.108,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-01"
+  "after": "2026-11-21/2026-12-02"
  },
  {
   "id": "wi-20261120--35.05_150.80",
@@ -34265,7 +34367,7 @@
   },
   "aoi_km2": 87.195,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-01"
+  "after": "2026-11-21/2026-12-02"
  },
  {
   "id": "wi-20261119-36.21_-112.06",
@@ -34339,7 +34441,7 @@
   },
   "aoi_km2": 25.105,
   "before": "2026-10-10/2026-11-17",
-  "after": "2026-11-20/2026-12-01"
+  "after": "2026-11-20/2026-12-02"
  },
  {
   "id": "wi-20261111-38.85_-94.41",
@@ -34404,7 +34506,7 @@
   },
   "aoi_km2": 25.116,
   "before": "2026-10-02/2026-11-09",
-  "after": "2026-11-12/2026-12-01"
+  "after": "2026-11-12/2026-12-02"
  },
  {
   "id": "wi-20261110-50.54_-116.01",
@@ -34469,7 +34571,7 @@
   },
   "aoi_km2": 25.184,
   "before": "2026-10-01/2026-11-08",
-  "after": "2026-11-11/2026-12-01"
+  "after": "2026-11-11/2026-12-02"
  },
  {
   "id": "wi-20261110-38.90_-77.04",
@@ -34534,7 +34636,7 @@
   },
   "aoi_km2": 414.088,
   "before": "2026-10-01/2026-11-08",
-  "after": "2026-11-11/2026-12-01"
+  "after": "2026-11-11/2026-12-02"
  },
  {
   "id": "wi-20261107-54.44_-1.89",
@@ -34599,7 +34701,7 @@
   },
   "aoi_km2": 33.026,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-08/2026-12-01"
+  "after": "2026-11-08/2026-12-02"
  },
  {
   "id": "wi-20261103--2.33_110.99",
@@ -34664,7 +34766,7 @@
   },
   "aoi_km2": 24.98,
   "before": "2026-09-24/2026-11-01",
-  "after": "2026-11-04/2026-12-01"
+  "after": "2026-11-04/2026-12-02"
  },
  {
   "id": "wi-20261102-46.82_-67.92",
@@ -34729,7 +34831,7 @@
   },
   "aoi_km2": 25.164,
   "before": "2026-09-23/2026-10-31",
-  "after": "2026-11-04/2026-12-01"
+  "after": "2026-11-04/2026-12-02"
  },
  {
   "id": "wi-20261030-37.40_-8.32",
@@ -34794,7 +34896,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-09-20/2026-10-28",
-  "after": "2026-10-31/2026-12-01"
+  "after": "2026-10-31/2026-12-02"
  },
  {
   "id": "wi-20261026-42.66_-73.32",
@@ -34859,7 +34961,7 @@
   },
   "aoi_km2": 50.297,
   "before": "2026-09-16/2026-10-24",
-  "after": "2026-10-28/2026-12-01"
+  "after": "2026-10-28/2026-12-02"
  },
  {
   "id": "wi-20261025--12.84_130.96",
@@ -34924,7 +35026,7 @@
   },
   "aoi_km2": 159.53,
   "before": "2026-09-15/2026-10-23",
-  "after": "2026-10-26/2026-12-01"
+  "after": "2026-10-26/2026-12-02"
  },
  {
   "id": "wi-20261023-42.04_-94.14",
@@ -34989,7 +35091,7 @@
   },
   "aoi_km2": 25.138,
   "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-24/2026-12-01"
+  "after": "2026-10-24/2026-12-02"
  },
  {
   "id": "wi-20261023--2.33_110.99",
@@ -35054,7 +35156,7 @@
   },
   "aoi_km2": 24.98,
   "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-24/2026-12-01"
+  "after": "2026-10-24/2026-12-02"
  },
  {
   "id": "wi-20261022--31.95_152.56",
@@ -35119,7 +35221,7 @@
   },
   "aoi_km2": 25.078,
   "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-23/2026-12-01"
+  "after": "2026-10-23/2026-12-02"
  },
  {
   "id": "wi-20261021--2.41_147.33",

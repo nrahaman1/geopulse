@@ -1,17 +1,17 @@
 {
- "started": "2026-12-01T02:20:29+00:00",
+ "started": "2026-12-02T02:48:09+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 26
+   "events": 23
   },
   "cems": {
    "ok": true,
    "events": 0
   },
   "eonet": {
-   "ok": true,
-   "events": 0
+   "ok": false,
+   "error": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "gdelt": {
    "ok": false,
@@ -19,7 +19,7 @@
   },
   "rss:wildfiretoday.com": {
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   "rss:inciweb.wildfire.gov": {
    "ok": true,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 1,
+  "read": 2,
   "per_hazard": {
    "flood": 0,
-   "wildfire": 1,
+   "wildfire": 2,
    "vegetation": 0
   },
   "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-01T02:30:56+00:00",
- "duration_s": 627,
- "cases": 485,
- "new": 3,
+ "finished": "2026-12-02T02:57:11+00:00",
+ "duration_s": 543,
+ "cases": 487,
+ "new": 7,
  "ok": true
 }
