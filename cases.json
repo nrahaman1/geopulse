@@ -12,7 +12,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-11-23",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "Flinders Island, Tasmania",
   "country": "Australia",
   "sources": [
@@ -741,6 +741,150 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261202--16.40_144.53",
+  "hazard": "wildfire",
+  "lon": 144.5272,
+  "lat": -16.3993,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-02",
+  "event_end": "2026-12-06",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034225",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034225&episodeid=4&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-02",
+    "detail": "Green impact for forestfire in 11385 ha"
+   }
+  ],
+  "first_seen": "2026-12-04",
+  "updated": "2026-12-04",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-02)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      144.45697,
+      -16.46713
+     ],
+     [
+      144.59743,
+      -16.46713
+     ],
+     [
+      144.59743,
+      -16.33147
+     ],
+     [
+      144.45697,
+      -16.33147
+     ],
+     [
+      144.45697,
+      -16.46713
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.454,
+  "before": "2026-10-23/2026-11-30",
+  "after": "2026-12-04/2026-12-06",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 30,
+   "s2_after": 3
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261201--14.70_133.59",
+  "hazard": "wildfire",
+  "lon": 133.5946,
+  "lat": -14.6984,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-01",
+  "event_end": "2026-12-06",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034198",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034198&episodeid=10&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-01",
+    "detail": "Green impact for forestfire in 11030 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034197",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034197&episodeid=17&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-01",
+    "detail": "Green impact for forestfire in 10128 ha"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-01)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      133.52495,
+      -14.76623
+     ],
+     [
+      133.66425,
+      -14.76623
+     ],
+     [
+      133.66425,
+      -14.63057
+     ],
+     [
+      133.52495,
+      -14.63057
+     ],
+     [
+      133.52495,
+      -14.76623
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.139,
+  "before": "2026-10-22/2026-11-29",
+  "after": "2026-12-03/2026-12-06",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 14,
+   "s2_after": 3
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261130--18.86_142.11",
   "hazard": "wildfire",
   "lon": 142.11,
@@ -748,7 +892,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-30",
-  "event_end": "2026-12-02",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -759,10 +903,18 @@
     "title": "Forest fires in Australia (Green alert)",
     "date": "2026-11-30",
     "detail": "Green impact for forestfire in 10543 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034236",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034236&episodeid=10&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-28",
+    "detail": "Green impact for forestfire in 11716 ha"
    }
   ],
   "first_seen": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Australia (2026-11-30)",
@@ -796,7 +948,7 @@
   },
   "aoi_km2": 225.205,
   "before": "2026-10-21/2026-11-28",
-  "after": "2026-12-02/2026-12-04",
+  "after": "2026-12-02/2026-12-06",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -1098,7 +1250,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Central African Republic, South Sudan, Sudan",
   "sources": [
@@ -1166,7 +1318,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1222,6 +1374,75 @@
    "s2_after": 6
   },
   "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261129-9.18_22.08",
+  "hazard": "wildfire",
+  "lon": 22.0818,
+  "lat": 9.1827,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-29",
+  "event_end": "2026-12-06",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034244",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034244&episodeid=4&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-11-29",
+    "detail": "Green impact for forestfire in 10300 ha"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-11-29)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      22.01355,
+      9.11487
+     ],
+     [
+      22.15005,
+      9.11487
+     ],
+     [
+      22.15005,
+      9.25053
+     ],
+     [
+      22.01355,
+      9.25053
+     ],
+     [
+      22.01355,
+      9.11487
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.989,
+  "before": "2026-10-20/2026-11-27",
+  "after": "2026-12-01/2026-12-06",
+  "scenes": {
+   "s1_before": 11,
+   "s1_after": 1,
+   "s2_before": 9,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s1",
    "s2"
   ],
   "status": "ready"
@@ -1302,7 +1523,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-28",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1313,10 +1534,18 @@
     "title": "Forest fires in Australia (Green alert)",
     "date": "2026-11-28",
     "detail": "Green impact for forestfire in 11877 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034203",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034203&episodeid=10&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-27",
+    "detail": "Green impact for forestfire in 14789 ha"
    }
   ],
   "first_seen": "2026-12-02",
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Australia (2026-11-28)",
@@ -1350,7 +1579,7 @@
   },
   "aoi_km2": 225.538,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-30/2026-12-03",
+  "after": "2026-11-30/2026-12-06",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -1438,7 +1667,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-28",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1560,6 +1789,74 @@
    "s1_after": 0,
    "s2_before": 9,
    "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261128--15.41_133.34",
+  "hazard": "wildfire",
+  "lon": 133.3423,
+  "lat": -15.4074,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-28",
+  "event_end": "2026-12-06",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034208",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034208&episodeid=13&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-28",
+    "detail": "Green impact for forestfire in 10536 ha"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-11-28)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      133.27242,
+      -15.47523
+     ],
+     [
+      133.41218,
+      -15.47523
+     ],
+     [
+      133.41218,
+      -15.33957
+     ],
+     [
+      133.27242,
+      -15.33957
+     ],
+     [
+      133.27242,
+      -15.47523
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.2,
+  "before": "2026-10-19/2026-11-26",
+  "after": "2026-11-30/2026-12-06",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 29,
+   "s2_after": 7
   },
   "sensors": [
    "s2"
@@ -1788,7 +2085,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-27",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -2287,7 +2584,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-25",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2432,7 +2729,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-24",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Ethiopia, South Sudan",
   "sources": [
@@ -2500,7 +2797,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-23",
-  "event_end": "2026-11-26",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -2511,10 +2808,18 @@
     "title": "Forest fires in Australia (Green alert)",
     "date": "2026-11-23",
     "detail": "Green impact for forestfire in 10711 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034262",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034262&episodeid=3&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-03",
+    "detail": "Green impact for forestfire in 10277 ha"
    }
   ],
   "first_seen": "2026-11-26",
-  "updated": "2026-11-26",
+  "updated": "2026-12-06",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Australia (2026-11-23)",
@@ -2548,12 +2853,12 @@
   },
   "aoi_km2": 225.601,
   "before": "2026-10-14/2026-11-21",
-  "after": "2026-11-25/2026-11-26",
+  "after": "2026-11-25/2026-12-06",
   "scenes": {
    "s1_before": 9,
    "s1_after": 0,
    "s2_before": 35,
-   "s2_after": 6
+   "s2_after": 15
   },
   "sensors": [
    "s2"
@@ -2636,7 +2941,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-23",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -2976,6 +3281,79 @@
    "s1_before": 4,
    "s1_after": 0,
    "s2_before": 1,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261122-7.54_100.00",
+  "hazard": "flood",
+  "lon": 99.9972,
+  "lat": 7.5435,
+  "bbox": [
+   99.7328,
+   7.0903,
+   100.4287,
+   7.9057
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-22",
+  "event_end": "2026-11-24",
+  "place": "",
+  "country": "Thailand",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104297",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104297&episodeid=1&eventtype=FL",
+    "title": "Flood in Thailand (Green alert)",
+    "date": "2026-11-22",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-11-23",
+  "updated": "2026-11-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Thailand (2026-11-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      99.86128,
+      7.40784
+     ],
+     [
+      100.13312,
+      7.40784
+     ],
+     [
+      100.13312,
+      7.67916
+     ],
+     [
+      99.86128,
+      7.67916
+     ],
+     [
+      99.86128,
+      7.40784
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 899.764,
+  "before": "2026-10-18/2026-11-17",
+  "after": "2026-11-22/2026-12-06",
+  "scenes": {
+   "s1_before": 5,
+   "s1_after": 0,
+   "s2_before": 2,
    "s2_after": 1
   },
   "sensors": [
@@ -4592,6 +4970,80 @@
    "s2_after": 5
   },
   "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261117-33.75_-84.39",
+  "hazard": "flood",
+  "lon": -84.3898,
+  "lat": 33.7545,
+  "bbox": [
+   -84.5509,
+   33.6479,
+   -84.2896,
+   33.8868
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-17",
+  "event_end": "2026-12-06",
+  "place": "",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104290",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104290&episodeid=8&eventtype=FL",
+    "title": "Flood in United States (Green alert)",
+    "date": "2026-11-17",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 United States (2026-11-17)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -84.5509,
+      33.6479
+     ],
+     [
+      -84.2896,
+      33.6479
+     ],
+     [
+      -84.2896,
+      33.8868
+     ],
+     [
+      -84.5509,
+      33.8868
+     ],
+     [
+      -84.5509,
+      33.6479
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 641.802,
+  "before": "2026-10-13/2026-11-12",
+  "after": "2026-11-26/2026-12-06",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 1,
+   "s2_before": 11,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1",
    "s2"
   ],
   "status": "ready"
@@ -6430,7 +6882,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-12",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "Benin, Niger, Burkina Faso",
   "sources": [
@@ -24871,6 +25323,89 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261202-34.17_-118.84",
+  "hazard": "flood",
+  "lon": -118.8375937,
+  "lat": 34.1705609,
+  "bbox": [
+   -119.0016818,
+   34.1246869,
+   -118.7765123,
+   34.2508707
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-02",
+  "event_end": "2026-12-02",
+  "place": "Thousand Oaks, California",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.breitbart.com/weather/2026/12/01/monster-storm-rocks-los-angeles-as-heavy-rain-brings-flash-floods/",
+    "title": "Monster Storm Rocks Los Angeles as Heavy Rain Brings Flash Floods",
+    "outlet": "breitbart.com",
+    "date": "2026-12-02",
+    "quote": "massive flooding in parts of Thousand Oaks, Agoura Hills, the San Fernando Valley, and Santa Clarita",
+    "detail": "rescue operations, missing person, evacuation orders, closure of theme parks"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.yahoo.com/news/weather-news/articles/storm-starts-pounding-southern-california-141113203.html",
+    "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+    "outlet": "yahoo.com",
+    "date": "2026-12-02",
+    "quote": "floodwaters and debris rushed onto roads and into a home",
+    "detail": "rescue operations, property damage, road closures, missing person"
+   }
+  ],
+  "first_seen": "2026-12-03",
+  "updated": "2026-12-03",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Flood \u00b7 Thousand Oaks, California, US (2026-12-02)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -119.00168,
+      34.12469
+     ],
+     [
+      -118.77651,
+      34.12469
+     ],
+     [
+      -118.77651,
+      34.25087
+     ],
+     [
+      -119.00168,
+      34.25087
+     ],
+     [
+      -119.00168,
+      34.12469
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 290.504,
+  "before": "2026-10-28/2026-11-27",
+  "after": "2026-12-02/2026-12-06",
+  "scenes": {
+   "s1_before": 18,
+   "s1_after": 1,
+   "s2_before": 29,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261126--28.00_153.41",
   "hazard": "flood",
   "lon": 153.4145987,
@@ -25388,6 +25923,80 @@
   "sensors": [
    "s1",
    "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261202-34.05_-118.24",
+  "hazard": "flood",
+  "lon": -118.2427676,
+  "lat": 34.0536923,
+  "bbox": [
+   -118.6681798,
+   33.659541,
+   -118.1552983,
+   34.337306
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-02",
+  "event_end": "2026-12-02",
+  "place": "Southern California, California",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://wildfiretoday.com/californias-disastrous-flooding-worsened-by-burn-scars/",
+    "title": "California\u2019s disastrous flooding worsened by burn scars",
+    "outlet": "wildfiretoday.com",
+    "date": "2026-12-02",
+    "quote": "Evacuations were ordered across Southern California on Tuesday as numerous areas across Los Angeles and San Diego experienced record-breaking rainfall.",
+    "detail": "Evacuation warnings have been issued for numerous communities, including areas where wildfires have burned over the last two years, including the Pacific Palisades and Altadena, which were burned by the Palisades and Eaton fires. AccuWeather Senior Meteorologist Chad Merrill told Wildfire Today that"
+   }
+  ],
+  "first_seen": "2026-12-03",
+  "updated": "2026-12-03",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Southern California, California, United States (2026-12-02)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -118.4054,
+      33.91804
+     ],
+     [
+      -118.08013,
+      33.91804
+     ],
+     [
+      -118.08013,
+      34.18935
+     ],
+     [
+      -118.4054,
+      34.18935
+     ],
+     [
+      -118.4054,
+      33.91804
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 903.343,
+  "before": "2026-10-28/2026-11-27",
+  "after": "2026-12-02/2026-12-06",
+  "scenes": {
+   "s1_before": 20,
+   "s1_after": 1,
+   "s2_before": 15,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
   ],
   "status": "ready"
  },
@@ -29676,75 +30285,6 @@
   "status": "waiting for imagery"
  },
  {
-  "id": "wi-20261202--16.40_144.53",
-  "hazard": "wildfire",
-  "lon": 144.5272,
-  "lat": -16.3993,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-02",
-  "event_end": "2026-12-05",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1034225",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034225&episodeid=4&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-12-02",
-    "detail": "Green impact for forestfire in 11385 ha"
-   }
-  ],
-  "first_seen": "2026-12-04",
-  "updated": "2026-12-04",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-12-02)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      144.45697,
-      -16.46713
-     ],
-     [
-      144.59743,
-      -16.46713
-     ],
-     [
-      144.59743,
-      -16.33147
-     ],
-     [
-      144.45697,
-      -16.33147
-     ],
-     [
-      144.45697,
-      -16.46713
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.454,
-  "before": "2026-10-23/2026-11-30",
-  "after": "2026-12-04/2026-12-06",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 30,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
   "id": "fl-20261130-19.21_-98.87",
   "hazard": "flood",
   "lon": -98.8657,
@@ -29893,155 +30433,71 @@
   "status": "waiting for imagery"
  },
  {
-  "id": "fl-20261122-7.54_100.00",
+  "id": "fl-20261024--2.23_113.91",
   "hazard": "flood",
-  "lon": 99.9972,
-  "lat": 7.5435,
+  "lon": 113.909,
+  "lat": -2.2333,
   "bbox": [
-   99.7328,
-   7.0903,
-   100.4287,
-   7.9057
+   113.8639,
+   -2.2783,
+   113.954,
+   -2.1882
   ],
   "geometry_from": "gdacs",
-  "event_start": "2026-11-22",
-  "event_end": "2026-11-24",
+  "event_start": "2026-10-24",
+  "event_end": "2026-12-04",
   "place": "",
-  "country": "Thailand",
+  "country": "Indonesia",
   "sources": [
    {
     "kind": "gdacs",
-    "id": "FL1104297",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104297&episodeid=1&eventtype=FL",
-    "title": "Flood in Thailand (Green alert)",
-    "date": "2026-11-22",
+    "id": "FL1104253",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=93&eventtype=FL",
+    "title": "Flood in Indonesia (Green alert)",
+    "date": "2026-10-24",
     "detail": "Magnitude 0"
    }
   ],
-  "first_seen": "2026-11-23",
-  "updated": "2026-11-23",
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
   "score": 0.35,
   "confidence": "medium",
-  "title": "Flood \u00b7 Thailand (2026-11-22)",
+  "title": "Flood \u00b7 Indonesia (2026-10-24)",
   "task": "flood",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      99.86128,
-      7.40784
+      113.8639,
+      -2.2783
      ],
      [
-      100.13312,
-      7.40784
+      113.954,
+      -2.2783
      ],
      [
-      100.13312,
-      7.67916
+      113.954,
+      -2.1882
      ],
      [
-      99.86128,
-      7.67916
+      113.8639,
+      -2.1882
      ],
      [
-      99.86128,
-      7.40784
+      113.8639,
+      -2.2783
      ]
     ]
    ]
   },
-  "aoi_km2": 899.764,
-  "before": "2026-10-18/2026-11-17",
-  "after": "2026-11-22/2026-12-06",
+  "aoi_km2": 100.03,
+  "before": "2026-09-19/2026-10-19",
+  "after": "2026-11-24/2026-12-06",
   "scenes": {
-   "s1_before": 5,
+   "s1_before": 2,
    "s1_after": 0,
-   "s2_before": 2,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261202-34.17_-118.84",
-  "hazard": "flood",
-  "lon": -118.8375937,
-  "lat": 34.1705609,
-  "bbox": [
-   -119.0016818,
-   34.1246869,
-   -118.7765123,
-   34.2508707
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-02",
-  "event_end": "2026-12-02",
-  "place": "Thousand Oaks, California",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.breitbart.com/weather/2026/12/01/monster-storm-rocks-los-angeles-as-heavy-rain-brings-flash-floods/",
-    "title": "Monster Storm Rocks Los Angeles as Heavy Rain Brings Flash Floods",
-    "outlet": "breitbart.com",
-    "date": "2026-12-02",
-    "quote": "massive flooding in parts of Thousand Oaks, Agoura Hills, the San Fernando Valley, and Santa Clarita",
-    "detail": "rescue operations, missing person, evacuation orders, closure of theme parks"
-   },
-   {
-    "kind": "news",
-    "url": "https://www.yahoo.com/news/weather-news/articles/storm-starts-pounding-southern-california-141113203.html",
-    "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
-    "outlet": "yahoo.com",
-    "date": "2026-12-02",
-    "quote": "floodwaters and debris rushed onto roads and into a home",
-    "detail": "rescue operations, property damage, road closures, missing person"
-   }
-  ],
-  "first_seen": "2026-12-03",
-  "updated": "2026-12-03",
-  "score": 0.3,
-  "confidence": "low",
-  "title": "Flood \u00b7 Thousand Oaks, California, US (2026-12-02)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -119.00168,
-      34.12469
-     ],
-     [
-      -118.77651,
-      34.12469
-     ],
-     [
-      -118.77651,
-      34.25087
-     ],
-     [
-      -119.00168,
-      34.25087
-     ],
-     [
-      -119.00168,
-      34.12469
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 290.504,
-  "before": "2026-10-28/2026-11-27",
-  "after": "2026-12-02/2026-12-06",
-  "scenes": {
-   "s1_before": 18,
-   "s1_after": 0,
-   "s2_before": 29,
+   "s2_before": 0,
    "s2_after": 0
   },
   "sensors": [
@@ -30192,81 +30648,6 @@
    "s1_before": 2,
    "s1_after": 0,
    "s2_before": 3,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261202-34.05_-118.24",
-  "hazard": "flood",
-  "lon": -118.2427676,
-  "lat": 34.0536923,
-  "bbox": [
-   -118.6681798,
-   33.659541,
-   -118.1552983,
-   34.337306
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-02",
-  "event_end": "2026-12-02",
-  "place": "Southern California, California",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://wildfiretoday.com/californias-disastrous-flooding-worsened-by-burn-scars/",
-    "title": "California\u2019s disastrous flooding worsened by burn scars",
-    "outlet": "wildfiretoday.com",
-    "date": "2026-12-02",
-    "quote": "Evacuations were ordered across Southern California on Tuesday as numerous areas across Los Angeles and San Diego experienced record-breaking rainfall.",
-    "detail": "Evacuation warnings have been issued for numerous communities, including areas where wildfires have burned over the last two years, including the Pacific Palisades and Altadena, which were burned by the Palisades and Eaton fires. AccuWeather Senior Meteorologist Chad Merrill told Wildfire Today that"
-   }
-  ],
-  "first_seen": "2026-12-03",
-  "updated": "2026-12-03",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Southern California, California, United States (2026-12-02)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -118.4054,
-      33.91804
-     ],
-     [
-      -118.08013,
-      33.91804
-     ],
-     [
-      -118.08013,
-      34.18935
-     ],
-     [
-      -118.4054,
-      34.18935
-     ],
-     [
-      -118.4054,
-      33.91804
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 903.343,
-  "before": "2026-10-28/2026-11-27",
-  "after": "2026-12-02/2026-12-06",
-  "scenes": {
-   "s1_before": 20,
-   "s1_after": 0,
-   "s2_before": 15,
    "s2_after": 0
   },
   "sensors": [
@@ -30676,6 +31057,62 @@
   "after": "2026-11-08/2026-12-06"
  },
  {
+  "id": "wi-20261205--20.73_136.41",
+  "hazard": "wildfire",
+  "lon": 136.4063,
+  "lat": -20.7262,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-05",
+  "event_end": "2026-12-06",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034265",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034265&episodeid=2&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-05",
+    "detail": "Green impact for forestfire in 10242 ha"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-05)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      136.33426,
+      -20.79403
+     ],
+     [
+      136.47834,
+      -20.79403
+     ],
+     [
+      136.47834,
+      -20.65837
+     ],
+     [
+      136.33426,
+      -20.65837
+     ],
+     [
+      136.33426,
+      -20.79403
+     ]
+    ]
+   ]
+  }
+ },
+ {
   "id": "wi-20261204-9.18_32.66",
   "hazard": "wildfire",
   "lon": 32.6639,
@@ -30683,7 +31120,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-05",
+  "event_end": "2026-12-06",
   "place": "",
   "country": "South Sudan",
   "sources": [
