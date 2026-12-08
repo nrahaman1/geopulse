@@ -1,9 +1,9 @@
 {
- "started": "2026-12-07T08:24:14+00:00",
+ "started": "2026-12-08T02:10:58+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 32
+   "events": 28
   },
   "cems": {
    "ok": true,
@@ -40,9 +40,9 @@
   "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-07T08:29:51+00:00",
- "duration_s": 337,
- "cases": 452,
- "new": 3,
+ "finished": "2026-12-08T02:20:03+00:00",
+ "duration_s": 545,
+ "cases": 437,
+ "new": 5,
  "ok": true
 }
