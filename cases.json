@@ -465,6 +465,98 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261203-30.39_-89.48",
+  "hazard": "flood",
+  "lon": -89.4782116,
+  "lat": 30.3892456,
+  "bbox": [
+   -89.6903407,
+   30.1605799,
+   -89.306135,
+   30.6482569
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-03",
+  "event_end": "2026-12-04",
+  "place": "Hancock County, Mississippi",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.wdsu.com/article/life-threatening-flash-flooding-in-hancock-county-mississippi/74606905",
+    "title": "Life - Threatening Flash Flooding in Hancock County , Mississippi",
+    "outlet": "wdsu.com",
+    "date": "2026-12-04",
+    "quote": "Life-threatening flash flooding is underway in Hancock County after an estimated 6\u20138 inches of rain fell across the area.",
+    "detail": "considerable"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.wwltv.com/article/news/local/northshore/watch-heavy-rain-brings-flooding-strands-drivers-in-slidell/289-b80b6bb0-9f94-4d45-bd83-384cb324adf8",
+    "title": "Watch : Heavy rain brings flooding , strands drivers in Slidell",
+    "outlet": "wwltv.com",
+    "date": "2026-12-04",
+    "quote": "Heavy rain moved through parts of St. Tammany Parish on Thursday, bringing major flooding to the area, making roads impassable.",
+    "detail": "Roads impassable, vehicles stalled in floodwaters, drivers stranded, barricades placed on flooded streets, Flash Flood Warning issued and expired."
+   },
+   {
+    "kind": "news",
+    "url": "https://cedarnews.net/newstasks/1233028/flash-flood-warning-slidell-eden-isle-until/",
+    "title": "Flash Flood Warning for Slidell and Eden Isle Until 8 : 45 p . m",
+    "outlet": "cedarnews.net",
+    "date": "2026-12-04",
+    "quote": "Street Flooding in Slidell and Eden Isle After Heavy",
+    "detail": "Street flooding"
+   }
+  ],
+  "first_seen": "2026-12-04",
+  "updated": "2026-12-04",
+  "score": 0.45,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Hancock County, Mississippi, US (2026-12-03)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -89.63442,
+      30.25359
+     ],
+     [
+      -89.322,
+      30.25359
+     ],
+     [
+      -89.322,
+      30.5249
+     ],
+     [
+      -89.63442,
+      30.5249
+     ],
+     [
+      -89.63442,
+      30.25359
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 903.635,
+  "before": "2026-10-29/2026-11-28",
+  "after": "2026-12-03/2026-12-08",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 5,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261105-34.89_-84.27",
   "hazard": "flood",
   "lon": -84.2715585,
@@ -748,7 +840,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Central African Republic, Sudan",
   "sources": [
@@ -759,10 +851,18 @@
     "title": "Forest fires in Central African Republic, Sudan (Green alert)",
     "date": "2026-12-04",
     "detail": "Green impact for forestfire in 15401 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034292",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=4&eventtype=WF",
+    "title": "Forest fires in Central African Republic, Sudan (Green alert)",
+    "date": "2026-12-04",
+    "detail": "Green impact for forestfire in 18941 ha"
    }
   ],
   "first_seen": "2026-12-07",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Central African Republic, Sudan (2026-12-04)",
@@ -796,7 +896,7 @@
   },
   "aoi_km2": 225.349,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-06/2026-12-07",
+  "after": "2026-12-06/2026-12-08",
   "scenes": {
    "s1_before": 6,
    "s1_after": 0,
@@ -816,7 +916,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -884,7 +984,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -941,6 +1041,74 @@
   },
   "sensors": [
    "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261204--21.12_120.69",
+  "hazard": "wildfire",
+  "lon": 120.6935,
+  "lat": -21.1246,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-04",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034288",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034288&episodeid=6&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-04",
+    "detail": "Green impact for forestfire in 10020 ha"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-04)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      120.62127,
+      -21.19243
+     ],
+     [
+      120.76573,
+      -21.19243
+     ],
+     [
+      120.76573,
+      -21.05677
+     ],
+     [
+      120.62127,
+      -21.05677
+     ],
+     [
+      120.62127,
+      -21.19243
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.547,
+  "before": "2026-10-25/2026-12-02",
+  "after": "2026-12-06/2026-12-08",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 18,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
   ],
   "status": "ready"
  },
@@ -1025,7 +1193,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-02",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1169,7 +1337,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-01",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1230,6 +1398,75 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261201-7.59_25.69",
+  "hazard": "wildfire",
+  "lon": 25.69,
+  "lat": 7.5854,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-01",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "South Sudan, Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034257",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034257&episodeid=7&eventtype=WF",
+    "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
+    "date": "2026-12-01",
+    "detail": "Green impact for forestfire in 13959 ha"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 South Sudan, Central African Republic (2026-12-01)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      25.62203,
+      7.51757
+     ],
+     [
+      25.75797,
+      7.51757
+     ],
+     [
+      25.75797,
+      7.65323
+     ],
+     [
+      25.62203,
+      7.65323
+     ],
+     [
+      25.62203,
+      7.51757
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.002,
+  "before": "2026-10-22/2026-11-29",
+  "after": "2026-12-03/2026-12-08",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 2,
+   "s2_before": 11,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261130--18.86_142.11",
   "hazard": "wildfire",
   "lon": 142.11,
@@ -1237,7 +1474,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-30",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1302,6 +1539,79 @@
   },
   "sensors": [
    "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261130-19.21_-98.87",
+  "hazard": "flood",
+  "lon": -98.8657,
+  "lat": 19.2065,
+  "bbox": [
+   -118.3651,
+   28.0,
+   -112.7527,
+   32.7187
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-30",
+  "event_end": "2026-12-02",
+  "place": "",
+  "country": "Mexico",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104313",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104313&episodeid=1&eventtype=FL",
+    "title": "Flood in Mexico (Green alert)",
+    "date": "2026-11-30",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-04",
+  "updated": "2026-12-04",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Mexico (2026-11-30)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -112.90531,
+      27.86434
+     ],
+     [
+      -112.60009,
+      27.86434
+     ],
+     [
+      -112.60009,
+      28.13566
+     ],
+     [
+      -112.90531,
+      28.13566
+     ],
+     [
+      -112.90531,
+      27.86434
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 902.627,
+  "before": "2026-10-26/2026-11-25",
+  "after": "2026-11-30/2026-12-08",
+  "scenes": {
+   "s1_before": 5,
+   "s1_after": 1,
+   "s2_before": 10,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
   ],
   "status": "ready"
  },
@@ -1595,7 +1905,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Central African Republic, South Sudan, Sudan",
   "sources": [
@@ -1800,7 +2110,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1811,6 +2121,22 @@
     "title": "Forest fires in Australia (Green alert)",
     "date": "2026-11-29",
     "detail": "Green impact for forestfire in 11135 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034162",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034162&episodeid=19&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-27",
+    "detail": "Green impact for forestfire in 20569 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034180",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034180&episodeid=19&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-30",
+    "detail": "Green impact for forestfire in 13422 ha"
    }
   ],
   "first_seen": "2026-12-08",
@@ -1853,7 +2179,75 @@
    "s1_before": 3,
    "s1_after": 0,
    "s2_before": 18,
-   "s2_after": 2
+   "s2_after": 4
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261129--19.45_142.50",
+  "hazard": "wildfire",
+  "lon": 142.5,
+  "lat": -19.4516,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-29",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034263",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034263&episodeid=9&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-11-29",
+    "detail": "Green impact for forestfire in 10188 ha"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-11-29)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      142.42855,
+      -19.51943
+     ],
+     [
+      142.57145,
+      -19.51943
+     ],
+     [
+      142.57145,
+      -19.38377
+     ],
+     [
+      142.42855,
+      -19.38377
+     ],
+     [
+      142.42855,
+      -19.51943
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.294,
+  "before": "2026-10-20/2026-11-27",
+  "after": "2026-12-01/2026-12-08",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 16,
+   "s2_after": 3
   },
   "sensors": [
    "s2"
@@ -2216,7 +2610,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-28",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -3283,7 +3677,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-23",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -4692,6 +5086,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261118-3.41_-76.58",
+  "hazard": "flood",
+  "lon": -76.5812,
+  "lat": 3.4108,
+  "bbox": [
+   -76.7069,
+   3.2734,
+   -76.0295,
+   3.5486
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-18",
+  "event_end": "2026-12-07",
+  "place": "",
+  "country": "Colombia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104294",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104294&episodeid=4&eventtype=FL",
+    "title": "Flood in Colombia (Green alert)",
+    "date": "2026-11-18",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Colombia (2026-11-18)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -76.71619,
+      3.27514
+     ],
+     [
+      -76.44621,
+      3.27514
+     ],
+     [
+      -76.44621,
+      3.54646
+     ],
+     [
+      -76.71619,
+      3.54646
+     ],
+     [
+      -76.71619,
+      3.27514
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 900.065,
+  "before": "2026-10-14/2026-11-13",
+  "after": "2026-11-27/2026-12-08",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 1,
+   "s2_before": 15,
+   "s2_after": 6
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261117--21.47_126.09",
   "hazard": "wildfire",
   "lon": 126.0892,
@@ -5530,6 +5998,79 @@
   },
   "sensors": [
    "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261117-34.80_-86.97",
+  "hazard": "flood",
+  "lon": -86.9712,
+  "lat": 34.8045,
+  "bbox": [
+   -87.0857,
+   34.6857,
+   -86.8637,
+   34.8409
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-17",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104290",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104290&episodeid=10&eventtype=FL",
+    "title": "Flood in United States (Green alert)",
+    "date": "2026-11-17",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 United States (2026-11-17)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -87.0857,
+      34.6857
+     ],
+     [
+      -86.8637,
+      34.6857
+     ],
+     [
+      -86.8637,
+      34.8409
+     ],
+     [
+      -87.0857,
+      34.8409
+     ],
+     [
+      -87.0857,
+      34.6857
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 349.647,
+  "before": "2026-10-13/2026-11-12",
+  "after": "2026-11-28/2026-12-08",
+  "scenes": {
+   "s1_before": 4,
+   "s1_after": 0,
+   "s2_before": 18,
+   "s2_after": 3
+  },
+  "sensors": [
    "s2"
   ],
   "status": "ready"
@@ -18082,7 +18623,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-10-26",
-  "event_end": "2026-12-02",
+  "event_end": "2026-12-07",
   "place": "",
   "country": "Peru",
   "sources": [
@@ -18847,6 +19388,153 @@
   },
   "sensors": [
    "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261024--2.23_113.91",
+  "hazard": "flood",
+  "lon": 113.909,
+  "lat": -2.2333,
+  "bbox": [
+   113.8639,
+   -2.2783,
+   113.954,
+   -2.1882
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-10-24",
+  "event_end": "2026-12-04",
+  "place": "",
+  "country": "Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104253",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=93&eventtype=FL",
+    "title": "Flood in Indonesia (Green alert)",
+    "date": "2026-10-24",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Indonesia (2026-10-24)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      113.8639,
+      -2.2783
+     ],
+     [
+      113.954,
+      -2.2783
+     ],
+     [
+      113.954,
+      -2.1882
+     ],
+     [
+      113.8639,
+      -2.1882
+     ],
+     [
+      113.8639,
+      -2.2783
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 100.03,
+  "before": "2026-09-19/2026-10-19",
+  "after": "2026-11-24/2026-12-08",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 1,
+   "s2_before": 0,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261024--8.79_117.15",
+  "hazard": "flood",
+  "lon": 117.1462,
+  "lat": -8.7893,
+  "bbox": [
+   115.57,
+   -9.3098,
+   119.4887,
+   -7.512
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-10-24",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104253",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=101&eventtype=FL",
+    "title": "Flood in Indonesia (Green alert)",
+    "date": "2026-10-24",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Indonesia (2026-10-24)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      117.00985,
+      -8.92496
+     ],
+     [
+      117.28255,
+      -8.92496
+     ],
+     [
+      117.28255,
+      -8.65364
+     ],
+     [
+      117.00985,
+      -8.65364
+     ],
+     [
+      117.00985,
+      -8.92496
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 899.609,
+  "before": "2026-09-19/2026-10-19",
+  "after": "2026-11-28/2026-12-08",
+  "scenes": {
+   "s1_before": 4,
+   "s1_after": 1,
+   "s2_before": 23,
+   "s2_after": 6
+  },
+  "sensors": [
+   "s1",
+   "s2"
   ],
   "status": "ready"
  },
@@ -21620,6 +22308,79 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261015-2.29_111.83",
+  "hazard": "flood",
+  "lon": 111.8312,
+  "lat": 2.2883,
+  "bbox": [
+   111.7861,
+   2.2432,
+   111.8762,
+   2.3333
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-10-15",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "Malaysia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104239",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104239&episodeid=11&eventtype=FL",
+    "title": "Flood in Malaysia (Green alert)",
+    "date": "2026-10-15",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Malaysia (2026-10-15)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      111.7861,
+      2.2432
+     ],
+     [
+      111.8762,
+      2.2432
+     ],
+     [
+      111.8762,
+      2.3333
+     ],
+     [
+      111.7861,
+      2.3333
+     ],
+     [
+      111.7861,
+      2.2432
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 99.789,
+  "before": "2026-09-10/2026-10-10",
+  "after": "2026-11-28/2026-12-08",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 1,
+   "s2_before": 0,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261014-9.78_23.81",
   "hazard": "wildfire",
   "lon": 23.814,
@@ -23156,6 +23917,79 @@
    "s1_after": 5,
    "s2_before": 10,
    "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20260915--1.49_-79.55",
+  "hazard": "flood",
+  "lon": -79.5542,
+  "lat": -1.4941,
+  "bbox": [
+   -79.8782,
+   -2.133,
+   -79.0816,
+   -0.5389
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-09-15",
+  "event_end": "2026-12-07",
+  "place": "",
+  "country": "Ecuador",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104167",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL",
+    "title": "Flood in Ecuador (Green alert)",
+    "date": "2026-09-15",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-08",
+  "updated": "2026-12-08",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Ecuador (2026-09-15)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -79.68899,
+      -1.62976
+     ],
+     [
+      -79.41941,
+      -1.62976
+     ],
+     [
+      -79.41941,
+      -1.35844
+     ],
+     [
+      -79.68899,
+      -1.35844
+     ],
+     [
+      -79.68899,
+      -1.62976
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 899.875,
+  "before": "2026-08-11/2026-09-10",
+  "after": "2026-11-27/2026-12-08",
+  "scenes": {
+   "s1_before": 13,
+   "s1_after": 3,
+   "s2_before": 0,
+   "s2_after": 1
   },
   "sensors": [
    "s1"
@@ -28411,173 +29245,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261024--2.23_113.91",
-  "hazard": "flood",
-  "lon": 113.909,
-  "lat": -2.2333,
-  "bbox": [
-   113.8639,
-   -2.2783,
-   113.954,
-   -2.1882
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-24",
-  "event_end": "2026-12-04",
-  "place": "",
-  "country": "Indonesia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104253",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=93&eventtype=FL",
-    "title": "Flood in Indonesia (Green alert)",
-    "date": "2026-10-24",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-12-06",
-  "updated": "2026-12-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Indonesia (2026-10-24)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      113.8639,
-      -2.2783
-     ],
-     [
-      113.954,
-      -2.2783
-     ],
-     [
-      113.954,
-      -2.1882
-     ],
-     [
-      113.8639,
-      -2.1882
-     ],
-     [
-      113.8639,
-      -2.2783
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 100.03,
-  "before": "2026-09-19/2026-10-19",
-  "after": "2026-11-24/2026-12-08",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 0,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "partial imagery"
- },
- {
-  "id": "fl-20261203-30.39_-89.48",
-  "hazard": "flood",
-  "lon": -89.4782116,
-  "lat": 30.3892456,
-  "bbox": [
-   -89.6903407,
-   30.1605799,
-   -89.306135,
-   30.6482569
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-03",
-  "event_end": "2026-12-04",
-  "place": "Hancock County, Mississippi",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.wdsu.com/article/life-threatening-flash-flooding-in-hancock-county-mississippi/74606905",
-    "title": "Life - Threatening Flash Flooding in Hancock County , Mississippi",
-    "outlet": "wdsu.com",
-    "date": "2026-12-04",
-    "quote": "Life-threatening flash flooding is underway in Hancock County after an estimated 6\u20138 inches of rain fell across the area.",
-    "detail": "considerable"
-   },
-   {
-    "kind": "news",
-    "url": "https://www.wwltv.com/article/news/local/northshore/watch-heavy-rain-brings-flooding-strands-drivers-in-slidell/289-b80b6bb0-9f94-4d45-bd83-384cb324adf8",
-    "title": "Watch : Heavy rain brings flooding , strands drivers in Slidell",
-    "outlet": "wwltv.com",
-    "date": "2026-12-04",
-    "quote": "Heavy rain moved through parts of St. Tammany Parish on Thursday, bringing major flooding to the area, making roads impassable.",
-    "detail": "Roads impassable, vehicles stalled in floodwaters, drivers stranded, barricades placed on flooded streets, Flash Flood Warning issued and expired."
-   },
-   {
-    "kind": "news",
-    "url": "https://cedarnews.net/newstasks/1233028/flash-flood-warning-slidell-eden-isle-until/",
-    "title": "Flash Flood Warning for Slidell and Eden Isle Until 8 : 45 p . m",
-    "outlet": "cedarnews.net",
-    "date": "2026-12-04",
-    "quote": "Street Flooding in Slidell and Eden Isle After Heavy",
-    "detail": "Street flooding"
-   }
-  ],
-  "first_seen": "2026-12-04",
-  "updated": "2026-12-04",
-  "score": 0.45,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Hancock County, Mississippi, US (2026-12-03)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -89.63442,
-      30.25359
-     ],
-     [
-      -89.322,
-      30.25359
-     ],
-     [
-      -89.322,
-      30.5249
-     ],
-     [
-      -89.63442,
-      30.5249
-     ],
-     [
-      -89.63442,
-      30.25359
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 903.635,
-  "before": "2026-10-29/2026-11-28",
-  "after": "2026-12-03/2026-12-08",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 5,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
   "id": "wi-20261206--30.01_125.96",
   "hazard": "wildfire",
   "lon": 125.9615,
@@ -28585,7 +29252,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -28596,6 +29263,14 @@
     "title": "Forest fires in Australia (Green alert)",
     "date": "2026-12-06",
     "detail": "Green impact for forestfire in 15412 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034284",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034284&episodeid=3&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-06",
+    "detail": "Green impact for forestfire in 10736 ha"
    }
   ],
   "first_seen": "2026-12-08",
@@ -28638,80 +29313,6 @@
    "s1_before": 4,
    "s1_after": 0,
    "s2_before": 18,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261130-19.21_-98.87",
-  "hazard": "flood",
-  "lon": -98.8657,
-  "lat": 19.2065,
-  "bbox": [
-   -118.3651,
-   28.0,
-   -112.7527,
-   32.7187
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-30",
-  "event_end": "2026-12-02",
-  "place": "",
-  "country": "Mexico",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104313",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104313&episodeid=1&eventtype=FL",
-    "title": "Flood in Mexico (Green alert)",
-    "date": "2026-11-30",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-12-04",
-  "updated": "2026-12-04",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Mexico (2026-11-30)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -112.90531,
-      27.86434
-     ],
-     [
-      -112.60009,
-      27.86434
-     ],
-     [
-      -112.60009,
-      28.13566
-     ],
-     [
-      -112.90531,
-      28.13566
-     ],
-     [
-      -112.90531,
-      27.86434
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 902.627,
-  "before": "2026-10-26/2026-11-25",
-  "after": "2026-11-30/2026-12-08",
-  "scenes": {
-   "s1_before": 5,
-   "s1_after": 0,
-   "s2_before": 10,
    "s2_after": 0
   },
   "sensors": [
@@ -28784,7 +29385,7 @@
   "before": "2026-11-01/2026-12-01",
   "after": "2026-12-06/2026-12-08",
   "scenes": {
-   "s1_before": 4,
+   "s1_before": 6,
    "s1_after": 0,
    "s2_before": 8,
    "s2_after": 0
@@ -29337,7 +29938,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-07",
+  "event_end": "2026-12-08",
   "place": "",
   "country": "South Sudan",
   "sources": [
