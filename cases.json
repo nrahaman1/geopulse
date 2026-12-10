@@ -20047,6 +20047,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261024-0.90_100.46",
+  "hazard": "flood",
+  "lon": 100.4574,
+  "lat": 0.9043,
+  "bbox": [
+   100.0248,
+   0.3727,
+   100.9562,
+   1.4352
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-10-24",
+  "event_end": "2026-12-08",
+  "place": "",
+  "country": "Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104253",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=102&eventtype=FL",
+    "title": "Flood in Indonesia (Green alert)",
+    "date": "2026-10-24",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-10",
+  "updated": "2026-12-10",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Indonesia (2026-10-24)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      100.32264,
+      0.76864
+     ],
+     [
+      100.59216,
+      0.76864
+     ],
+     [
+      100.59216,
+      1.03996
+     ],
+     [
+      100.32264,
+      1.03996
+     ],
+     [
+      100.32264,
+      0.76864
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 899.873,
+  "before": "2026-09-19/2026-10-19",
+  "after": "2026-11-28/2026-12-10",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 3,
+   "s2_before": 2,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261023--24.47_23.33",
   "hazard": "wildfire",
   "lon": 23.3342,
@@ -25133,6 +25207,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261206-7.87_80.65",
+  "hazard": "flood",
+  "lon": 80.6510917,
+  "lat": 7.8742031,
+  "bbox": [
+   80.6110917,
+   7.8342031,
+   80.6910917,
+   7.9142031
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-06",
+  "event_end": "2026-12-06",
+  "place": "Dambulla",
+  "country": "Sri Lanka",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.sundaytimes.lk/261206/news/fun-and-flood-for-tourists-in-dambulla-666168.html",
+    "title": "Fun and flood for tourists in Dambulla",
+    "outlet": "sundaytimes.lk",
+    "date": "2026-12-06",
+    "quote": "Heavy rains in Dambulla today prompted irrigation officials to open the spill gates of the Kandalama Tank, resulting in minor flooding on several roads in the tourist area.",
+    "detail": "minor flooding on several roads in the tourist area; tourists taking photographs of a flood-hit road"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Dambulla, Sri Lanka (2026-12-06)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      80.61109,
+      7.8342
+     ],
+     [
+      80.69109,
+      7.8342
+     ],
+     [
+      80.69109,
+      7.9142
+     ],
+     [
+      80.61109,
+      7.9142
+     ],
+     [
+      80.61109,
+      7.8342
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 77.995,
+  "before": "2026-11-01/2026-12-01",
+  "after": "2026-12-06/2026-12-10",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 2,
+   "s2_before": 8,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261202-34.05_-118.24",
   "hazard": "flood",
   "lon": -118.2427676,
@@ -29099,81 +29247,6 @@
    "s2"
   ],
   "status": "ready"
- },
- {
-  "id": "fl-20261206-7.87_80.65",
-  "hazard": "flood",
-  "lon": 80.6510917,
-  "lat": 7.8742031,
-  "bbox": [
-   80.6110917,
-   7.8342031,
-   80.6910917,
-   7.9142031
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-06",
-  "event_end": "2026-12-06",
-  "place": "Dambulla",
-  "country": "Sri Lanka",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.sundaytimes.lk/261206/news/fun-and-flood-for-tourists-in-dambulla-666168.html",
-    "title": "Fun and flood for tourists in Dambulla",
-    "outlet": "sundaytimes.lk",
-    "date": "2026-12-06",
-    "quote": "Heavy rains in Dambulla today prompted irrigation officials to open the spill gates of the Kandalama Tank, resulting in minor flooding on several roads in the tourist area.",
-    "detail": "minor flooding on several roads in the tourist area; tourists taking photographs of a flood-hit road"
-   }
-  ],
-  "first_seen": "2026-12-06",
-  "updated": "2026-12-06",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Dambulla, Sri Lanka (2026-12-06)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      80.61109,
-      7.8342
-     ],
-     [
-      80.69109,
-      7.8342
-     ],
-     [
-      80.69109,
-      7.9142
-     ],
-     [
-      80.61109,
-      7.9142
-     ],
-     [
-      80.61109,
-      7.8342
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 77.995,
-  "before": "2026-11-01/2026-12-01",
-  "after": "2026-12-06/2026-12-10",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 8,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
  },
  {
   "id": "fl-20261204-28.81_-81.27",
