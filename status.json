@@ -1,9 +1,9 @@
 {
- "started": "2026-12-10T22:56:06+00:00",
+ "started": "2026-12-11T15:16:08+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 31
+   "events": 40
   },
   "cems": {
    "ok": true,
@@ -18,31 +18,31 @@
    "error": "OSError: GDELT kept refusing requests (rate limit)"
   },
   "rss:wildfiretoday.com": {
-   "ok": true,
-   "articles": 2
+   "ok": false,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": "ParseError: XML or text declaration not at start of entity: line 6, column 0"
   },
   "rss:news.mongabay.com": {
    "ok": true,
-   "articles": 2
+   "articles": 1
   }
  },
  "news": {
-  "read": 4,
+  "read": 1,
   "per_hazard": {
    "flood": 0,
-   "wildfire": 2,
-   "vegetation": 2
+   "wildfire": 0,
+   "vegetation": 1
   },
   "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-10T23:30:27+00:00",
- "duration_s": 2061,
- "cases": 441,
- "new": 1,
+ "finished": "2026-12-11T15:22:45+00:00",
+ "duration_s": 396,
+ "cases": 444,
+ "new": 8,
  "ok": true
 }
