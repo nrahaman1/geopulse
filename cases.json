@@ -659,103 +659,138 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261024-41.45_-72.19",
-  "hazard": "flood",
-  "lon": -72.1948014,
-  "lat": 41.4495425,
-  "bbox": [
-   -72.2148014,
-   41.4295425,
-   -72.1748014,
-   41.4695425
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-10-24",
-  "event_end": "2026-10-26",
-  "place": "Four Corners region, Arizona",
-  "country": "United States",
+  "id": "wi-20261208--24.72_138.22",
+  "hazard": "wildfire",
+  "lon": 138.2178,
+  "lat": -24.717,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-08",
+  "event_end": "2026-12-11",
+  "place": "",
+  "country": "Australia",
   "sources": [
    {
-    "kind": "news",
-    "url": "https://www.independent.co.uk/news/world/americas/colorado-new-mexico-flooding-four-corners-weather-b3072815.html",
-    "title": "Severe flooding in the Four Corners region prompts evacuations and rooftop rescues",
-    "outlet": "independent.co.uk",
-    "date": "2026-10-24",
-    "quote": "Severe flooding in the Four Corners region",
-    "detail": "forced evacuations, hundreds without power, 600 homes advised to evacuate, 1,500 people without electricity, key roads and bridges closed, 20 rescues staged, flood levels exceeded predictions, rivers expected to rise again"
-   },
-   {
-    "kind": "news",
-    "url": "https://www.wfmz.com/news/ap/ap-national/more-rain-is-expected-after-bad-flooding-in-the-four-corners-region-led-to-rescues-and-evacuations/article_11200049-2f75-5079-996d-5747a40fd528.html",
-    "title": "Still more rain , evacuations remain in place from Four Corners region flooding",
-    "outlet": "wfmz.com",
-    "date": "2026-10-24",
-    "quote": "Hundreds of homes remained evacuated and without electricity",
-    "detail": "Hundreds of people have lost power and been told to stay out of their homes"
-   },
-   {
-    "kind": "news",
-    "url": "https://isp.netscape.com:443/news/story/0001/20261025/961459bac9d5db8dc9e5260cac61aec3",
-    "title": "More flooding possible in Four Corners region after days of heavy rain",
-    "outlet": "isp.netscape.com",
-    "date": "2026-10-25",
-    "quote": "A rain-soaked swath of the Southwest U.S. endured additional flooding",
-    "detail": "homes flooded, water rescues, evacuations, power outages, contaminated water, broken gas and propane lines, sewage releases into the San Juan River"
-   },
-   {
-    "kind": "news",
-    "url": "https://isp.netscape.com:443/news/story/0001/20261026/961459bac9d5db8dc9e5260cac61aec3",
-    "title": "More flooding in Four Corners region after storms bring heavy rain and at least one tornado",
-    "outlet": "isp.netscape.com",
-    "date": "2026-10-26",
-    "quote": "A rain-soaked swath of the Southwest U.S. endured additional flooding as crews in New Mexico scoured evacuated neighborhoods Sunday for dead animals, downed power lines and other hazards left behind by receding floodwaters and at least one tornado.",
-    "detail": "Many remain evacuated and hundreds are without power in the Farmington area. Floodwaters could be contaminated with chemicals and raw sewage, and gas and propane lines could be broken, among other hazards. About 4 feet (1.2 meters) of water flooded the home of county Sheriff Shane Ferrari. Officials"
+    "kind": "gdacs",
+    "id": "WF1034336",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034336&episodeid=3&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-08",
+    "detail": "Green impact for forestfire in 13079 ha"
    }
   ],
-  "first_seen": "2026-10-26",
-  "updated": "2026-10-27",
-  "score": 0.45,
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-11",
+  "score": 0.35,
   "confidence": "medium",
-  "title": "Flood \u00b7 Four Corners region, Arizona, United States (2026-10-24)",
-  "task": "flood",
+  "title": "Wildfire \u00b7 Australia (2026-12-08)",
+  "task": "wildfire",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      -72.22476,
-      41.42693
+      138.14363,
+      -24.78483
      ],
      [
-      -72.16484,
-      41.42693
+      138.29197,
+      -24.78483
      ],
      [
-      -72.16484,
-      41.47215
+      138.29197,
+      -24.64917
      ],
      [
-      -72.22476,
-      41.47215
+      138.14363,
+      -24.64917
      ],
      [
-      -72.22476,
-      41.42693
+      138.14363,
+      -24.78483
      ]
     ]
    ]
   },
-  "aoi_km2": 25.16,
-  "before": "2026-09-19/2026-10-19",
-  "after": "2026-10-24/2026-10-27",
+  "aoi_km2": 225.8,
+  "before": "2026-10-29/2026-12-06",
+  "after": "2026-12-10/2026-12-12",
   "scenes": {
-   "s1_before": 10,
+   "s1_before": 3,
    "s1_after": 1,
-   "s2_before": 20,
+   "s2_before": 16,
    "s2_after": 0
   },
   "sensors": [
    "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261208-8.87_21.50",
+  "hazard": "wildfire",
+  "lon": 21.499,
+  "lat": 8.873,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-08",
+  "event_end": "2026-12-11",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034349",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034349&episodeid=1&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-08",
+    "detail": "Green impact for forestfire in 18787 ha"
+   }
+  ],
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-11",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-12-08)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      21.43081,
+      8.80517
+     ],
+     [
+      21.56719,
+      8.80517
+     ],
+     [
+      21.56719,
+      8.94083
+     ],
+     [
+      21.43081,
+      8.94083
+     ],
+     [
+      21.43081,
+      8.80517
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.917,
+  "before": "2026-10-29/2026-12-06",
+  "after": "2026-12-10/2026-12-12",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 10,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
   ],
   "status": "ready"
  },
@@ -29035,154 +29070,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261027-5.85_100.42",
-  "hazard": "flood",
-  "lon": 100.4151899,
-  "lat": 5.8482755,
-  "bbox": [
-   100.283183,
-   5.7147305,
-   100.4699191,
-   5.9788617
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-10-27",
-  "event_end": "2026-10-27",
-  "place": "Kedah",
-  "country": "Malaysia",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.thestar.com.my/news/nation/2026/10/27/floods-90-areas-in-kedah-designated-as-hotspots",
-    "title": "Floods : 90 areas in Kedah designated as hotspots",
-    "outlet": "thestar.com.my",
-    "date": "2026-10-27",
-    "quote": "A total of 90 areas in Kedah have been identified as flood risk hotspots",
-    "detail": "202 people from 69 families relocated to three relief centres"
-   }
-  ],
-  "first_seen": "2026-10-27",
-  "updated": "2026-10-27",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Kedah, Malaysia (2026-10-27)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      100.28318,
-      5.71473
-     ],
-     [
-      100.46992,
-      5.71473
-     ],
-     [
-      100.46992,
-      5.97886
-     ],
-     [
-      100.28318,
-      5.97886
-     ],
-     [
-      100.28318,
-      5.71473
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 603.917,
-  "before": "2026-09-22/2026-10-22",
-  "after": "2026-10-27/2026-11-02",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 1,
-   "s2_before": 6,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261026-11.44_76.70",
-  "hazard": "flood",
-  "lon": 76.69752,
-  "lat": 11.4449997,
-  "bbox": [
-   76.2329467,
-   11.1876836,
-   77.0147824,
-   11.7056491
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-10-26",
-  "event_end": "2026-10-26",
-  "place": "Nilgiris village, Nilgiris",
-  "country": "India",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.orissapost.com/moyar-river-floods-after-heavy-rain-leaving-nilgiris-village-cut-off/",
-    "title": "Moyar River floods after heavy rain , leaving Nilgiris village cut off",
-    "outlet": "orissapost.com",
-    "date": "2026-10-26",
-    "quote": "Moyar River floods after heavy rain",
-    "detail": "cut off"
-   }
-  ],
-  "first_seen": "2026-10-27",
-  "updated": "2026-10-27",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Nilgiris village, Nilgiris, India (2026-10-26)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      76.56004,
-      11.30934
-     ],
-     [
-      76.835,
-      11.30934
-     ],
-     [
-      76.835,
-      11.58066
-     ],
-     [
-      76.56004,
-      11.58066
-     ],
-     [
-      76.56004,
-      11.30934
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 900.543,
-  "before": "2026-09-21/2026-10-21",
-  "after": "2026-10-26/2026-10-27",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 10,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261006--45.03_168.66",
   "hazard": "wildfire",
   "lon": 168.661,
@@ -29258,75 +29145,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261208--24.72_138.22",
-  "hazard": "wildfire",
-  "lon": 138.2178,
-  "lat": -24.717,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-08",
-  "event_end": "2026-12-11",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1034336",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034336&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-12-08",
-    "detail": "Green impact for forestfire in 13079 ha"
-   }
-  ],
-  "first_seen": "2026-12-11",
-  "updated": "2026-12-11",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-12-08)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      138.14363,
-      -24.78483
-     ],
-     [
-      138.29197,
-      -24.78483
-     ],
-     [
-      138.29197,
-      -24.64917
-     ],
-     [
-      138.14363,
-      -24.64917
-     ],
-     [
-      138.14363,
-      -24.78483
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.8,
-  "before": "2026-10-29/2026-12-06",
-  "after": "2026-12-10/2026-12-11",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 16,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
   "id": "wi-20261208-11.94_2.81",
   "hazard": "wildfire",
   "lon": 2.8075,
@@ -29382,80 +29200,11 @@
   },
   "aoi_km2": 224.947,
   "before": "2026-10-29/2026-12-06",
-  "after": "2026-12-10/2026-12-11",
+  "after": "2026-12-10/2026-12-12",
   "scenes": {
    "s1_before": 4,
    "s1_after": 0,
    "s2_before": 12,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "wi-20261208-8.87_21.50",
-  "hazard": "wildfire",
-  "lon": 21.499,
-  "lat": 8.873,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-08",
-  "event_end": "2026-12-11",
-  "place": "",
-  "country": "Central African Republic",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1034349",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034349&episodeid=1&eventtype=WF",
-    "title": "Forest fires in Central African Republic (Green alert)",
-    "date": "2026-12-08",
-    "detail": "Green impact for forestfire in 18787 ha"
-   }
-  ],
-  "first_seen": "2026-12-11",
-  "updated": "2026-12-11",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Central African Republic (2026-12-08)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      21.43081,
-      8.80517
-     ],
-     [
-      21.56719,
-      8.80517
-     ],
-     [
-      21.56719,
-      8.94083
-     ],
-     [
-      21.43081,
-      8.94083
-     ],
-     [
-      21.43081,
-      8.80517
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 224.917,
-  "before": "2026-10-29/2026-12-06",
-  "after": "2026-12-10/2026-12-11",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 10,
    "s2_after": 0
   },
   "sensors": [
@@ -29520,7 +29269,7 @@
   },
   "aoi_km2": 224.856,
   "before": "2026-10-28/2026-12-05",
-  "after": "2026-12-09/2026-12-11",
+  "after": "2026-12-09/2026-12-12",
   "scenes": {
    "s1_before": 6,
    "s1_after": 0,
@@ -29595,7 +29344,7 @@
   },
   "aoi_km2": 140.478,
   "before": "2026-10-30/2026-11-29",
-  "after": "2026-12-04/2026-12-11",
+  "after": "2026-12-04/2026-12-12",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -29698,7 +29447,7 @@
   },
   "aoi_km2": 903.343,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-11"
+  "after": "2026-11-30/2026-12-12"
  },
  {
   "id": "wi-20261106-44.11_-71.52",
@@ -29781,7 +29530,7 @@
   },
   "aoi_km2": 906.043,
   "before": "2026-09-27/2026-11-04",
-  "after": "2026-11-08/2026-12-11"
+  "after": "2026-11-08/2026-12-12"
  },
  {
   "id": "wi-20261205--20.73_136.41",
@@ -29848,7 +29597,7 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-26/2026-12-03",
-  "after": "2026-12-07/2026-12-11"
+  "after": "2026-12-10/2026-12-12"
  },
  {
   "id": "wi-20261204-9.18_32.66",
@@ -29907,7 +29656,7 @@
   },
   "aoi_km2": 224.919,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-06/2026-12-11"
+  "after": "2026-12-06/2026-12-12"
  },
  {
   "id": "wi-20261203--18.77_145.70",
@@ -29966,7 +29715,7 @@
   },
   "aoi_km2": 225.249,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-06/2026-12-11"
+  "after": "2026-12-06/2026-12-12"
  },
  {
   "id": "wi-20261129--19.26_123.84",
@@ -30033,7 +29782,7 @@
   },
   "aoi_km2": 225.212,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-06/2026-12-11"
+  "after": "2026-12-06/2026-12-12"
  },
  {
   "id": "wi-20261127-15.82_-0.17",
@@ -30092,7 +29841,7 @@
   },
   "aoi_km2": 225.574,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-30/2026-12-11"
+  "after": "2026-11-30/2026-12-12"
  },
  {
   "id": "wi-20261118--15.52_142.81",
@@ -30151,7 +29900,7 @@
   },
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
-  "after": "2026-11-26/2026-12-11"
+  "after": "2026-11-26/2026-12-12"
  },
  {
   "id": "wi-20261107--19.70_124.79",
@@ -30242,7 +29991,7 @@
   },
   "aoi_km2": 225.364,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-10/2026-12-11"
+  "after": "2026-11-10/2026-12-12"
  },
  {
   "id": "wi-20261107--20.99_123.78",
@@ -30301,7 +30050,7 @@
   },
   "aoi_km2": 225.243,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-10/2026-12-11"
+  "after": "2026-11-10/2026-12-12"
  },
  {
   "id": "wi-20261105--19.12_125.17",
@@ -30384,7 +30133,7 @@
   },
   "aoi_km2": 225.453,
   "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-09/2026-12-11"
+  "after": "2026-11-09/2026-12-12"
  },
  {
   "id": "wi-20261104--20.12_136.55",
@@ -30451,7 +30200,7 @@
   },
   "aoi_km2": 225.329,
   "before": "2026-09-25/2026-11-02",
-  "after": "2026-11-09/2026-12-11"
+  "after": "2026-11-09/2026-12-12"
  },
  {
   "id": "wi-20261028--21.15_23.35",
@@ -30526,7 +30275,7 @@
   },
   "aoi_km2": 225.552,
   "before": "2026-09-18/2026-10-26",
-  "after": "2026-11-06/2026-12-11"
+  "after": "2026-11-06/2026-12-12"
  },
  {
   "id": "wi-20261028-31.09_-89.10",
@@ -30668,7 +30417,7 @@
   },
   "aoi_km2": 225.745,
   "before": "2026-09-17/2026-10-25",
-  "after": "2026-11-07/2026-12-11"
+  "after": "2026-11-07/2026-12-12"
  },
  {
   "id": "wi-20261023--21.00_128.87",
@@ -30877,7 +30626,7 @@
   },
   "aoi_km2": 225.174,
   "before": "2026-09-11/2026-10-19",
-  "after": "2026-11-08/2026-12-11"
+  "after": "2026-11-08/2026-12-12"
  },
  {
   "id": "wi-20261020--21.91_123.41",
@@ -31026,7 +30775,7 @@
   },
   "aoi_km2": 430.751,
   "before": "2026-09-29/2026-11-06",
-  "after": "2026-11-11/2026-12-11"
+  "after": "2026-11-11/2026-12-12"
  },
  {
   "id": "wi-20261105-48.01_-120.92",
@@ -31109,7 +30858,7 @@
   },
   "aoi_km2": 32.26,
   "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-08/2026-12-11"
+  "after": "2026-11-08/2026-12-12"
  },
  {
   "id": "wi-20261209--34.06_150.82",
@@ -31174,7 +30923,7 @@
   },
   "aoi_km2": 30.883,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-11/2026-12-11"
+  "after": "2026-12-10/2026-12-12"
  },
  {
   "id": "wi-20261209-52.26_1.62",
@@ -31239,7 +30988,7 @@
   },
   "aoi_km2": 25.197,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-11/2026-12-11"
+  "after": "2026-12-10/2026-12-12"
  },
  {
   "id": "wi-20261203-47.77_-119.61",
@@ -31304,7 +31053,7 @@
   },
   "aoi_km2": 906.756,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-04/2026-12-11"
+  "after": "2026-12-04/2026-12-12"
  },
  {
   "id": "wi-20261202-49.61_-119.78",
@@ -31369,7 +31118,7 @@
   },
   "aoi_km2": 25.201,
   "before": "2026-10-23/2026-11-30",
-  "after": "2026-12-03/2026-12-11"
+  "after": "2026-12-03/2026-12-12"
  },
  {
   "id": "wi-20261129--28.92_114.72",
@@ -31434,7 +31183,7 @@
   },
   "aoi_km2": 144.538,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-11"
+  "after": "2026-11-30/2026-12-12"
  },
  {
   "id": "wi-20261129-32.14_-94.31",
@@ -31499,7 +31248,7 @@
   },
   "aoi_km2": 903.041,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-11"
+  "after": "2026-11-30/2026-12-12"
  },
  {
   "id": "wi-20261128--34.21_21.59",
@@ -31564,7 +31313,7 @@
   },
   "aoi_km2": 65.381,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-29/2026-12-11"
+  "after": "2026-11-29/2026-12-12"
  },
  {
   "id": "wi-20261125-37.40_-8.32",
@@ -31629,7 +31378,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-10-16/2026-11-23",
-  "after": "2026-11-26/2026-12-11"
+  "after": "2026-11-26/2026-12-12"
  },
  {
   "id": "wi-20261124-38.47_-78.46",
@@ -31694,7 +31443,7 @@
   },
   "aoi_km2": 905.044,
   "before": "2026-10-15/2026-11-22",
-  "after": "2026-11-25/2026-12-11"
+  "after": "2026-11-25/2026-12-12"
  },
  {
   "id": "wi-20261121-36.50_-81.13",
@@ -31759,7 +31508,7 @@
   },
   "aoi_km2": 695.916,
   "before": "2026-10-12/2026-11-19",
-  "after": "2026-11-22/2026-12-11"
+  "after": "2026-11-22/2026-12-12"
  },
  {
   "id": "wi-20261120-36.17_-82.88",
@@ -31824,7 +31573,7 @@
   },
   "aoi_km2": 904.108,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-11"
+  "after": "2026-11-21/2026-12-12"
  },
  {
   "id": "wi-20261120--35.05_150.80",
@@ -31889,7 +31638,7 @@
   },
   "aoi_km2": 87.195,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-11"
+  "after": "2026-11-21/2026-12-12"
  },
  {
   "id": "wi-20261119-36.21_-112.06",
@@ -31963,7 +31712,7 @@
   },
   "aoi_km2": 25.105,
   "before": "2026-10-10/2026-11-17",
-  "after": "2026-11-20/2026-12-11"
+  "after": "2026-11-20/2026-12-12"
  },
  {
   "id": "wi-20261111-38.85_-94.41",
@@ -32028,7 +31777,7 @@
   },
   "aoi_km2": 25.116,
   "before": "2026-10-02/2026-11-09",
-  "after": "2026-11-12/2026-12-11"
+  "after": "2026-11-12/2026-12-12"
  },
  {
   "id": "wi-20261110-50.54_-116.01",
@@ -32093,7 +31842,7 @@
   },
   "aoi_km2": 25.184,
   "before": "2026-10-01/2026-11-08",
-  "after": "2026-11-11/2026-12-11"
+  "after": "2026-11-11/2026-12-12"
  },
  {
   "id": "wi-20261110-38.90_-77.04",
@@ -32158,7 +31907,7 @@
   },
   "aoi_km2": 414.088,
   "before": "2026-10-01/2026-11-08",
-  "after": "2026-11-11/2026-12-11"
+  "after": "2026-11-11/2026-12-12"
  },
  {
   "id": "wi-20261107-54.44_-1.89",
@@ -32223,7 +31972,7 @@
   },
   "aoi_km2": 33.026,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-08/2026-12-11"
+  "after": "2026-11-08/2026-12-12"
  },
  {
   "id": "wi-20261103--2.33_110.99",
@@ -32288,7 +32037,7 @@
   },
   "aoi_km2": 24.98,
   "before": "2026-09-24/2026-11-01",
-  "after": "2026-11-04/2026-12-11"
+  "after": "2026-11-04/2026-12-12"
  },
  {
   "id": "wi-20261102-46.82_-67.92",
@@ -32353,7 +32102,7 @@
   },
   "aoi_km2": 25.164,
   "before": "2026-09-23/2026-10-31",
-  "after": "2026-11-04/2026-12-11"
+  "after": "2026-11-04/2026-12-12"
  },
  {
   "id": "wi-20261030-37.40_-8.32",
@@ -32419,70 +32168,5 @@
   "aoi_km2": 25.107,
   "before": "2026-09-20/2026-10-28",
   "after": "2026-10-31/2026-12-10"
- },
- {
-  "id": "wi-20261026-42.66_-73.32",
-  "hazard": "wildfire",
-  "lon": -73.3212378,
-  "lat": 42.6584938,
-  "bbox": [
-   -73.3523962,
-   42.6166707,
-   -73.2863342,
-   42.7002799
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-10-26",
-  "event_end": "2026-10-27",
-  "place": "Berlin State Forest, New York State",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.iberkshires.com/story/84297/Mass-National-Guard-to-Aid-in-Battling-NY-Wildfire.html",
-    "title": "Mass National Guard to Aid in Battling NY Wildfire",
-    "outlet": "iberkshires.com",
-    "date": "2026-10-27",
-    "quote": "The blaze was first reported Sunday in New York State's 678-acre Berlin State Forest along the state border.",
-    "detail": "The fire has consumed more than 150 acres and moved into Williamstown. Smoke is affecting areas such as Cheshire, and residents are encouraged to avoid the area and follow public safety guidance."
-   }
-  ],
-  "first_seen": "2026-10-27",
-  "updated": "2026-10-27",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Wildfire \u00b7 Berlin State Forest, New York State, US (2026-10-26)",
-  "task": "wildfire",
-  "status": "too recent",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -73.3524,
-      42.61667
-     ],
-     [
-      -73.28633,
-      42.61667
-     ],
-     [
-      -73.28633,
-      42.70028
-     ],
-     [
-      -73.3524,
-      42.70028
-     ],
-     [
-      -73.3524,
-      42.61667
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 50.297,
-  "before": "2026-09-16/2026-10-24",
-  "after": "2026-10-28/2026-12-07"
  }
 ]
