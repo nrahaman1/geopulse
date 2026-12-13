@@ -795,6 +795,74 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261208-11.94_2.81",
+  "hazard": "wildfire",
+  "lon": 2.8075,
+  "lat": 11.9409,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-08",
+  "event_end": "2026-12-11",
+  "place": "",
+  "country": "Benin",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034347",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034347&episodeid=1&eventtype=WF",
+    "title": "Forest fires in Benin (Green alert)",
+    "date": "2026-12-08",
+    "detail": "Green impact for forestfire in 11766 ha"
+   }
+  ],
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-11",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Benin (2026-12-08)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      2.73864,
+      11.87307
+     ],
+     [
+      2.87636,
+      11.87307
+     ],
+     [
+      2.87636,
+      12.00873
+     ],
+     [
+      2.73864,
+      12.00873
+     ],
+     [
+      2.73864,
+      11.87307
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.947,
+  "before": "2026-10-29/2026-12-06",
+  "after": "2026-12-10/2026-12-13",
+  "scenes": {
+   "s1_before": 4,
+   "s1_after": 0,
+   "s2_before": 12,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261207--4.57_103.92",
   "hazard": "flood",
   "lon": 103.925,
@@ -932,6 +1000,74 @@
   },
   "sensors": [
    "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261207-6.38_27.25",
+  "hazard": "wildfire",
+  "lon": 27.2497,
+  "lat": 6.383,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-07",
+  "event_end": "2026-12-11",
+  "place": "",
+  "country": "South Sudan",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034361",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034361&episodeid=1&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-07",
+    "detail": "Green impact for forestfire in 10284 ha"
+   }
+  ],
+  "first_seen": "2026-12-11",
+  "updated": "2026-12-11",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 South Sudan (2026-12-07)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      27.18191,
+      6.31517
+     ],
+     [
+      27.31749,
+      6.31517
+     ],
+     [
+      27.31749,
+      6.45083
+     ],
+     [
+      27.18191,
+      6.45083
+     ],
+     [
+      27.18191,
+      6.31517
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.856,
+  "before": "2026-10-28/2026-12-05",
+  "after": "2026-12-09/2026-12-13",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 16,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
   ],
   "status": "ready"
  },
@@ -23601,6 +23737,89 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261204-28.81_-81.27",
+  "hazard": "flood",
+  "lon": -81.2680223,
+  "lat": 28.8117345,
+  "bbox": [
+   -81.347073,
+   28.738969,
+   -81.203167,
+   28.829248
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-04",
+  "event_end": "2026-12-13",
+  "place": "Sanford, Florida",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.clickorlando.com/news/local/2026/12/04/sanford-pushes-to-bring-business-back-to-downtown-amid-lake-monroe-flooding/",
+    "title": "Sanford pushes to bring business back to downtown amid Lake Monroe flooding",
+    "outlet": "clickorlando.com",
+    "date": "2026-12-04",
+    "quote": "Two weeks after historic rainfall led to Lake Monroe spilling over the seawall",
+    "detail": "Flooding has led to misconceptions that downtown Sanford is underwater, resulting in a 30 to 40 percent drop in business for some merchants during the holiday season. Some areas near the lake have been affected by flooding, but shops and restaurants along First Street remain dry and open."
+   },
+   {
+    "kind": "news",
+    "url": "https://cedarnews.net/newstasks/1275906/flood-recovery-multi-agency-resource-center-opens/",
+    "title": "Flood recovery multi - agency resource center opens in Seminole County , Florida",
+    "outlet": "cedarnews.net",
+    "date": "2026-12-13",
+    "quote": "A multi-agency resource center opened Saturday in Seminole County.",
+    "detail": "Flood recovery efforts"
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-13",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Flood \u00b7 Sanford, Florida, US (2026-12-04)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -81.34707,
+      28.73897
+     ],
+     [
+      -81.20317,
+      28.73897
+     ],
+     [
+      -81.20317,
+      28.82925
+     ],
+     [
+      -81.34707,
+      28.82925
+     ],
+     [
+      -81.34707,
+      28.73897
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 140.478,
+  "before": "2026-10-30/2026-11-29",
+  "after": "2026-12-04/2026-12-13",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 1,
+   "s2_before": 3,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261203-25.70_-99.24",
   "hazard": "flood",
   "lon": -99.236325,
@@ -24418,80 +24637,6 @@
    "s1_before": 6,
    "s1_after": 2,
    "s2_before": 8,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261204-28.81_-81.27",
-  "hazard": "flood",
-  "lon": -81.2680223,
-  "lat": 28.8117345,
-  "bbox": [
-   -81.347073,
-   28.738969,
-   -81.203167,
-   28.829248
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-04",
-  "event_end": "2026-12-04",
-  "place": "Sanford, Florida",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.clickorlando.com/news/local/2026/12/04/sanford-pushes-to-bring-business-back-to-downtown-amid-lake-monroe-flooding/",
-    "title": "Sanford pushes to bring business back to downtown amid Lake Monroe flooding",
-    "outlet": "clickorlando.com",
-    "date": "2026-12-04",
-    "quote": "Two weeks after historic rainfall led to Lake Monroe spilling over the seawall",
-    "detail": "Flooding has led to misconceptions that downtown Sanford is underwater, resulting in a 30 to 40 percent drop in business for some merchants during the holiday season. Some areas near the lake have been affected by flooding, but shops and restaurants along First Street remain dry and open."
-   }
-  ],
-  "first_seen": "2026-12-06",
-  "updated": "2026-12-06",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Sanford, Florida, US (2026-12-04)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -81.34707,
-      28.73897
-     ],
-     [
-      -81.20317,
-      28.73897
-     ],
-     [
-      -81.20317,
-      28.82925
-     ],
-     [
-      -81.34707,
-      28.82925
-     ],
-     [
-      -81.34707,
-      28.73897
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 140.478,
-  "before": "2026-10-30/2026-11-29",
-  "after": "2026-12-04/2026-12-13",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 1,
-   "s2_before": 3,
    "s2_after": 0
   },
   "sensors": [
@@ -28021,144 +28166,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261208-11.94_2.81",
-  "hazard": "wildfire",
-  "lon": 2.8075,
-  "lat": 11.9409,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-08",
-  "event_end": "2026-12-11",
-  "place": "",
-  "country": "Benin",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1034347",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034347&episodeid=1&eventtype=WF",
-    "title": "Forest fires in Benin (Green alert)",
-    "date": "2026-12-08",
-    "detail": "Green impact for forestfire in 11766 ha"
-   }
-  ],
-  "first_seen": "2026-12-11",
-  "updated": "2026-12-11",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Benin (2026-12-08)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      2.73864,
-      11.87307
-     ],
-     [
-      2.87636,
-      11.87307
-     ],
-     [
-      2.87636,
-      12.00873
-     ],
-     [
-      2.73864,
-      12.00873
-     ],
-     [
-      2.73864,
-      11.87307
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 224.947,
-  "before": "2026-10-29/2026-12-06",
-  "after": "2026-12-10/2026-12-13",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 0,
-   "s2_before": 12,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "wi-20261207-6.38_27.25",
-  "hazard": "wildfire",
-  "lon": 27.2497,
-  "lat": 6.383,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-07",
-  "event_end": "2026-12-11",
-  "place": "",
-  "country": "South Sudan",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1034361",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034361&episodeid=1&eventtype=WF",
-    "title": "Forest fires in South Sudan (Green alert)",
-    "date": "2026-12-07",
-    "detail": "Green impact for forestfire in 10284 ha"
-   }
-  ],
-  "first_seen": "2026-12-11",
-  "updated": "2026-12-11",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 South Sudan (2026-12-07)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      27.18191,
-      6.31517
-     ],
-     [
-      27.31749,
-      6.31517
-     ],
-     [
-      27.31749,
-      6.45083
-     ],
-     [
-      27.18191,
-      6.45083
-     ],
-     [
-      27.18191,
-      6.31517
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 224.856,
-  "before": "2026-10-28/2026-12-05",
-  "after": "2026-12-09/2026-12-13",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 16,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
   "id": "wi-20261129-34.05_-118.24",
   "hazard": "wildfire",
   "lon": -118.2427676,
@@ -29451,6 +29458,130 @@
   "aoi_km2": 32.26,
   "before": "2026-09-26/2026-11-03",
   "after": "2026-11-08/2026-12-13"
+ },
+ {
+  "id": "wi-20261213-49.03_-119.47",
+  "hazard": "wildfire",
+  "lon": -119.466667,
+  "lat": 49.033333,
+  "bbox": [
+   -119.5066492,
+   49.0050116,
+   -119.431869,
+   49.0455755
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-13",
+  "event_end": "2026-12-13",
+  "place": "Osoyoos, British Columbia",
+  "country": "Canada",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://cowichanvalleycitizen.com/2026/12/12/u-s-reaches-2-45m-settlement-over-2023-osoyoos-cross-border-wildfire/",
+    "title": "U . S . reaches $2 . 45M settlement over 2023 Osoyoos cross - border wildfire",
+    "outlet": "cowichanvalleycitizen.com",
+    "date": "2026-12-13",
+    "quote": "The wildfire led to evacuation alerts and orders for thousands of properties north of the border, and contributed to the provincial government issuing a travel ban to the Okanagan at the height of 2023\u2019s tourism season.",
+    "detail": "evacuation alerts and orders, travel ban, property destruction, public health impacts from wildfire smoke, destruction of forestland"
+   }
+  ],
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Osoyoos, British Columbia, Canada (2026-12-13)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -119.50665,
+      49.00268
+     ],
+     [
+      -119.43187,
+      49.00268
+     ],
+     [
+      -119.43187,
+      49.0479
+     ],
+     [
+      -119.50665,
+      49.0479
+     ],
+     [
+      -119.50665,
+      49.00268
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "wi-20261213-33.97_-120.09",
+  "hazard": "wildfire",
+  "lon": -120.0918971,
+  "lat": 33.9657952,
+  "bbox": [
+   -120.2506222,
+   33.8941842,
+   -119.9677838,
+   34.0377435
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-13",
+  "event_end": "2026-12-13",
+  "place": "Santa Rosa Island, California",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.ecoportal.net/en/california-s-santa-wildfire-rosa-island/49767/",
+    "title": "A wildfire on California Santa Rosa Island burned 18 , 379 acres across roughly a third of the island , the largest blaze ever recorded anywhere in the Channel Islands",
+    "outlet": "ecoportal.net",
+    "date": "2026-12-13",
+    "quote": "A wildfire on California\u2019s Santa Rosa Island burned 18,379 acres across roughly a third of the island, the largest blaze ever recorded anywhere in the Channel Islands",
+    "detail": "The fire burned 18,379 acres, roughly a third of the island. Two uninhabited historic structures, an equipment shed at Johnson\u2019s Lee and the Wreck Line Camp cabin, were destroyed, and 11 island workers were flown out by helicopter."
+   }
+  ],
+  "first_seen": "2026-12-13",
+  "updated": "2026-12-13",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Santa Rosa Island, California, United States (2026-12-13)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -120.25062,
+      33.89418
+     ],
+     [
+      -119.96778,
+      33.89418
+     ],
+     [
+      -119.96778,
+      34.03774
+     ],
+     [
+      -120.25062,
+      34.03774
+     ],
+     [
+      -120.25062,
+      33.89418
+     ]
+    ]
+   ]
+  }
  },
  {
   "id": "wi-20261209--34.06_150.82",
