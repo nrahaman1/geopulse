@@ -1,5 +1,5 @@
 {
- "started": "2026-12-12T09:41:23+00:00",
+ "started": "2026-12-13T04:34:42+00:00",
  "sources": {
   "gdacs": {
    "ok": false,
@@ -14,12 +14,12 @@
    "events": 0
   },
   "gdelt": {
-   "ok": true,
-   "articles": 4
+   "ok": false,
+   "error": "OSError: GDELT kept refusing requests (rate limit)"
   },
   "rss:wildfiretoday.com": {
    "ok": true,
-   "articles": 1
+   "articles": 0
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 4,
+  "read": 0,
   "per_hazard": {
-   "flood": 2,
-   "wildfire": 2,
+   "flood": 0,
+   "wildfire": 0,
    "vegetation": 0
   },
   "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-12T09:52:58+00:00",
- "duration_s": 695,
- "cases": 440,
+ "finished": "2026-12-13T04:39:00+00:00",
+ "duration_s": 257,
+ "cases": 420,
  "new": 0,
  "ok": true
 }

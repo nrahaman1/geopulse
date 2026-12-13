@@ -19960,74 +19960,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261024--18.88_134.16",
-  "hazard": "wildfire",
-  "lon": 134.1559,
-  "lat": -18.8825,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-24",
-  "event_end": "2026-10-26",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033164",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033164&episodeid=6&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-24",
-    "detail": "Green impact for forestfire in 18544 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-24)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      134.08469,
-      -18.95033
-     ],
-     [
-      134.22711,
-      -18.95033
-     ],
-     [
-      134.22711,
-      -18.81467
-     ],
-     [
-      134.08469,
-      -18.81467
-     ],
-     [
-      134.08469,
-      -18.95033
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.201,
-  "before": "2026-09-14/2026-10-22",
-  "after": "2026-10-27/2026-10-31",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 0,
-   "s2_before": 18,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261024-10.40_22.11",
   "hazard": "wildfire",
   "lon": 22.1088,
@@ -20464,210 +20396,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261023--24.47_23.33",
-  "hazard": "wildfire",
-  "lon": 23.3342,
-  "lat": -24.4667,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-23",
-  "event_end": "2026-10-27",
-  "place": "",
-  "country": "Botswana",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033172",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033172&episodeid=9&eventtype=WF",
-    "title": "Forest fires in Botswana (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 12581 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Botswana (2026-10-23)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      23.26018,
-      -24.53453
-     ],
-     [
-      23.40822,
-      -24.53453
-     ],
-     [
-      23.40822,
-      -24.39887
-     ],
-     [
-      23.26018,
-      -24.39887
-     ],
-     [
-      23.26018,
-      -24.53453
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.655,
-  "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-25/2026-10-28",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 30,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261023--16.92_128.33",
-  "hazard": "wildfire",
-  "lon": 128.328,
-  "lat": -16.9207,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-23",
-  "event_end": "2026-10-27",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033165",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033165&episodeid=9&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 10595 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-23)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      128.25758,
-      -16.98853
-     ],
-     [
-      128.39842,
-      -16.98853
-     ],
-     [
-      128.39842,
-      -16.85287
-     ],
-     [
-      128.25758,
-      -16.85287
-     ],
-     [
-      128.25758,
-      -16.98853
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.104,
-  "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-25/2026-10-28",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 20,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261023--16.90_126.82",
-  "hazard": "wildfire",
-  "lon": 126.8199,
-  "lat": -16.8999,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-23",
-  "event_end": "2026-10-28",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033133",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033133&episodeid=12&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 13763 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-23)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      126.74949,
-      -16.96773
-     ],
-     [
-      126.89031,
-      -16.96773
-     ],
-     [
-      126.89031,
-      -16.83207
-     ],
-     [
-      126.74949,
-      -16.83207
-     ],
-     [
-      126.74949,
-      -16.96773
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.368,
-  "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-25/2026-10-28",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 17,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261023--8.09_37.46",
   "hazard": "wildfire",
   "lon": 37.4601,
@@ -20814,219 +20542,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261023--17.86_132.56",
-  "hazard": "wildfire",
-  "lon": 132.5551,
-  "lat": -17.8649,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-23",
-  "event_end": "2026-10-28",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033229",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033229&episodeid=4&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 14418 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-23)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      132.48431,
-      -17.93273
-     ],
-     [
-      132.62589,
-      -17.93273
-     ],
-     [
-      132.62589,
-      -17.79707
-     ],
-     [
-      132.48431,
-      -17.79707
-     ],
-     [
-      132.48431,
-      -17.93273
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.495,
-  "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-29/2026-11-01",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 18,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261022--16.09_126.33",
-  "hazard": "wildfire",
-  "lon": 126.3267,
-  "lat": -16.0924,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-22",
-  "event_end": "2026-10-29",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033135",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033135&episodeid=15&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-22",
-    "detail": "Green impact for forestfire in 23442 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033230",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033230&episodeid=5&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 10899 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-22)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      126.25658,
-      -16.16023
-     ],
-     [
-      126.39682,
-      -16.16023
-     ],
-     [
-      126.39682,
-      -16.02457
-     ],
-     [
-      126.25658,
-      -16.02457
-     ],
-     [
-      126.25658,
-      -16.16023
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.511,
-  "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-24/2026-10-28",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 19,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261022--16.94_143.09",
-  "hazard": "wildfire",
-  "lon": 143.0934,
-  "lat": -16.9381,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-22",
-  "event_end": "2026-11-02",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033247",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033247&episodeid=4&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-22",
-    "detail": "Green impact for forestfire in 10574 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-22)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      143.02297,
-      -17.00593
-     ],
-     [
-      143.16383,
-      -17.00593
-     ],
-     [
-      143.16383,
-      -16.87027
-     ],
-     [
-      143.02297,
-      -16.87027
-     ],
-     [
-      143.02297,
-      -17.00593
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.364,
-  "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-24/2026-10-28",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 1,
-   "s2_before": 21,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261022-12.06_20.89",
   "hazard": "wildfire",
   "lon": 20.8899,
@@ -21096,75 +20611,6 @@
    "s1_after": 3,
    "s2_before": 10,
    "s2_after": 4
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261022-46.95_130.72",
-  "hazard": "wildfire",
-  "lon": 130.7174,
-  "lat": 46.9514,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-22",
-  "event_end": "2026-10-29",
-  "place": "",
-  "country": "China",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033183",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033183&episodeid=4&eventtype=WF",
-    "title": "Forest fires in China (Green alert)",
-    "date": "2026-10-22",
-    "detail": "Green impact for forestfire in 21472 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 China (2026-10-22)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      130.6187,
-      46.88357
-     ],
-     [
-      130.8161,
-      46.88357
-     ],
-     [
-      130.8161,
-      47.01923
-     ],
-     [
-      130.6187,
-      47.01923
-     ],
-     [
-      130.6187,
-      46.88357
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 226.541,
-  "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-24/2026-10-28",
-  "scenes": {
-   "s1_before": 7,
-   "s1_after": 1,
-   "s2_before": 11,
-   "s2_after": 2
   },
   "sensors": [
    "s1",
@@ -21246,82 +20692,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261021--20.66_129.22",
-  "hazard": "wildfire",
-  "lon": 129.2168,
-  "lat": -20.6591,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-21",
-  "event_end": "2026-10-28",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033090",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033090&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-21",
-    "detail": "Green impact for forestfire in 12078 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033244",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033244&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-26",
-    "detail": "Green impact for forestfire in 11610 ha"
-   }
-  ],
-  "first_seen": "2026-10-24",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-21)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      129.1448,
-      -20.72693
-     ],
-     [
-      129.2888,
-      -20.72693
-     ],
-     [
-      129.2888,
-      -20.59127
-     ],
-     [
-      129.1448,
-      -20.59127
-     ],
-     [
-      129.1448,
-      -20.72693
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.194,
-  "before": "2026-09-11/2026-10-19",
-  "after": "2026-10-23/2026-10-28",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 0,
-   "s2_before": 10,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261021--15.20_129.03",
   "hazard": "wildfire",
   "lon": 129.028,
@@ -21391,357 +20761,6 @@
    "s1_after": 2,
    "s2_before": 14,
    "s2_after": 5
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261021--13.74_142.47",
-  "hazard": "wildfire",
-  "lon": 142.4664,
-  "lat": -13.738,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-21",
-  "event_end": "2026-11-05",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033174",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033174&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-21",
-    "detail": "Green impact for forestfire in 10015 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-21)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      142.39704,
-      -13.80583
-     ],
-     [
-      142.53576,
-      -13.80583
-     ],
-     [
-      142.53576,
-      -13.67017
-     ],
-     [
-      142.39704,
-      -13.67017
-     ],
-     [
-      142.39704,
-      -13.80583
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.145,
-  "before": "2026-09-11/2026-10-19",
-  "after": "2026-10-23/2026-10-28",
-  "scenes": {
-   "s1_before": 7,
-   "s1_after": 1,
-   "s2_before": 9,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261021-14.76_-10.72",
-  "hazard": "wildfire",
-  "lon": -10.7186,
-  "lat": 14.7573,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-21",
-  "event_end": "2026-10-29",
-  "place": "",
-  "country": "Mali",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033191",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033191&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Mali (Green alert)",
-    "date": "2026-10-21",
-    "detail": "Green impact for forestfire in 20553 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Mali (2026-10-21)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -10.78827,
-      14.68947
-     ],
-     [
-      -10.64893,
-      14.68947
-     ],
-     [
-      -10.64893,
-      14.82513
-     ],
-     [
-      -10.78827,
-      14.82513
-     ],
-     [
-      -10.78827,
-      14.68947
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.208,
-  "before": "2026-09-11/2026-10-19",
-  "after": "2026-10-23/2026-10-28",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 24,
-   "s2_after": 6
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261021--19.22_128.78",
-  "hazard": "wildfire",
-  "lon": 128.7826,
-  "lat": -19.2243,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-21",
-  "event_end": "2026-10-28",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033168",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033168&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-21",
-    "detail": "Green impact for forestfire in 26900 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033139",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033139&episodeid=12&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-22",
-    "detail": "Green impact for forestfire in 24362 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-21)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      128.71125,
-      -19.29213
-     ],
-     [
-      128.85395,
-      -19.29213
-     ],
-     [
-      128.85395,
-      -19.15647
-     ],
-     [
-      128.71125,
-      -19.15647
-     ],
-     [
-      128.71125,
-      -19.29213
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.149,
-  "before": "2026-09-11/2026-10-19",
-  "after": "2026-10-23/2026-10-28",
-  "scenes": {
-   "s1_before": 7,
-   "s1_after": 1,
-   "s2_before": 8,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261021--13.06_-67.68",
-  "hazard": "wildfire",
-  "lon": -67.6805,
-  "lat": -13.0592,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-21",
-  "event_end": "2026-10-26",
-  "place": "",
-  "country": "Bolivia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033142",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033142&episodeid=13&eventtype=WF",
-    "title": "Forest fires in Bolivia (Green alert)",
-    "date": "2026-10-21",
-    "detail": "Green impact for forestfire in 14278 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Bolivia (2026-10-21)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -67.74966,
-      -13.12703
-     ],
-     [
-      -67.61134,
-      -13.12703
-     ],
-     [
-      -67.61134,
-      -12.99137
-     ],
-     [
-      -67.74966,
-      -12.99137
-     ],
-     [
-      -67.74966,
-      -13.12703
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.088,
-  "before": "2026-09-11/2026-10-19",
-  "after": "2026-10-23/2026-10-28",
-  "scenes": {
-   "s1_before": 10,
-   "s1_after": 1,
-   "s2_before": 6,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261020--15.76_129.22",
-  "hazard": "wildfire",
-  "lon": 129.2184,
-  "lat": -15.756,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-20",
-  "event_end": "2026-10-28",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033170",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033170&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-20",
-    "detail": "Green impact for forestfire in 14476 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-20)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      129.1484,
-      -15.82383
-     ],
-     [
-      129.2884,
-      -15.82383
-     ],
-     [
-      129.2884,
-      -15.68817
-     ],
-     [
-      129.1484,
-      -15.68817
-     ],
-     [
-      129.1484,
-      -15.82383
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.04,
-  "before": "2026-09-10/2026-10-18",
-  "after": "2026-10-22/2026-10-28",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 1,
-   "s2_before": 7,
-   "s2_after": 1
   },
   "sensors": [
    "s1",
@@ -22595,80 +21614,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261015-5.99_100.48",
-  "hazard": "flood",
-  "lon": 100.4776,
-  "lat": 5.9924,
-  "bbox": [
-   100.4326,
-   5.9474,
-   100.5227,
-   6.0375
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-15",
-  "event_end": "2026-10-26",
-  "place": "",
-  "country": "Malaysia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104239",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104239&episodeid=2&eventtype=FL",
-    "title": "Flood in Malaysia (Green alert)",
-    "date": "2026-10-15",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Malaysia (2026-10-15)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      100.4326,
-      5.9474
-     ],
-     [
-      100.5227,
-      5.9474
-     ],
-     [
-      100.5227,
-      6.0375
-     ],
-     [
-      100.4326,
-      6.0375
-     ],
-     [
-      100.4326,
-      5.9474
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 99.38,
-  "before": "2026-09-10/2026-10-10",
-  "after": "2026-10-16/2026-10-28",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 1,
-   "s2_before": 4,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261015--15.33_40.44",
   "hazard": "wildfire",
   "lon": 40.4434,
@@ -23029,75 +21974,6 @@
   },
   "sensors": [
    "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261014-9.78_23.81",
-  "hazard": "wildfire",
-  "lon": 23.814,
-  "lat": 9.7768,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-14",
-  "event_end": "2026-10-27",
-  "place": "",
-  "country": "Central African Republic, Sudan",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033080",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033080&episodeid=6&eventtype=WF",
-    "title": "Forest fires in Central African Republic, Sudan (Green alert)",
-    "date": "2026-10-14",
-    "detail": "Green impact for forestfire in 12758 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Central African Republic, Sudan (2026-10-14)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      23.74563,
-      9.70897
-     ],
-     [
-      23.88237,
-      9.70897
-     ],
-     [
-      23.88237,
-      9.84463
-     ],
-     [
-      23.74563,
-      9.84463
-     ],
-     [
-      23.74563,
-      9.70897
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.457,
-  "before": "2026-09-04/2026-10-12",
-  "after": "2026-10-16/2026-10-28",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 1,
-   "s2_before": 11,
-   "s2_after": 6
-  },
-  "sensors": [
-   "s1",
-   "s2"
   ],
   "status": "ready"
  },
@@ -23539,80 +22415,6 @@
    "s1_after": 7,
    "s2_before": 19,
    "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261001--23.37_-48.18",
-  "hazard": "flood",
-  "lon": -48.1847,
-  "lat": -23.3718,
-  "bbox": [
-   -53.109,
-   -25.4896,
-   -44.1614,
-   -19.7823
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-01",
-  "event_end": "2026-10-26",
-  "place": "",
-  "country": "Brazil",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104216",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=6&eventtype=FL",
-    "title": "Flood in Brazil (Green alert)",
-    "date": "2026-10-01",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Brazil (2026-10-01)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -48.33149,
-      -23.50746
-     ],
-     [
-      -48.03791,
-      -23.50746
-     ],
-     [
-      -48.03791,
-      -23.23614
-     ],
-     [
-      -48.33149,
-      -23.23614
-     ],
-     [
-      -48.33149,
-      -23.50746
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 903.045,
-  "before": "2026-08-27/2026-09-26",
-  "after": "2026-10-16/2026-10-28",
-  "scenes": {
-   "s1_before": 8,
-   "s1_after": 3,
-   "s2_before": 9,
-   "s2_after": 6
   },
   "sensors": [
    "s1",
@@ -25616,6 +24418,80 @@
    "s1_before": 6,
    "s1_after": 2,
    "s2_before": 8,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261204-28.81_-81.27",
+  "hazard": "flood",
+  "lon": -81.2680223,
+  "lat": 28.8117345,
+  "bbox": [
+   -81.347073,
+   28.738969,
+   -81.203167,
+   28.829248
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-04",
+  "event_end": "2026-12-04",
+  "place": "Sanford, Florida",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.clickorlando.com/news/local/2026/12/04/sanford-pushes-to-bring-business-back-to-downtown-amid-lake-monroe-flooding/",
+    "title": "Sanford pushes to bring business back to downtown amid Lake Monroe flooding",
+    "outlet": "clickorlando.com",
+    "date": "2026-12-04",
+    "quote": "Two weeks after historic rainfall led to Lake Monroe spilling over the seawall",
+    "detail": "Flooding has led to misconceptions that downtown Sanford is underwater, resulting in a 30 to 40 percent drop in business for some merchants during the holiday season. Some areas near the lake have been affected by flooding, but shops and restaurants along First Street remain dry and open."
+   }
+  ],
+  "first_seen": "2026-12-06",
+  "updated": "2026-12-06",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Sanford, Florida, US (2026-12-04)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -81.34707,
+      28.73897
+     ],
+     [
+      -81.20317,
+      28.73897
+     ],
+     [
+      -81.20317,
+      28.82925
+     ],
+     [
+      -81.34707,
+      28.82925
+     ],
+     [
+      -81.34707,
+      28.73897
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 140.478,
+  "before": "2026-10-30/2026-11-29",
+  "after": "2026-12-04/2026-12-13",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 1,
+   "s2_before": 3,
    "s2_after": 0
   },
   "sensors": [
@@ -29200,7 +28076,7 @@
   },
   "aoi_km2": 224.947,
   "before": "2026-10-29/2026-12-06",
-  "after": "2026-12-10/2026-12-12",
+  "after": "2026-12-10/2026-12-13",
   "scenes": {
    "s1_before": 4,
    "s1_after": 0,
@@ -29269,86 +28145,11 @@
   },
   "aoi_km2": 224.856,
   "before": "2026-10-28/2026-12-05",
-  "after": "2026-12-09/2026-12-12",
+  "after": "2026-12-09/2026-12-13",
   "scenes": {
    "s1_before": 6,
    "s1_after": 0,
    "s2_before": 16,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261204-28.81_-81.27",
-  "hazard": "flood",
-  "lon": -81.2680223,
-  "lat": 28.8117345,
-  "bbox": [
-   -81.347073,
-   28.738969,
-   -81.203167,
-   28.829248
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-04",
-  "event_end": "2026-12-04",
-  "place": "Sanford, Florida",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.clickorlando.com/news/local/2026/12/04/sanford-pushes-to-bring-business-back-to-downtown-amid-lake-monroe-flooding/",
-    "title": "Sanford pushes to bring business back to downtown amid Lake Monroe flooding",
-    "outlet": "clickorlando.com",
-    "date": "2026-12-04",
-    "quote": "Two weeks after historic rainfall led to Lake Monroe spilling over the seawall",
-    "detail": "Flooding has led to misconceptions that downtown Sanford is underwater, resulting in a 30 to 40 percent drop in business for some merchants during the holiday season. Some areas near the lake have been affected by flooding, but shops and restaurants along First Street remain dry and open."
-   }
-  ],
-  "first_seen": "2026-12-06",
-  "updated": "2026-12-06",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Sanford, Florida, US (2026-12-04)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -81.34707,
-      28.73897
-     ],
-     [
-      -81.20317,
-      28.73897
-     ],
-     [
-      -81.20317,
-      28.82925
-     ],
-     [
-      -81.34707,
-      28.82925
-     ],
-     [
-      -81.34707,
-      28.73897
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 140.478,
-  "before": "2026-10-30/2026-11-29",
-  "after": "2026-12-04/2026-12-12",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 3,
    "s2_after": 0
   },
   "sensors": [
@@ -29447,7 +28248,7 @@
   },
   "aoi_km2": 903.343,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-12"
+  "after": "2026-11-30/2026-12-13"
  },
  {
   "id": "wi-20261106-44.11_-71.52",
@@ -29530,7 +28331,7 @@
   },
   "aoi_km2": 906.043,
   "before": "2026-09-27/2026-11-04",
-  "after": "2026-11-08/2026-12-12"
+  "after": "2026-11-08/2026-12-13"
  },
  {
   "id": "wi-20261205--20.73_136.41",
@@ -29597,7 +28398,7 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-26/2026-12-03",
-  "after": "2026-12-10/2026-12-12"
+  "after": "2026-12-10/2026-12-13"
  },
  {
   "id": "wi-20261204-9.18_32.66",
@@ -29656,7 +28457,7 @@
   },
   "aoi_km2": 224.919,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-06/2026-12-12"
+  "after": "2026-12-11/2026-12-13"
  },
  {
   "id": "wi-20261203--18.77_145.70",
@@ -29715,7 +28516,7 @@
   },
   "aoi_km2": 225.249,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-06/2026-12-12"
+  "after": "2026-12-06/2026-12-13"
  },
  {
   "id": "wi-20261129--19.26_123.84",
@@ -29782,7 +28583,7 @@
   },
   "aoi_km2": 225.212,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-06/2026-12-12"
+  "after": "2026-12-06/2026-12-13"
  },
  {
   "id": "wi-20261127-15.82_-0.17",
@@ -29841,7 +28642,7 @@
   },
   "aoi_km2": 225.574,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-30/2026-12-12"
+  "after": "2026-11-30/2026-12-13"
  },
  {
   "id": "wi-20261118--15.52_142.81",
@@ -29900,7 +28701,7 @@
   },
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
-  "after": "2026-11-26/2026-12-12"
+  "after": "2026-11-26/2026-12-13"
  },
  {
   "id": "wi-20261107--19.70_124.79",
@@ -29991,7 +28792,7 @@
   },
   "aoi_km2": 225.364,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-10/2026-12-12"
+  "after": "2026-11-10/2026-12-13"
  },
  {
   "id": "wi-20261107--20.99_123.78",
@@ -30050,7 +28851,7 @@
   },
   "aoi_km2": 225.243,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-10/2026-12-12"
+  "after": "2026-11-10/2026-12-13"
  },
  {
   "id": "wi-20261105--19.12_125.17",
@@ -30133,7 +28934,7 @@
   },
   "aoi_km2": 225.453,
   "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-09/2026-12-12"
+  "after": "2026-11-09/2026-12-13"
  },
  {
   "id": "wi-20261104--20.12_136.55",
@@ -30200,7 +29001,7 @@
   },
   "aoi_km2": 225.329,
   "before": "2026-09-25/2026-11-02",
-  "after": "2026-11-09/2026-12-12"
+  "after": "2026-11-09/2026-12-13"
  },
  {
   "id": "wi-20261028--21.15_23.35",
@@ -30275,7 +29076,7 @@
   },
   "aoi_km2": 225.552,
   "before": "2026-09-18/2026-10-26",
-  "after": "2026-11-06/2026-12-12"
+  "after": "2026-11-06/2026-12-13"
  },
  {
   "id": "wi-20261028-31.09_-89.10",
@@ -30417,141 +29218,7 @@
   },
   "aoi_km2": 225.745,
   "before": "2026-09-17/2026-10-25",
-  "after": "2026-11-07/2026-12-12"
- },
- {
-  "id": "wi-20261023--21.00_128.87",
-  "hazard": "wildfire",
-  "lon": 128.8653,
-  "lat": -21.003,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-23",
-  "event_end": "2026-10-28",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033134",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033134&episodeid=1&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 24826 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033146",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033146&episodeid=11&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-23",
-    "detail": "Green impact for forestfire in 11953 ha"
-   }
-  ],
-  "first_seen": "2026-10-24",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-23)",
-  "task": "wildfire",
-  "status": "too recent",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      128.79313,
-      -21.07083
-     ],
-     [
-      128.93747,
-      -21.07083
-     ],
-     [
-      128.93747,
-      -20.93517
-     ],
-     [
-      128.79313,
-      -20.93517
-     ],
-     [
-      128.79313,
-      -21.07083
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.221,
-  "before": "2026-09-13/2026-10-21",
-  "after": "2026-10-29/2026-12-08"
- },
- {
-  "id": "wi-20261022-13.80_0.14",
-  "hazard": "wildfire",
-  "lon": 0.1364,
-  "lat": 13.7989,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-22",
-  "event_end": "2026-10-30",
-  "place": "",
-  "country": "Burkina Faso",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033086",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033086&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Burkina Faso (Green alert)",
-    "date": "2026-10-22",
-    "detail": "Green impact for forestfire in 16800 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033245",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033245&episodeid=4&eventtype=WF",
-    "title": "Forest fires in Niger, Burkina Faso (Green alert)",
-    "date": "2026-10-24",
-    "detail": "Green impact for forestfire in 11885 ha"
-   }
-  ],
-  "first_seen": "2026-10-23",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Burkina Faso (2026-10-22)",
-  "task": "wildfire",
-  "status": "too recent",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      0.06702,
-      13.73107
-     ],
-     [
-      0.20578,
-      13.73107
-     ],
-     [
-      0.20578,
-      13.86673
-     ],
-     [
-      0.06702,
-      13.86673
-     ],
-     [
-      0.06702,
-      13.73107
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.547,
-  "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-31/2026-12-10"
+  "after": "2026-11-07/2026-12-13"
  },
  {
   "id": "wi-20261021--18.60_123.71",
@@ -30626,82 +29293,7 @@
   },
   "aoi_km2": 225.174,
   "before": "2026-09-11/2026-10-19",
-  "after": "2026-11-08/2026-12-12"
- },
- {
-  "id": "wi-20261020--21.91_123.41",
-  "hazard": "wildfire",
-  "lon": 123.411,
-  "lat": -21.9142,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-20",
-  "event_end": "2026-10-26",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033003",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033003&episodeid=2&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-20",
-    "detail": "Green impact for forestfire in 11732 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033019",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033019&episodeid=4&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-20",
-    "detail": "Green impact for forestfire in 10136 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033095",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033095&episodeid=12&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-10-20",
-    "detail": "Green impact for forestfire in 15164 ha"
-   }
-  ],
-  "first_seen": "2026-10-21",
-  "updated": "2026-10-28",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-10-20)",
-  "task": "wildfire",
-  "status": "too recent",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      123.33838,
-      -21.98203
-     ],
-     [
-      123.48362,
-      -21.98203
-     ],
-     [
-      123.48362,
-      -21.84637
-     ],
-     [
-      123.33838,
-      -21.84637
-     ],
-     [
-      123.33838,
-      -21.98203
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.255,
-  "before": "2026-09-10/2026-10-18",
-  "after": "2026-10-27/2026-12-06"
+  "after": "2026-11-08/2026-12-13"
  },
  {
   "id": "wi-20261108-47.66_-117.42",
@@ -30775,7 +29367,7 @@
   },
   "aoi_km2": 430.751,
   "before": "2026-09-29/2026-11-06",
-  "after": "2026-11-11/2026-12-12"
+  "after": "2026-11-11/2026-12-13"
  },
  {
   "id": "wi-20261105-48.01_-120.92",
@@ -30858,7 +29450,7 @@
   },
   "aoi_km2": 32.26,
   "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-08/2026-12-12"
+  "after": "2026-11-08/2026-12-13"
  },
  {
   "id": "wi-20261209--34.06_150.82",
@@ -30923,7 +29515,7 @@
   },
   "aoi_km2": 30.883,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-12"
+  "after": "2026-12-10/2026-12-13"
  },
  {
   "id": "wi-20261209-52.26_1.62",
@@ -30988,7 +29580,7 @@
   },
   "aoi_km2": 25.197,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-12"
+  "after": "2026-12-10/2026-12-13"
  },
  {
   "id": "wi-20261203-47.77_-119.61",
@@ -31053,7 +29645,7 @@
   },
   "aoi_km2": 906.756,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-04/2026-12-12"
+  "after": "2026-12-04/2026-12-13"
  },
  {
   "id": "wi-20261202-49.61_-119.78",
@@ -31118,7 +29710,7 @@
   },
   "aoi_km2": 25.201,
   "before": "2026-10-23/2026-11-30",
-  "after": "2026-12-03/2026-12-12"
+  "after": "2026-12-03/2026-12-13"
  },
  {
   "id": "wi-20261129--28.92_114.72",
@@ -31183,7 +29775,7 @@
   },
   "aoi_km2": 144.538,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-12"
+  "after": "2026-11-30/2026-12-13"
  },
  {
   "id": "wi-20261129-32.14_-94.31",
@@ -31248,7 +29840,7 @@
   },
   "aoi_km2": 903.041,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-12"
+  "after": "2026-11-30/2026-12-13"
  },
  {
   "id": "wi-20261128--34.21_21.59",
@@ -31313,7 +29905,7 @@
   },
   "aoi_km2": 65.381,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-29/2026-12-12"
+  "after": "2026-11-29/2026-12-13"
  },
  {
   "id": "wi-20261125-37.40_-8.32",
@@ -31378,7 +29970,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-10-16/2026-11-23",
-  "after": "2026-11-26/2026-12-12"
+  "after": "2026-11-26/2026-12-13"
  },
  {
   "id": "wi-20261124-38.47_-78.46",
@@ -31443,7 +30035,7 @@
   },
   "aoi_km2": 905.044,
   "before": "2026-10-15/2026-11-22",
-  "after": "2026-11-25/2026-12-12"
+  "after": "2026-11-25/2026-12-13"
  },
  {
   "id": "wi-20261121-36.50_-81.13",
@@ -31508,7 +30100,7 @@
   },
   "aoi_km2": 695.916,
   "before": "2026-10-12/2026-11-19",
-  "after": "2026-11-22/2026-12-12"
+  "after": "2026-11-22/2026-12-13"
  },
  {
   "id": "wi-20261120-36.17_-82.88",
@@ -31573,7 +30165,7 @@
   },
   "aoi_km2": 904.108,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-12"
+  "after": "2026-11-21/2026-12-13"
  },
  {
   "id": "wi-20261120--35.05_150.80",
@@ -31638,7 +30230,7 @@
   },
   "aoi_km2": 87.195,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-12"
+  "after": "2026-11-21/2026-12-13"
  },
  {
   "id": "wi-20261119-36.21_-112.06",
@@ -31712,7 +30304,7 @@
   },
   "aoi_km2": 25.105,
   "before": "2026-10-10/2026-11-17",
-  "after": "2026-11-20/2026-12-12"
+  "after": "2026-11-20/2026-12-13"
  },
  {
   "id": "wi-20261111-38.85_-94.41",
@@ -31777,7 +30369,7 @@
   },
   "aoi_km2": 25.116,
   "before": "2026-10-02/2026-11-09",
-  "after": "2026-11-12/2026-12-12"
+  "after": "2026-11-12/2026-12-13"
  },
  {
   "id": "wi-20261110-50.54_-116.01",
@@ -31842,7 +30434,7 @@
   },
   "aoi_km2": 25.184,
   "before": "2026-10-01/2026-11-08",
-  "after": "2026-11-11/2026-12-12"
+  "after": "2026-11-11/2026-12-13"
  },
  {
   "id": "wi-20261110-38.90_-77.04",
@@ -31907,7 +30499,7 @@
   },
   "aoi_km2": 414.088,
   "before": "2026-10-01/2026-11-08",
-  "after": "2026-11-11/2026-12-12"
+  "after": "2026-11-11/2026-12-13"
  },
  {
   "id": "wi-20261107-54.44_-1.89",
@@ -31972,7 +30564,7 @@
   },
   "aoi_km2": 33.026,
   "before": "2026-09-28/2026-11-05",
-  "after": "2026-11-08/2026-12-12"
+  "after": "2026-11-08/2026-12-13"
  },
  {
   "id": "wi-20261103--2.33_110.99",
@@ -32037,7 +30629,7 @@
   },
   "aoi_km2": 24.98,
   "before": "2026-09-24/2026-11-01",
-  "after": "2026-11-04/2026-12-12"
+  "after": "2026-11-04/2026-12-13"
  },
  {
   "id": "wi-20261102-46.82_-67.92",
@@ -32102,7 +30694,7 @@
   },
   "aoi_km2": 25.164,
   "before": "2026-09-23/2026-10-31",
-  "after": "2026-11-04/2026-12-12"
+  "after": "2026-11-04/2026-12-13"
  },
  {
   "id": "wi-20261030-37.40_-8.32",
