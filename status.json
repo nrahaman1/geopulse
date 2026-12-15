@@ -1,5 +1,5 @@
 {
- "started": "2026-12-14T14:20:37+00:00",
+ "started": "2026-12-15T14:01:23+00:00",
  "sources": {
   "gdacs": {
    "ok": false,
@@ -14,12 +14,12 @@
    "events": 0
   },
   "gdelt": {
-   "ok": false,
-   "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "articles": 3
   },
   "rss:wildfiretoday.com": {
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 2,
+  "read": 6,
   "per_hazard": {
-   "flood": 0,
-   "wildfire": 1,
+   "flood": 2,
+   "wildfire": 3,
    "vegetation": 1
   },
-  "events": 0,
+  "events": 3,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-14T14:25:57+00:00",
- "duration_s": 320,
- "cases": 404,
- "new": 0,
+ "finished": "2026-12-15T14:14:45+00:00",
+ "duration_s": 802,
+ "cases": 393,
+ "new": 2,
  "ok": true
 }
