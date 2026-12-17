@@ -1,9 +1,9 @@
 {
- "started": "2026-12-16T21:09:53+00:00",
+ "started": "2026-12-17T06:00:19+00:00",
  "sources": {
   "gdacs": {
-   "ok": false,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "ok": true,
+   "events": 58
   },
   "cems": {
    "ok": true,
@@ -14,8 +14,8 @@
    "events": 0
   },
   "gdelt": {
-   "ok": false,
-   "error": "OSError: GDELT kept refusing requests (rate limit)"
+   "ok": true,
+   "articles": 3
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -27,22 +27,22 @@
   },
   "rss:news.mongabay.com": {
    "ok": true,
-   "articles": 0
+   "articles": 1
   }
  },
  "news": {
-  "read": 2,
+  "read": 6,
   "per_hazard": {
-   "flood": 0,
-   "wildfire": 2,
-   "vegetation": 0
+   "flood": 1,
+   "wildfire": 4,
+   "vegetation": 1
   },
-  "events": 1,
+  "events": 2,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-16T21:18:15+00:00",
- "duration_s": 503,
- "cases": 385,
- "new": 0,
+ "finished": "2026-12-17T06:17:22+00:00",
+ "duration_s": 1023,
+ "cases": 412,
+ "new": 30,
  "ok": true
 }
