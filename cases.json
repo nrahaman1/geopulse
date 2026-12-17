@@ -803,6 +803,74 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261212--14.02_127.39",
+  "hazard": "wildfire",
+  "lon": 127.3929,
+  "lat": -14.0218,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-12",
+  "event_end": "2026-12-16",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034460",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034460&episodeid=7&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-12",
+    "detail": "Green impact for forestfire in 11438 ha"
+   }
+  ],
+  "first_seen": "2026-12-17",
+  "updated": "2026-12-17",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-12)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      127.32346,
+      -14.08963
+     ],
+     [
+      127.46234,
+      -14.08963
+     ],
+     [
+      127.46234,
+      -13.95397
+     ],
+     [
+      127.32346,
+      -13.95397
+     ],
+     [
+      127.32346,
+      -14.08963
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.163,
+  "before": "2026-11-02/2026-12-10",
+  "after": "2026-12-14/2026-12-17",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 1,
+   "s2_before": 7,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261211--21.87_146.29",
   "hazard": "wildfire",
   "lon": 146.2854,
@@ -27455,75 +27523,6 @@
    "s1_before": 6,
    "s1_after": 0,
    "s2_before": 22,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "wi-20261212--14.02_127.39",
-  "hazard": "wildfire",
-  "lon": 127.3929,
-  "lat": -14.0218,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-12",
-  "event_end": "2026-12-16",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1034460",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034460&episodeid=7&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-12-12",
-    "detail": "Green impact for forestfire in 11438 ha"
-   }
-  ],
-  "first_seen": "2026-12-17",
-  "updated": "2026-12-17",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-12-12)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      127.32346,
-      -14.08963
-     ],
-     [
-      127.46234,
-      -14.08963
-     ],
-     [
-      127.46234,
-      -13.95397
-     ],
-     [
-      127.32346,
-      -13.95397
-     ],
-     [
-      127.32346,
-      -14.08963
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.163,
-  "before": "2026-11-02/2026-12-10",
-  "after": "2026-12-14/2026-12-17",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 7,
    "s2_after": 0
   },
   "sensors": [

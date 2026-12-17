@@ -1,9 +1,9 @@
 {
- "started": "2026-12-17T06:00:19+00:00",
+ "started": "2026-12-17T13:17:11+00:00",
  "sources": {
   "gdacs": {
-   "ok": true,
-   "events": 58
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   "cems": {
    "ok": true,
@@ -14,8 +14,8 @@
    "events": 0
   },
   "gdelt": {
-   "ok": true,
-   "articles": 3
+   "ok": false,
+   "error": "OSError: GDELT kept refusing requests (rate limit)"
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 6,
+  "read": 3,
   "per_hazard": {
-   "flood": 1,
-   "wildfire": 4,
+   "flood": 0,
+   "wildfire": 2,
    "vegetation": 1
   },
-  "events": 2,
+  "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-17T06:17:22+00:00",
- "duration_s": 1023,
+ "finished": "2026-12-17T13:29:41+00:00",
+ "duration_s": 750,
  "cases": 412,
- "new": 30,
+ "new": 0,
  "ok": true
 }
