@@ -874,6 +874,147 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261216--7.46_112.43",
+  "hazard": "flood",
+  "lon": 112.4331,
+  "lat": -7.4628,
+  "bbox": [
+   112.4329,
+   -7.463,
+   112.4332,
+   -7.4626
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-18",
+  "place": "",
+  "country": "Ecuador, Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104325",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+    "title": "Flood in Ecuador, Indonesia (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-19",
+  "updated": "2026-12-19",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Ecuador, Indonesia (2026-12-16)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      112.4104,
+      -7.48541
+     ],
+     [
+      112.4557,
+      -7.48541
+     ],
+     [
+      112.4557,
+      -7.44019
+     ],
+     [
+      112.4104,
+      -7.44019
+     ],
+     [
+      112.4104,
+      -7.48541
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.002,
+  "before": "2026-11-11/2026-12-11",
+  "after": "2026-12-16/2026-12-19",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 0,
+   "s2_before": 3,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261216--29.92_131.34",
+  "hazard": "wildfire",
+  "lon": 131.3374,
+  "lat": -29.9173,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-19",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034570",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034570&episodeid=7&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Green impact for forestfire in 10062 ha"
+   }
+  ],
+  "first_seen": "2026-12-19",
+  "updated": "2026-12-19",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-16)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      131.25967,
+      -29.98513
+     ],
+     [
+      131.41513,
+      -29.98513
+     ],
+     [
+      131.41513,
+      -29.84947
+     ],
+     [
+      131.25967,
+      -29.84947
+     ],
+     [
+      131.25967,
+      -29.98513
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.857,
+  "before": "2026-11-06/2026-12-14",
+  "after": "2026-12-18/2026-12-19",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 12,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261215--14.00_-65.00",
   "hazard": "flood",
   "lon": -65.0,
@@ -954,7 +1095,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1054,7 +1195,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1122,7 +1263,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1230,7 +1371,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1366,7 +1507,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "C\u00f4te d'Ivoire",
   "sources": [
@@ -1450,7 +1591,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -1797,7 +1938,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-10",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Central African Republic, South Sudan",
   "sources": [
@@ -1882,7 +2023,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-09",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -2096,7 +2237,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2241,7 +2382,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -2326,7 +2467,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -2402,7 +2543,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -3097,7 +3238,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -3512,6 +3653,75 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261205--12.29_142.81",
+  "hazard": "wildfire",
+  "lon": 142.8122,
+  "lat": -12.2879,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-05",
+  "event_end": "2026-12-19",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034475",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034475&episodeid=16&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-05",
+    "detail": "Green impact for forestfire in 10078 ha"
+   }
+  ],
+  "first_seen": "2026-12-19",
+  "updated": "2026-12-19",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-05)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      142.74325,
+      -12.35573
+     ],
+     [
+      142.88115,
+      -12.35573
+     ],
+     [
+      142.88115,
+      -12.22007
+     ],
+     [
+      142.74325,
+      -12.22007
+     ],
+     [
+      142.74325,
+      -12.35573
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.17,
+  "before": "2026-10-26/2026-12-03",
+  "after": "2026-12-07/2026-12-19",
+  "scenes": {
+   "s1_before": 9,
+   "s1_after": 3,
+   "s2_before": 14,
+   "s2_after": 6
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261204-9.02_23.54",
   "hazard": "wildfire",
   "lon": 23.5427,
@@ -3672,7 +3882,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -4019,7 +4229,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-03",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -4233,7 +4443,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-03",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -4972,7 +5182,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-01",
-  "event_end": "2026-12-16",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -5015,10 +5225,18 @@
     "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
     "date": "2026-12-09",
     "detail": "Green impact for forestfire in 32514 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034638",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034638&episodeid=1&eventtype=WF",
+    "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
+    "date": "2026-12-10",
+    "detail": "Green impact for forestfire in 10236 ha"
    }
   ],
   "first_seen": "2026-12-08",
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 South Sudan, Central African Republic (2026-12-01)",
@@ -5052,12 +5270,12 @@
   },
   "aoi_km2": 225.002,
   "before": "2026-10-22/2026-11-29",
-  "after": "2026-12-03/2026-12-17",
+  "after": "2026-12-03/2026-12-19",
   "scenes": {
    "s1_before": 6,
    "s1_after": 2,
    "s2_before": 11,
-   "s2_after": 5
+   "s2_after": 7
   },
   "sensors": [
    "s1",
@@ -5504,7 +5722,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Central African Republic, South Sudan, Sudan",
   "sources": [
@@ -24094,6 +24312,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261215-41.63_-90.62",
+  "hazard": "flood",
+  "lon": -90.6164201,
+  "lat": 41.6251843,
+  "bbox": [
+   -90.8998696,
+   41.4493187,
+   -90.31277,
+   41.7765832
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-15",
+  "event_end": "2026-12-16",
+  "place": "Scott County, Iowa",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.kwqc.com:443/2026/12/16/scott-county-communities-expand-weather-sensors-monitor-flooding/",
+    "title": "Scott County communities expand weather sensors to monitor flooding",
+    "outlet": "kwqc.com",
+    "date": "2026-12-16",
+    "quote": "Scott County, Davenport, Bettendorf, and Riverdale are expanding weather and stream monitors from 4 to 11 to improve flash flood preparedness.",
+    "detail": "The expansion of weather and stream monitoring is intended to improve flash flood preparedness, support watershed management planning, and provide data for flood mitigation efforts."
+   }
+  ],
+  "first_seen": "2026-12-17",
+  "updated": "2026-12-17",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Scott County, Iowa, US (2026-12-15)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -90.79668,
+      41.48953
+     ],
+     [
+      -90.43616,
+      41.48953
+     ],
+     [
+      -90.43616,
+      41.76084
+     ],
+     [
+      -90.79668,
+      41.76084
+     ],
+     [
+      -90.79668,
+      41.48953
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 905.478,
+  "before": "2026-11-10/2026-12-10",
+  "after": "2026-12-15/2026-12-19",
+  "scenes": {
+   "s1_before": 1,
+   "s1_after": 0,
+   "s2_before": 32,
+   "s2_after": 3
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261214-35.40_-81.90",
   "hazard": "flood",
   "lon": -81.9023191,
@@ -27838,72 +28130,71 @@
   "status": "waiting for imagery"
  },
  {
-  "id": "fl-20261215-41.63_-90.62",
+  "id": "fl-20261215--17.40_-66.17",
   "hazard": "flood",
-  "lon": -90.6164201,
-  "lat": 41.6251843,
+  "lon": -66.1676,
+  "lat": -17.4012,
   "bbox": [
-   -90.8998696,
-   41.4493187,
-   -90.31277,
-   41.7765832
+   -67.5653,
+   -16.4196,
+   -61.5286,
+   -10.3805
   ],
-  "geometry_from": "news",
+  "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-16",
-  "place": "Scott County, Iowa",
-  "country": "US",
+  "event_end": "2026-12-18",
+  "place": "",
+  "country": "Bolivia",
   "sources": [
    {
-    "kind": "news",
-    "url": "https://www.kwqc.com:443/2026/12/16/scott-county-communities-expand-weather-sensors-monitor-flooding/",
-    "title": "Scott County communities expand weather sensors to monitor flooding",
-    "outlet": "kwqc.com",
-    "date": "2026-12-16",
-    "quote": "Scott County, Davenport, Bettendorf, and Riverdale are expanding weather and stream monitors from 4 to 11 to improve flash flood preparedness.",
-    "detail": "The expansion of weather and stream monitoring is intended to improve flash flood preparedness, support watershed management planning, and provide data for flood mitigation efforts."
+    "kind": "gdacs",
+    "id": "FL1104324",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=2&eventtype=FL",
+    "title": "Flood in Bolivia (Green alert)",
+    "date": "2026-12-15",
+    "detail": "Magnitude 0"
    }
   ],
-  "first_seen": "2026-12-17",
-  "updated": "2026-12-17",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Scott County, Iowa, US (2026-12-15)",
+  "first_seen": "2026-12-19",
+  "updated": "2026-12-19",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Bolivia (2026-12-15)",
   "task": "flood",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      -90.79668,
-      41.48953
+      -66.30808,
+      -16.55526
      ],
      [
-      -90.43616,
-      41.48953
+      -66.02712,
+      -16.55526
      ],
      [
-      -90.43616,
-      41.76084
+      -66.02712,
+      -16.28394
      ],
      [
-      -90.79668,
-      41.76084
+      -66.30808,
+      -16.28394
      ],
      [
-      -90.79668,
-      41.48953
+      -66.30808,
+      -16.55526
      ]
     ]
    ]
   },
-  "aoi_km2": 905.478,
+  "aoi_km2": 902.338,
   "before": "2026-11-10/2026-12-10",
   "after": "2026-12-15/2026-12-19",
   "scenes": {
-   "s1_before": 1,
+   "s1_before": 7,
    "s1_after": 0,
-   "s2_before": 32,
+   "s2_before": 9,
    "s2_after": 0
   },
   "sensors": [
@@ -28095,7 +28386,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-19",
   "place": "",
   "country": "Australia",
   "sources": [
