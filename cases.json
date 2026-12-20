@@ -1088,6 +1088,79 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261216-2.19_99.38",
+  "hazard": "flood",
+  "lon": 99.3812,
+  "lat": 2.1924,
+  "bbox": [
+   96.7204,
+   -1.0336,
+   100.5496,
+   4.4395
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-18",
+  "place": "",
+  "country": "Ecuador, Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104325",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=9&eventtype=FL",
+    "title": "Flood in Ecuador, Indonesia (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-18",
+  "updated": "2026-12-18",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Ecuador, Indonesia (2026-12-16)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      99.24635,
+      2.05674
+     ],
+     [
+      99.51605,
+      2.05674
+     ],
+     [
+      99.51605,
+      2.32806
+     ],
+     [
+      99.24635,
+      2.32806
+     ],
+     [
+      99.24635,
+      2.05674
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 899.396,
+  "before": "2026-11-11/2026-12-11",
+  "after": "2026-12-16/2026-12-20",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 1,
+   "s2_before": 1,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261215--14.00_-65.00",
   "hazard": "flood",
   "lon": -65.0,
@@ -27859,80 +27932,6 @@
    "s2"
   ],
   "status": "ready"
- },
- {
-  "id": "fl-20261216-2.19_99.38",
-  "hazard": "flood",
-  "lon": 99.3812,
-  "lat": 2.1924,
-  "bbox": [
-   96.7204,
-   -1.0336,
-   100.5496,
-   4.4395
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-16",
-  "event_end": "2026-12-18",
-  "place": "",
-  "country": "Ecuador, Indonesia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104325",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=9&eventtype=FL",
-    "title": "Flood in Ecuador, Indonesia (Green alert)",
-    "date": "2026-12-16",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-12-18",
-  "updated": "2026-12-18",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Ecuador, Indonesia (2026-12-16)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      99.24635,
-      2.05674
-     ],
-     [
-      99.51605,
-      2.05674
-     ],
-     [
-      99.51605,
-      2.32806
-     ],
-     [
-      99.24635,
-      2.32806
-     ],
-     [
-      99.24635,
-      2.05674
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 899.396,
-  "before": "2026-11-11/2026-12-11",
-  "after": "2026-12-16/2026-12-20",
-  "scenes": {
-   "s1_before": 7,
-   "s1_after": 0,
-   "s2_before": 1,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
  },
  {
   "id": "wi-20261215-5.83_28.42",
