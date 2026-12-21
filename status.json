@@ -1,9 +1,9 @@
 {
- "started": "2026-12-20T21:42:46+00:00",
+ "started": "2026-12-21T05:48:24+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 85
+   "events": 63
   },
   "cems": {
    "ok": true,
@@ -15,11 +15,11 @@
   },
   "gdelt": {
    "ok": true,
-   "articles": 2
+   "articles": 1
   },
   "rss:wildfiretoday.com": {
    "ok": true,
-   "articles": 0
+   "articles": 1
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
@@ -40,9 +40,9 @@
   "events": 1,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-20T21:55:58+00:00",
- "duration_s": 792,
- "cases": 418,
- "new": 6,
+ "finished": "2026-12-21T05:57:29+00:00",
+ "duration_s": 545,
+ "cases": 412,
+ "new": 0,
  "ok": true
 }
