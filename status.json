@@ -1,9 +1,9 @@
 {
- "started": "2026-12-21T05:48:24+00:00",
+ "started": "2026-12-21T15:36:33+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 63
+   "events": 67
   },
   "cems": {
    "ok": true,
@@ -14,8 +14,8 @@
    "events": 0
   },
   "gdelt": {
-   "ok": true,
-   "articles": 1
+   "ok": false,
+   "error": "OSError: GDELT kept refusing requests (rate limit)"
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
-   "error": "ParseError: XML or text declaration not at start of entity: line 6, column 0"
+   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
   },
   "rss:news.mongabay.com": {
    "ok": true,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 2,
+  "read": 1,
   "per_hazard": {
-   "flood": 1,
+   "flood": 0,
    "wildfire": 1,
    "vegetation": 0
   },
-  "events": 1,
+  "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-21T05:57:29+00:00",
- "duration_s": 545,
- "cases": 412,
- "new": 0,
+ "finished": "2026-12-21T15:45:48+00:00",
+ "duration_s": 556,
+ "cases": 416,
+ "new": 4,
  "ok": true
 }

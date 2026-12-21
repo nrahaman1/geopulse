@@ -732,6 +732,79 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261217-44.11_9.96",
+  "hazard": "flood",
+  "lon": 9.96,
+  "lat": 44.1132,
+  "bbox": [
+   14.1436,
+   41.36,
+   14.234,
+   41.4044
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-17",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Italy",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104328",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104328&episodeid=2&eventtype=FL",
+    "title": "Flood in Italy (Green alert)",
+    "date": "2026-12-17",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-21",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Italy (2026-12-17)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      14.1436,
+      41.35959
+     ],
+     [
+      14.234,
+      41.35959
+     ],
+     [
+      14.234,
+      41.40481
+     ],
+     [
+      14.1436,
+      41.40481
+     ],
+     [
+      14.1436,
+      41.35959
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 37.95,
+  "before": "2026-11-12/2026-12-12",
+  "after": "2026-12-17/2026-12-21",
+  "scenes": {
+   "s1_before": 19,
+   "s1_after": 3,
+   "s2_before": 10,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261216--2.19_-79.89",
   "hazard": "flood",
   "lon": -79.8869,
@@ -1027,7 +1100,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1387,7 +1460,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1560,7 +1633,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1661,7 +1734,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -3890,7 +3963,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -7852,6 +7925,80 @@
   },
   "sensors": [
    "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261127--26.17_-56.00",
+  "hazard": "flood",
+  "lon": -56.0,
+  "lat": -26.1667,
+  "bbox": [
+   -56.8491,
+   -26.7943,
+   -55.2482,
+   -25.5235
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-27",
+  "event_end": "2026-12-20",
+  "place": "",
+  "country": "Paraguay",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104311",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104311&episodeid=9&eventtype=FL",
+    "title": "Flood in Paraguay (Green alert)",
+    "date": "2026-11-27",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-21",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Paraguay (2026-11-27)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -56.15013,
+      -26.30236
+     ],
+     [
+      -55.84987,
+      -26.30236
+     ],
+     [
+      -55.84987,
+      -26.03104
+     ],
+     [
+      -56.15013,
+      -26.03104
+     ],
+     [
+      -56.15013,
+      -26.30236
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 901.856,
+  "before": "2026-10-23/2026-11-22",
+  "after": "2026-12-10/2026-12-21",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 3,
+   "s2_before": 19,
+   "s2_after": 4
+  },
+  "sensors": [
+   "s1",
+   "s2"
   ],
   "status": "ready"
  },
@@ -22397,6 +22544,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261024--6.24_106.78",
+  "hazard": "flood",
+  "lon": 106.7835,
+  "lat": -6.242,
+  "bbox": [
+   106.3147,
+   -6.3745,
+   106.974,
+   -4.9994
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-10-24",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104253",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=126&eventtype=FL",
+    "title": "Flood in Indonesia (Green alert)",
+    "date": "2026-10-24",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-21",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Indonesia (2026-10-24)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      106.64795,
+      -6.37766
+     ],
+     [
+      106.91905,
+      -6.37766
+     ],
+     [
+      106.91905,
+      -6.10634
+     ],
+     [
+      106.64795,
+      -6.10634
+     ],
+     [
+      106.64795,
+      -6.37766
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 900.315,
+  "before": "2026-09-19/2026-10-19",
+  "after": "2026-12-11/2026-12-21",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 2,
+   "s2_before": 26,
+   "s2_after": 3
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261022-12.06_20.89",
   "hazard": "wildfire",
   "lon": 20.8899,
@@ -23792,6 +24013,79 @@
   "sensors": [
    "s1",
    "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20260915--3.44_-79.63",
+  "hazard": "flood",
+  "lon": -79.6283,
+  "lat": -3.4376,
+  "bbox": [
+   -79.7399,
+   -3.5474,
+   -79.5378,
+   -3.3296
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-09-15",
+  "event_end": "2026-12-20",
+  "place": "",
+  "country": "Ecuador",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104167",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=41&eventtype=FL",
+    "title": "Flood in Ecuador (Green alert)",
+    "date": "2026-09-15",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-21",
+  "updated": "2026-12-21",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Ecuador (2026-09-15)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -79.7399,
+      -3.5474
+     ],
+     [
+      -79.5378,
+      -3.5474
+     ],
+     [
+      -79.5378,
+      -3.3296
+     ],
+     [
+      -79.7399,
+      -3.3296
+     ],
+     [
+      -79.7399,
+      -3.5474
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 540.737,
+  "before": "2026-08-11/2026-09-10",
+  "after": "2026-12-10/2026-12-21",
+  "scenes": {
+   "s1_before": 14,
+   "s1_after": 3,
+   "s2_before": 3,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
   ],
   "status": "ready"
  },
