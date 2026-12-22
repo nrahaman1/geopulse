@@ -659,6 +659,79 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261220--4.46_15.23",
+  "hazard": "flood",
+  "lon": 15.2291,
+  "lat": -4.4557,
+  "bbox": [
+   15.3362,
+   -4.3987,
+   15.3674,
+   -4.379
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-20",
+  "event_end": "2026-12-22",
+  "place": "",
+  "country": "Democratic Republic of Congo",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104329",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL",
+    "title": "Flood in Democratic Republic of Congo (Green alert)",
+    "date": "2026-12-20",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Democratic Republic of Congo (2026-12-20)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      15.32928,
+      -4.41146
+     ],
+     [
+      15.37432,
+      -4.41146
+     ],
+     [
+      15.37432,
+      -4.36624
+     ],
+     [
+      15.32928,
+      -4.36624
+     ],
+     [
+      15.32928,
+      -4.41146
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 24.979,
+  "before": "2026-11-15/2026-12-15",
+  "after": "2026-12-20/2026-12-22",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 1,
+   "s2_before": 1,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261217-44.41_9.16",
   "hazard": "flood",
   "lon": 9.158,
@@ -744,7 +817,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Italy",
   "sources": [
@@ -812,7 +885,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Senegal",
   "sources": [
@@ -881,7 +954,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1237,7 +1310,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1525,6 +1598,143 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261216-7.82_19.65",
+  "hazard": "wildfire",
+  "lon": 19.6513,
+  "lat": 7.8222,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-22",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034646",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034646&episodeid=6&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Green impact for forestfire in 10327 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-12-16)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      19.58329,
+      7.75437
+     ],
+     [
+      19.71931,
+      7.75437
+     ],
+     [
+      19.71931,
+      7.89003
+     ],
+     [
+      19.58329,
+      7.89003
+     ],
+     [
+      19.58329,
+      7.75437
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.018,
+  "before": "2026-11-06/2026-12-14",
+  "after": "2026-12-18/2026-12-22",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 1,
+   "s2_before": 9,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261216-8.43_23.49",
+  "hazard": "wildfire",
+  "lon": 23.4853,
+  "lat": 8.4325,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-22",
+  "place": "",
+  "country": "Central African Republic, Sudan",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034647",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034647&episodeid=9&eventtype=WF",
+    "title": "Forest fires in Central African Republic, Sudan (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Green impact for forestfire in 10605 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic, Sudan (2026-12-16)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      23.41719,
+      8.36467
+     ],
+     [
+      23.55341,
+      8.36467
+     ],
+     [
+      23.55341,
+      8.50033
+     ],
+     [
+      23.41719,
+      8.50033
+     ],
+     [
+      23.41719,
+      8.36467
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.31,
+  "before": "2026-11-06/2026-12-14",
+  "after": "2026-12-18/2026-12-22",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 0,
+   "s2_before": 10,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261215--14.00_-65.00",
   "hazard": "flood",
   "lon": -65.0,
@@ -1605,7 +1815,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1778,7 +1988,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1879,7 +2089,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -1930,6 +2140,14 @@
     "title": "Forest fires in South Sudan (Green alert)",
     "date": "2026-12-17",
     "detail": "Green impact for forestfire in 15134 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034670",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034670&episodeid=6&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Green impact for forestfire in 10302 ha"
    }
   ],
   "first_seen": "2026-12-19",
@@ -1972,7 +2190,7 @@
    "s1_before": 6,
    "s1_after": 1,
    "s2_before": 8,
-   "s2_after": 1
+   "s2_after": 2
   },
   "sensors": [
    "s1",
@@ -2056,7 +2274,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Chad",
   "sources": [
@@ -2192,7 +2410,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2445,7 +2663,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "C\u00f4te d'Ivoire",
   "sources": [
@@ -2529,7 +2747,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -2585,6 +2803,75 @@
    "s2_after": 2
   },
   "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261212-5.91_27.96",
+  "hazard": "wildfire",
+  "lon": 27.9578,
+  "lat": 5.9094,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-12",
+  "event_end": "2026-12-22",
+  "place": "",
+  "country": "South Sudan",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034654",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034654&episodeid=8&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-12",
+    "detail": "Green impact for forestfire in 10023 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 South Sudan (2026-12-12)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      27.89007,
+      5.84157
+     ],
+     [
+      28.02553,
+      5.84157
+     ],
+     [
+      28.02553,
+      5.97723
+     ],
+     [
+      27.89007,
+      5.97723
+     ],
+     [
+      27.89007,
+      5.84157
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.91,
+  "before": "2026-11-02/2026-12-10",
+  "after": "2026-12-14/2026-12-22",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 2,
+   "s2_before": 16,
+   "s2_after": 6
+  },
+  "sensors": [
+   "s1",
    "s2"
   ],
   "status": "ready"
@@ -2876,7 +3163,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-11",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -2953,7 +3240,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-10",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Central African Republic, South Sudan",
   "sources": [
@@ -3208,7 +3495,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-09",
-  "event_end": "2026-12-19",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -3219,10 +3506,26 @@
     "title": "Forest fires in South Sudan (Green alert)",
     "date": "2026-12-09",
     "detail": "Green impact for forestfire in 10188 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034720",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034720&episodeid=1&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-13",
+    "detail": "Green impact for forestfire in 12011 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034649",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034649&episodeid=6&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-14",
+    "detail": "Green impact for forestfire in 10326 ha"
    }
   ],
   "first_seen": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 South Sudan (2026-12-09)",
@@ -3256,12 +3559,12 @@
   },
   "aoi_km2": 225.465,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-11/2026-12-17",
+  "after": "2026-12-11/2026-12-22",
   "scenes": {
    "s1_before": 5,
-   "s1_after": 1,
+   "s1_after": 2,
    "s2_before": 23,
-   "s2_after": 7
+   "s2_after": 15
   },
   "sensors": [
    "s1",
@@ -3345,7 +3648,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -3506,7 +3809,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -3591,7 +3894,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -3809,7 +4112,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-07",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -4141,7 +4444,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-07",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -4448,7 +4751,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -4459,10 +4762,18 @@
     "title": "Forest fires in Ghana (Green alert)",
     "date": "2026-12-06",
     "detail": "Green impact for forestfire in 10076 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034678",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034678&episodeid=5&eventtype=WF",
+    "title": "Forest fires in Ghana (Green alert)",
+    "date": "2026-12-15",
+    "detail": "Green impact for forestfire in 10840 ha"
    }
   ],
   "first_seen": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Ghana (2026-12-06)",
@@ -4496,12 +4807,12 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-27/2026-12-04",
-  "after": "2026-12-08/2026-12-20",
+  "after": "2026-12-08/2026-12-22",
   "scenes": {
    "s1_before": 12,
    "s1_after": 3,
    "s2_before": 20,
-   "s2_after": 8
+   "s2_after": 10
   },
   "sensors": [
    "s1",
@@ -4793,7 +5104,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-05",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -5661,7 +5972,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-03",
-  "event_end": "2026-12-17",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -5672,10 +5983,18 @@
     "title": "Forest fires in Ghana (Green alert)",
     "date": "2026-12-03",
     "detail": "Green impact for forestfire in 16359 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034563",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034563&episodeid=9&eventtype=WF",
+    "title": "Forest fires in Ghana (Green alert)",
+    "date": "2026-12-13",
+    "detail": "Green impact for forestfire in 13676 ha"
    }
   ],
   "first_seen": "2026-12-11",
-  "updated": "2026-12-11",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Ghana (2026-12-03)",
@@ -5709,12 +6028,12 @@
   },
   "aoi_km2": 225.194,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-05/2026-12-11",
+  "after": "2026-12-05/2026-12-22",
   "scenes": {
    "s1_before": 18,
-   "s1_after": 2,
+   "s1_after": 6,
    "s2_before": 11,
-   "s2_after": 1
+   "s2_after": 5
   },
   "sensors": [
    "s1",
@@ -6485,7 +6804,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-01",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -7025,7 +7344,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Central African Republic, South Sudan, Sudan",
   "sources": [
@@ -22216,7 +22535,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-10-24",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-22",
   "place": "",
   "country": "Indonesia",
   "sources": [
@@ -24359,6 +24678,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261221-37.71_-122.31",
+  "hazard": "flood",
+  "lon": -122.3077942,
+  "lat": 37.7140291,
+  "bbox": [
+   -122.5074198,
+   37.4459815,
+   -122.0339246,
+   37.9830932
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-21",
+  "event_end": "2026-12-21",
+  "place": "San Francisco Bay, Marin County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.whro.org/2026-12-21/el-nino-flooding-raises-a-tough-question-should-communities-move",
+    "title": "El Ni\u00f1o flooding raises a tough question : should communities move ? ",
+    "outlet": "whro.org",
+    "date": "2026-12-21",
+    "quote": "Roads flooded in San Francisco Bay's Marin County in November, when a high tide rose a foot above normal due to the powerful El Ni\u00f1o.",
+    "detail": "The extreme water levels are forcing tough conversations in San Rafael, as well as other waterfront cities on the West Coast. Studies show it's just a preview of future flooding, as sea levels continue to rise with climate change."
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 San Francisco Bay, Marin County, United States (2026-12-21)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.47813,
+      37.57837
+     ],
+     [
+      -122.13746,
+      37.57837
+     ],
+     [
+      -122.13746,
+      37.84968
+     ],
+     [
+      -122.47813,
+      37.84968
+     ],
+     [
+      -122.47813,
+      37.57837
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 903.883,
+  "before": "2026-11-16/2026-12-16",
+  "after": "2026-12-21/2026-12-22",
+  "scenes": {
+   "s1_before": 16,
+   "s1_after": 0,
+   "s2_before": 4,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261219--0.44_-80.38",
   "hazard": "flood",
   "lon": -80.3761409,
@@ -24576,6 +24969,81 @@
    "s2_after": 2
   },
   "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261210-54.64_-3.55",
+  "hazard": "flood",
+  "lon": -3.5453529,
+  "lat": 54.64338,
+  "bbox": [
+   -3.5800622,
+   54.5964337,
+   -3.4959262,
+   54.6709228
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-10",
+  "event_end": "2026-12-18",
+  "place": "Workington, Cumberland",
+  "country": "England",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.newsandstar.co.uk/news/26835371.workington-m-s-foodhall-plans-see-flood-objection-withdrawn/",
+    "title": "Workington M & S Foodhall plans see flood objection withdrawn",
+    "outlet": "newsandstar.co.uk",
+    "date": "2026-12-22",
+    "quote": "Cumberland Council's lead local flood authority has dropped its objection to the proposed development on land west of Derwent Howe Retail Park following the submission of revised drainage plans.",
+    "detail": "The revised Flood Risk Assessment and Drainage Strategy have been accepted, and the flood authority considers that the proposed development can be adequately drained without increasing flood risk elsewhere."
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Workington, Cumberland, England (2026-12-10)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -3.58006,
+      54.59643
+     ],
+     [
+      -3.49593,
+      54.59643
+     ],
+     [
+      -3.49593,
+      54.67092
+     ],
+     [
+      -3.58006,
+      54.67092
+     ],
+     [
+      -3.58006,
+      54.59643
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 45.014,
+  "before": "2026-11-05/2026-12-05",
+  "after": "2026-12-10/2026-12-22",
+  "scenes": {
+   "s1_before": 19,
+   "s1_after": 8,
+   "s2_before": 6,
+   "s2_after": 3
+  },
+  "sensors": [
+   "s1",
    "s2"
   ],
   "status": "ready"
@@ -27881,64 +28349,295 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261216-7.82_19.65",
-  "hazard": "wildfire",
-  "lon": 19.6513,
-  "lat": 7.8222,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-16",
-  "event_end": "2026-12-21",
-  "place": "",
-  "country": "Central African Republic",
+  "id": "fl-20261222-33.22_-97.13",
+  "hazard": "flood",
+  "lon": -97.1330431,
+  "lat": 33.215038,
+  "bbox": [
+   -97.2665095,
+   33.1174926,
+   -97.0239419,
+   33.3582405
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Rugby Lane, Denton",
+  "country": "US",
   "sources": [
    {
-    "kind": "gdacs",
-    "id": "WF1034646",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034646&episodeid=6&eventtype=WF",
-    "title": "Forest fires in Central African Republic (Green alert)",
-    "date": "2026-12-16",
-    "detail": "Green impact for forestfire in 10327 ha"
+    "kind": "news",
+    "url": "https://dentonrc.com/news/denton/old-north-park-neighbors-still-seek-financial-retribution-for-2025-flooding-caused-by-construction/article_76cd77cf-a450-4013-98f0-72871ca80e18.html",
+    "title": "Old North Park neighbors still seek financial retribution for 2025 flooding caused by construction",
+    "outlet": "dentonrc.com",
+    "date": "2026-12-22",
+    "quote": "Rain led to flooding in April 2025 between houses on Rugby Lane and The Weldon, an apartment complex that was under construction.",
+    "detail": "flooding"
    }
   ],
   "first_seen": "2026-12-22",
   "updated": "2026-12-22",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Central African Republic (2026-12-16)",
-  "task": "wildfire",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Rugby Lane, Denton, US (2026-12-22)",
+  "task": "flood",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      19.58329,
-      7.75437
+      -97.26651,
+      33.11749
      ],
      [
-      19.71931,
-      7.75437
+      -97.02394,
+      33.11749
      ],
      [
-      19.71931,
-      7.89003
+      -97.02394,
+      33.35824
      ],
      [
-      19.58329,
-      7.89003
+      -97.26651,
+      33.35824
      ],
      [
-      19.58329,
-      7.75437
+      -97.26651,
+      33.11749
      ]
     ]
    ]
   },
-  "aoi_km2": 225.018,
-  "before": "2026-11-06/2026-12-14",
-  "after": "2026-12-18/2026-12-22",
+  "aoi_km2": 603.621,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-22",
   "scenes": {
-   "s1_before": 6,
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 21,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "fl-20261222-36.87_-121.82",
+  "hazard": "flood",
+  "lon": -121.8183169,
+  "lat": 36.8673852,
+  "bbox": [
+   -121.8383169,
+   36.8473852,
+   -121.7983169,
+   36.8873852
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Pajaro Dunes, Santa Cruz County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.ksbw.com/article/pajaro-dunes-king-tides-flooding-santa-cruz-county/74764879",
+    "title": "King tides flood Pajaro Dunes again in Santa Cruz County as drivers ignore warnings",
+    "outlet": "ksbw.com",
+    "date": "2026-12-22",
+    "quote": "High tides flooded the Pajaro Dunes area for the second time in less than a month",
+    "detail": "Drivers ignored warnings, and there were concerns about electric cars being undrivable in flooding. Officials mentioned ongoing efforts to address road issues and create flood zone areas."
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Pajaro Dunes, Santa Cruz County, United States (2026-12-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -121.84639,
+      36.84478
+     ],
+     [
+      -121.79025,
+      36.84478
+     ],
+     [
+      -121.79025,
+      36.88999
+     ],
+     [
+      -121.84639,
+      36.88999
+     ],
+     [
+      -121.84639,
+      36.84478
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.102,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-22",
+  "scenes": {
+   "s1_before": 12,
+   "s1_after": 0,
+   "s2_before": 8,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "fl-20261222-28.72_-81.24",
+  "hazard": "flood",
+  "lon": -81.2353683,
+  "lat": 28.7225829,
+  "bbox": [
+   -81.4597364,
+   28.6105084,
+   -80.986985,
+   28.879227
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Central Florida Zoo, Seminole County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.clickorlando.com/news/local/2026/12/22/central-florida-zoo-eyes-jan-1-reopening-date-maybe-sooner-after-flooding-forced-its-closure/",
+    "title": "Central Florida Zoo eyes Jan . 1 reopening date , maybe sooner , after flooding forced its closure",
+    "outlet": "clickorlando.com",
+    "date": "2026-12-22",
+    "quote": "floodwaters from Lake Monroe moved into the property",
+    "detail": "closure of the Central Florida Zoo, financial losses, and disruption of events like the Asian Lantern Festival"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Central Florida Zoo, Seminole County, United States (2026-12-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -81.38905,
+      28.61051
+     ],
+     [
+      -81.08168,
+      28.61051
+     ],
+     [
+      -81.08168,
+      28.87923
+     ],
+     [
+      -81.38905,
+      28.87923
+     ],
+     [
+      -81.38905,
+      28.61051
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 893.462,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-22",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 1,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "fl-20261222-32.72_-117.16",
+  "hazard": "flood",
+  "lon": -117.1638284,
+  "lat": 32.7157062,
+  "bbox": [
+   -117.3098161,
+   32.5347979,
+   -116.9057417,
+   33.114194
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "San Diego, San Diego County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.10news.com/news/local-news/historic-gaslamp-bar-flooded-after-downtown-san-diego-water-main-break",
+    "title": "Historic Gaslamp bar flooded after downtown San Diego water main break",
+    "outlet": "10news.com",
+    "date": "2026-12-22",
+    "quote": "Crews are racing to repair a 12-inch water main that burst in downtown San Diego early Monday morning, flooding nearby businesses",
+    "detail": "Flooding of businesses, disruption of traffic, closure of Tivoli Bar and Grill due to water damage"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 San Diego, San Diego County, United States (2026-12-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -117.32398,
+      32.58005
+     ],
+     [
+      -117.00368,
+      32.58005
+     ],
+     [
+      -117.00368,
+      32.85136
+     ],
+     [
+      -117.32398,
+      32.85136
+     ],
+     [
+      -117.32398,
+      32.58005
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 902.789,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-22",
+  "scenes": {
+   "s1_before": 23,
    "s1_after": 0,
    "s2_before": 9,
    "s2_after": 0
@@ -29017,6 +29716,130 @@
   "aoi_km2": 32.26,
   "before": "2026-09-26/2026-11-03",
   "after": "2026-11-08/2026-12-18"
+ },
+ {
+  "id": "wi-20261222--37.56_143.86",
+  "hazard": "wildfire",
+  "lon": 143.8605645,
+  "lat": -37.5623013,
+  "bbox": [
+   143.7005645,
+   -37.7223013,
+   144.0205645,
+   -37.4023013
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Ballarat, Victoria",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.smh.com.au/national/victorian-residents-told-to-leave-as-bushfire-burns-out-of-control-20261222-p61obh.html",
+    "title": "Victorian residents told to leave as bushfire burns out of control",
+    "outlet": "smh.com.au",
+    "date": "2026-12-22",
+    "quote": "Residents near Ballarat have been told to leave as an out-of-control bushfire burns during a pre-Christmas heatwave.",
+    "detail": "Residents told to leave"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Ballarat, Victoria, Australia (2026-12-22)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      143.70056,
+      -37.69796
+     ],
+     [
+      144.02056,
+      -37.69796
+     ],
+     [
+      144.02056,
+      -37.42665
+     ],
+     [
+      143.70056,
+      -37.42665
+     ],
+     [
+      143.70056,
+      -37.69796
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "wi-20261222-49.50_-119.59",
+  "hazard": "wildfire",
+  "lon": -119.593249,
+  "lat": 49.5003268,
+  "bbox": [
+   -119.6166799,
+   49.4224574,
+   -119.5146863,
+   49.5559042
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Penticton, British Columbia",
+  "country": "Canada",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.pentictonherald.ca/news/article_e4c8ee76-b186-4bfd-855a-08e37046c2fc.html",
+    "title": "Penticton tourism reports strong growth in 2026 despite wildfire disruption",
+    "outlet": "pentictonherald.ca",
+    "date": "2026-12-22",
+    "quote": "The wildfire created significant challenges for the community and surrounding tourism businesses.",
+    "detail": "The wildfire disrupted tourism activities, particularly in August, leading to reduced visitor numbers during that month. However, visitation rebounded in September and October, and the overall economic impact remains uncertain as Visit Penticton does not have an estimate of the wildfire's financial "
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Penticton, British Columbia, Canada (2026-12-22)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -119.61668,
+      49.42246
+     ],
+     [
+      -119.51469,
+      49.42246
+     ],
+     [
+      -119.51469,
+      49.5559
+     ],
+     [
+      -119.61668,
+      49.5559
+     ],
+     [
+      -119.61668,
+      49.42246
+     ]
+    ]
+   ]
+  }
  },
  {
   "id": "wi-20261214-40.35_-90.07",
