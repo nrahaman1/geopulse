@@ -1,9 +1,9 @@
 {
- "started": "2026-12-21T15:36:33+00:00",
+ "started": "2026-12-22T00:43:33+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
-   "events": 67
+   "events": 63
   },
   "cems": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+   "error": "ParseError: XML or text declaration not at start of entity: line 6, column 0"
   },
   "rss:news.mongabay.com": {
    "ok": true,
@@ -40,9 +40,9 @@
   "events": 0,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-21T15:45:48+00:00",
- "duration_s": 556,
- "cases": 416,
- "new": 4,
+ "finished": "2026-12-22T00:50:18+00:00",
+ "duration_s": 404,
+ "cases": 409,
+ "new": 5,
  "ok": true
 }

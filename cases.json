@@ -805,6 +805,143 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261217-13.25_-12.85",
+  "hazard": "wildfire",
+  "lon": -12.8533,
+  "lat": 13.2544,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-17",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Senegal",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034626",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034626&episodeid=5&eventtype=WF",
+    "title": "Forest fires in Senegal (Green alert)",
+    "date": "2026-12-17",
+    "detail": "Green impact for forestfire in 12019 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Senegal (2026-12-17)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -12.92252,
+      13.18657
+     ],
+     [
+      -12.78408,
+      13.18657
+     ],
+     [
+      -12.78408,
+      13.32223
+     ],
+     [
+      -12.92252,
+      13.32223
+     ],
+     [
+      -12.92252,
+      13.18657
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.296,
+  "before": "2026-11-07/2026-12-15",
+  "after": "2026-12-19/2026-12-22",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 1,
+   "s2_before": 5,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261217-8.58_22.87",
+  "hazard": "wildfire",
+  "lon": 22.8703,
+  "lat": 8.5794,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-17",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034691",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034691&episodeid=1&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-17",
+    "detail": "Green impact for forestfire in 10756 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-12-17)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      22.80216,
+      8.51157
+     ],
+     [
+      22.93844,
+      8.51157
+     ],
+     [
+      22.93844,
+      8.64723
+     ],
+     [
+      22.80216,
+      8.64723
+     ],
+     [
+      22.80216,
+      8.51157
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.144,
+  "before": "2026-11-07/2026-12-15",
+  "after": "2026-12-19/2026-12-22",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 25,
+   "s2_after": 4
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261216--2.19_-79.89",
   "hazard": "flood",
   "lon": -79.8869,
@@ -1111,10 +1248,18 @@
     "title": "Forest fires in Australia (Green alert)",
     "date": "2026-12-16",
     "detail": "Green impact for forestfire in 10062 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034607",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034607&episodeid=14&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Green impact for forestfire in 32294 ha"
    }
   ],
   "first_seen": "2026-12-19",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Australia (2026-12-16)",
@@ -1148,7 +1293,7 @@
   },
   "aoi_km2": 225.857,
   "before": "2026-11-06/2026-12-14",
-  "after": "2026-12-18/2026-12-19",
+  "after": "2026-12-18/2026-12-22",
   "scenes": {
    "s1_before": 2,
    "s1_after": 0,
@@ -1777,10 +1922,18 @@
     "title": "Forest fires in South Sudan (Green alert)",
     "date": "2026-12-10",
     "detail": "Green impact for forestfire in 15343 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034644",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034644&episodeid=7&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-17",
+    "detail": "Green impact for forestfire in 15134 ha"
    }
   ],
   "first_seen": "2026-12-19",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 South Sudan (2026-12-15)",
@@ -1814,14 +1967,15 @@
   },
   "aoi_km2": 224.983,
   "before": "2026-11-05/2026-12-13",
-  "after": "2026-12-17/2026-12-21",
+  "after": "2026-12-17/2026-12-22",
   "scenes": {
    "s1_before": 6,
-   "s1_after": 0,
+   "s1_after": 1,
    "s2_before": 8,
    "s2_after": 1
   },
   "sensors": [
+   "s1",
    "s2"
   ],
   "status": "ready"
@@ -1902,7 +2056,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Chad",
   "sources": [
@@ -1963,6 +2117,74 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261213-8.47_19.45",
+  "hazard": "wildfire",
+  "lon": 19.4475,
+  "lat": 8.4717,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-13",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034619",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034619&episodeid=9&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-13",
+    "detail": "Green impact for forestfire in 10707 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-12-13)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      19.37938,
+      8.40387
+     ],
+     [
+      19.51562,
+      8.40387
+     ],
+     [
+      19.51562,
+      8.53953
+     ],
+     [
+      19.37938,
+      8.53953
+     ],
+     [
+      19.37938,
+      8.40387
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.066,
+  "before": "2026-11-03/2026-12-11",
+  "after": "2026-12-15/2026-12-22",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261212-7.32_24.93",
   "hazard": "wildfire",
   "lon": 24.9342,
@@ -1970,7 +2192,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2223,7 +2445,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "C\u00f4te d'Ivoire",
   "sources": [
@@ -2307,7 +2529,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -2647,6 +2869,83 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261211-8.16_6.37",
+  "hazard": "wildfire",
+  "lon": 6.3692,
+  "lat": 8.1602,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-11",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Nigeria",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034661",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034661&episodeid=3&eventtype=WF",
+    "title": "Forest fires in Nigeria (Green alert)",
+    "date": "2026-12-11",
+    "detail": "Green impact for forestfire in 11839 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034656",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034656&episodeid=3&eventtype=WF",
+    "title": "Forest fires in Nigeria (Green alert)",
+    "date": "2026-12-14",
+    "detail": "Green impact for forestfire in 10271 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Nigeria (2026-12-11)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      6.30114,
+      8.09237
+     ],
+     [
+      6.43726,
+      8.09237
+     ],
+     [
+      6.43726,
+      8.22803
+     ],
+     [
+      6.30114,
+      8.22803
+     ],
+     [
+      6.30114,
+      8.09237
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.347,
+  "before": "2026-11-01/2026-12-09",
+  "after": "2026-12-13/2026-12-22",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 1,
+   "s2_before": 40,
+   "s2_after": 7
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261210-8.00_24.25",
   "hazard": "wildfire",
   "lon": 24.255,
@@ -2654,7 +2953,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-10",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Central African Republic, South Sudan",
   "sources": [
@@ -2689,10 +2988,18 @@
     "title": "Forest fires in Central African Republic (Green alert)",
     "date": "2026-12-17",
     "detail": "Green impact for forestfire in 10394 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034578",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034578&episodeid=11&eventtype=WF",
+    "title": "Forest fires in Central African Republic, South Sudan (Green alert)",
+    "date": "2026-12-13",
+    "detail": "Green impact for forestfire in 12699 ha"
    }
   ],
   "first_seen": "2026-12-17",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Central African Republic, South Sudan (2026-12-10)",
@@ -2726,12 +3033,12 @@
   },
   "aoi_km2": 225.409,
   "before": "2026-10-31/2026-12-08",
-  "after": "2026-12-12/2026-12-19",
+  "after": "2026-12-12/2026-12-22",
   "scenes": {
    "s1_before": 7,
    "s1_after": 2,
    "s2_before": 37,
-   "s2_after": 8
+   "s2_after": 12
   },
   "sensors": [
    "s1",
@@ -2747,7 +3054,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-10",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -3038,7 +3345,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -3065,10 +3372,18 @@
     "title": "Forest fires in Central African Republic (Green alert)",
     "date": "2026-12-15",
     "detail": "Green impact for forestfire in 12736 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034567",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034567&episodeid=11&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-11",
+    "detail": "Green impact for forestfire in 10549 ha"
    }
   ],
   "first_seen": "2026-12-11",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Central African Republic (2026-12-08)",
@@ -3102,12 +3417,12 @@
   },
   "aoi_km2": 224.917,
   "before": "2026-10-29/2026-12-06",
-  "after": "2026-12-10/2026-12-19",
+  "after": "2026-12-10/2026-12-22",
   "scenes": {
    "s1_before": 6,
    "s1_after": 1,
    "s2_before": 10,
-   "s2_after": 3
+   "s2_after": 4
   },
   "sensors": [
    "s1",
@@ -3191,7 +3506,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -3276,7 +3591,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -3494,7 +3809,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-07",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -3826,7 +4141,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-07",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -4133,7 +4448,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -4478,7 +4793,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-05",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -4497,10 +4812,18 @@
     "title": "Forest fires in South Sudan (Green alert)",
     "date": "2026-12-10",
     "detail": "Green impact for forestfire in 12798 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034663",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034663&episodeid=6&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-09",
+    "detail": "Green impact for forestfire in 14700 ha"
    }
   ],
   "first_seen": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 South Sudan (2026-12-05)",
@@ -4534,12 +4857,12 @@
   },
   "aoi_km2": 225.126,
   "before": "2026-10-26/2026-12-03",
-  "after": "2026-12-07/2026-12-17",
+  "after": "2026-12-07/2026-12-22",
   "scenes": {
    "s1_before": 7,
-   "s1_after": 2,
+   "s1_after": 3,
    "s2_before": 9,
-   "s2_after": 2
+   "s2_after": 3
   },
   "sensors": [
    "s1",
@@ -6162,7 +6485,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-01",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -6702,7 +7025,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-11-29",
-  "event_end": "2026-12-20",
+  "event_end": "2026-12-21",
   "place": "",
   "country": "Central African Republic, South Sudan, Sudan",
   "sources": [
@@ -17583,79 +17906,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261105-43.81_4.06",
-  "hazard": "flood",
-  "lon": 4.0647,
-  "lat": 43.8126,
-  "bbox": [
-   4.0448,
-   43.7859,
-   4.0821,
-   43.8331
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-05",
-  "event_end": "2026-11-16",
-  "place": "",
-  "country": "France",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104270",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104270&episodeid=1&eventtype=FL",
-    "title": "Flood in France (Green alert)",
-    "date": "2026-11-05",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 France (2026-11-05)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      4.03233,
-      43.7859
-     ],
-     [
-      4.09457,
-      43.7859
-     ],
-     [
-      4.09457,
-      43.8331
-     ],
-     [
-      4.03233,
-      43.8331
-     ],
-     [
-      4.03233,
-      43.7859
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 26.247,
-  "before": "2026-10-01/2026-10-31",
-  "after": "2026-11-05/2026-11-06",
-  "scenes": {
-   "s1_before": 11,
-   "s1_after": 1,
-   "s2_before": 5,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261105--17.29_143.12",
   "hazard": "wildfire",
   "lon": 143.1214,
@@ -19610,74 +19860,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261102--22.46_23.66",
-  "hazard": "wildfire",
-  "lon": 23.6645,
-  "lat": -22.4629,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-02",
-  "event_end": "2026-11-05",
-  "place": "",
-  "country": "Botswana",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033523",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033523&episodeid=1&eventtype=WF",
-    "title": "Forest fires in Botswana (Green alert)",
-    "date": "2026-11-02",
-    "detail": "Green impact for forestfire in 16951 ha"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Botswana (2026-11-02)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      23.5916,
-      -22.53073
-     ],
-     [
-      23.7374,
-      -22.53073
-     ],
-     [
-      23.7374,
-      -22.39507
-     ],
-     [
-      23.5916,
-      -22.39507
-     ],
-     [
-      23.5916,
-      -22.53073
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.671,
-  "before": "2026-09-23/2026-10-31",
-  "after": "2026-11-04/2026-11-06",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 18,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261102-12.97_-0.73",
   "hazard": "wildfire",
   "lon": -0.728,
@@ -20114,74 +20296,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261101--22.07_32.34",
-  "hazard": "wildfire",
-  "lon": 32.3446,
-  "lat": -22.0739,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-01",
-  "event_end": "2026-11-07",
-  "place": "",
-  "country": "Mozambique",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033490",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033490&episodeid=2&eventtype=WF",
-    "title": "Forest fires in Mozambique (Green alert)",
-    "date": "2026-11-01",
-    "detail": "Green impact for forestfire in 12974 ha"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Mozambique (2026-11-01)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      32.2719,
-      -22.14173
-     ],
-     [
-      32.4173,
-      -22.14173
-     ],
-     [
-      32.4173,
-      -22.00607
-     ],
-     [
-      32.2719,
-      -22.00607
-     ],
-     [
-      32.2719,
-      -22.14173
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.27,
-  "before": "2026-09-22/2026-10-30",
-  "after": "2026-11-03/2026-11-08",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 1,
-   "s2_before": 6,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
   "id": "fl-20261101-3.03_19.37",
   "hazard": "flood",
   "lon": 19.3658,
@@ -20317,75 +20431,6 @@
    "s1_after": 2,
    "s2_before": 11,
    "s2_after": 3
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261031-13.23_5.91",
-  "hazard": "wildfire",
-  "lon": 5.9083,
-  "lat": 13.2335,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-31",
-  "event_end": "2026-11-06",
-  "place": "",
-  "country": "Nigeria",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033533",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033533&episodeid=1&eventtype=WF",
-    "title": "Forest fires in Nigeria (Green alert)",
-    "date": "2026-10-31",
-    "detail": "Green impact for forestfire in 14443 ha"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Nigeria (2026-10-31)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      5.83909,
-      13.16567
-     ],
-     [
-      5.97751,
-      13.16567
-     ],
-     [
-      5.97751,
-      13.30133
-     ],
-     [
-      5.83909,
-      13.30133
-     ],
-     [
-      5.83909,
-      13.16567
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.534,
-  "before": "2026-09-21/2026-10-29",
-  "after": "2026-11-02/2026-11-06",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 1,
-   "s2_before": 13,
-   "s2_after": 4
   },
   "sensors": [
    "s1",
@@ -20819,75 +20864,6 @@
    "s1_after": 1,
    "s2_before": 39,
    "s2_after": 4
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261030-6.79_33.47",
-  "hazard": "wildfire",
-  "lon": 33.4664,
-  "lat": 6.7892,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-30",
-  "event_end": "2026-11-07",
-  "place": "",
-  "country": "South Sudan",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033496",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033496&episodeid=5&eventtype=WF",
-    "title": "Forest fires in South Sudan (Green alert)",
-    "date": "2026-10-30",
-    "detail": "Green impact for forestfire in 21825 ha"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 South Sudan (2026-10-30)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      33.39855,
-      6.72137
-     ],
-     [
-      33.53425,
-      6.72137
-     ],
-     [
-      33.53425,
-      6.85703
-     ],
-     [
-      33.39855,
-      6.85703
-     ],
-     [
-      33.39855,
-      6.72137
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 224.886,
-  "before": "2026-09-20/2026-10-28",
-  "after": "2026-11-01/2026-11-06",
-  "scenes": {
-   "s1_before": 9,
-   "s1_after": 2,
-   "s2_before": 5,
-   "s2_after": 2
   },
   "sensors": [
    "s1",
@@ -21341,180 +21317,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261027--18.92_24.11",
-  "hazard": "wildfire",
-  "lon": 24.1119,
-  "lat": -18.9242,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-27",
-  "event_end": "2026-11-09",
-  "place": "",
-  "country": "Botswana",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033325",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033325&episodeid=8&eventtype=WF",
-    "title": "Forest fires in Botswana (Green alert)",
-    "date": "2026-10-27",
-    "detail": "Green impact for forestfire in 17205 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033382",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033382&episodeid=9&eventtype=WF",
-    "title": "Forest fires in Botswana, Namibia (Green alert)",
-    "date": "2026-10-29",
-    "detail": "Green impact for forestfire in 10753 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033366",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033366&episodeid=11&eventtype=WF",
-    "title": "Forest fires in Botswana, Namibia (Green alert)",
-    "date": "2026-10-28",
-    "detail": "Green impact for forestfire in 11296 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033408",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033408&episodeid=8&eventtype=WF",
-    "title": "Forest fires in Botswana, Namibia (Green alert)",
-    "date": "2026-10-26",
-    "detail": "Green impact for forestfire in 41490 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033433",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033433&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Botswana (Green alert)",
-    "date": "2026-10-30",
-    "detail": "Green impact for forestfire in 11911 ha"
-   }
-  ],
-  "first_seen": "2026-10-31",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Botswana (2026-10-27)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      24.04068,
-      -18.99203
-     ],
-     [
-      24.18312,
-      -18.99203
-     ],
-     [
-      24.18312,
-      -18.85637
-     ],
-     [
-      24.04068,
-      -18.85637
-     ],
-     [
-      24.04068,
-      -18.99203
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.65,
-  "before": "2026-09-17/2026-10-25",
-  "after": "2026-10-29/2026-11-06",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 35,
-   "s2_after": 8
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261026--4.16_-81.01",
-  "hazard": "flood",
-  "lon": -81.0061,
-  "lat": -4.1552,
-  "bbox": [
-   -81.0998,
-   -4.2245,
-   -80.9089,
-   -4.0861
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-26",
-  "event_end": "2026-11-06",
-  "place": "",
-  "country": "Peru",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104259",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=5&eventtype=FL",
-    "title": "Flood in Peru (Green alert)",
-    "date": "2026-10-26",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Peru (2026-10-26)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -81.0998,
-      -4.2245
-     ],
-     [
-      -80.9089,
-      -4.2245
-     ],
-     [
-      -80.9089,
-      -4.0861
-     ],
-     [
-      -81.0998,
-      -4.0861
-     ],
-     [
-      -81.0998,
-      -4.2245
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 324.121,
-  "before": "2026-09-21/2026-10-21",
-  "after": "2026-10-27/2026-11-06",
-  "scenes": {
-   "s1_before": 11,
-   "s1_after": 4,
-   "s2_before": 12,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "fl-20261026-36.35_36.07",
   "hazard": "flood",
   "lon": 36.0748,
@@ -21880,75 +21682,6 @@
    "s1_after": 1,
    "s2_before": 10,
    "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261025-11.83_5.26",
-  "hazard": "wildfire",
-  "lon": 5.2601,
-  "lat": 11.8315,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-25",
-  "event_end": "2026-11-07",
-  "place": "",
-  "country": "Nigeria",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033475",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033475&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Nigeria (Green alert)",
-    "date": "2026-10-25",
-    "detail": "Green impact for forestfire in 10563 ha"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Nigeria (2026-10-25)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      5.19126,
-      11.76367
-     ],
-     [
-      5.32894,
-      11.76367
-     ],
-     [
-      5.32894,
-      11.89933
-     ],
-     [
-      5.19126,
-      11.89933
-     ],
-     [
-      5.19126,
-      11.76367
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.305,
-  "before": "2026-09-15/2026-10-23",
-  "after": "2026-10-27/2026-11-06",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 2,
-   "s2_before": 5,
-   "s2_after": 3
   },
   "sensors": [
    "s1",
@@ -22618,83 +22351,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261022-12.06_20.89",
-  "hazard": "wildfire",
-  "lon": 20.8899,
-  "lat": 12.0591,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-22",
-  "event_end": "2026-11-06",
-  "place": "",
-  "country": "Chad",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033149",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033149&episodeid=11&eventtype=WF",
-    "title": "Forest fires in Chad (Green alert)",
-    "date": "2026-10-22",
-    "detail": "Green impact for forestfire in 14565 ha"
-   },
-   {
-    "kind": "gdacs",
-    "id": "WF1033347",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033347&episodeid=14&eventtype=WF",
-    "title": "Forest fires in Chad (Green alert)",
-    "date": "2026-10-28",
-    "detail": "Green impact for forestfire in 10061 ha"
-   }
-  ],
-  "first_seen": "2026-10-28",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Chad (2026-10-22)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      20.82101,
-      11.99127
-     ],
-     [
-      20.95879,
-      11.99127
-     ],
-     [
-      20.95879,
-      12.12693
-     ],
-     [
-      20.82101,
-      12.12693
-     ],
-     [
-      20.82101,
-      11.99127
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 224.947,
-  "before": "2026-09-12/2026-10-20",
-  "after": "2026-10-24/2026-11-06",
-  "scenes": {
-   "s1_before": 9,
-   "s1_after": 3,
-   "s2_before": 10,
-   "s2_after": 4
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261020--3.26_-50.21",
   "hazard": "wildfire",
   "lon": -50.2086,
@@ -23131,79 +22787,6 @@
   },
   "sensors": [
    "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261001--27.22_-49.64",
-  "hazard": "flood",
-  "lon": -49.6437,
-  "lat": -27.2163,
-  "bbox": [
-   -50.6964,
-   -28.4333,
-   -49.5273,
-   -27.08
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-10-01",
-  "event_end": "2026-11-06",
-  "place": "",
-  "country": "Brazil",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104216",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=11&eventtype=FL",
-    "title": "Flood in Brazil (Green alert)",
-    "date": "2026-10-01",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Brazil (2026-10-01)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -49.79522,
-      -27.35196
-     ],
-     [
-      -49.49218,
-      -27.35196
-     ],
-     [
-      -49.49218,
-      -27.08064
-     ],
-     [
-      -49.79522,
-      -27.08064
-     ],
-     [
-      -49.79522,
-      -27.35196
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 902.219,
-  "before": "2026-08-27/2026-09-26",
-  "after": "2026-10-27/2026-11-10",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 3,
-   "s2_after": 2
-  },
-  "sensors": [
    "s2"
   ],
   "status": "ready"
@@ -27999,154 +27582,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261104-41.67_-79.28",
-  "hazard": "wildfire",
-  "lon": -79.2753734,
-  "lat": 41.6733345,
-  "bbox": [
-   -79.4760039,
-   41.3453537,
-   -78.6449797,
-   41.9989397
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-11-04",
-  "event_end": "2026-11-05",
-  "place": "Allegheny National Forest, Pennsylvania",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://radio.wpsu.org/2026-11-05/crews-battle-wildfires-in-mckean-and-clinton-counties-as-region-sees-abnormally-dry-weather",
-    "title": "Crews battle wildfires in McKean and Clinton counties as region sees  abnormally dry  weather",
-    "outlet": "radio.wpsu.org",
-    "date": "2026-11-06",
-    "quote": "Crews battle wildfires in McKean and Clinton counties",
-    "detail": "The fire is not expected to spread beyond its current containment; however, smoke and occasional flames may remain visible for several days as fuel within the fire area continues to burn."
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Wildfire \u00b7 Allegheny National Forest, Pennsylvania, United States (2026-11-04)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -79.45577,
-      41.53768
-     ],
-     [
-      -79.09498,
-      41.53768
-     ],
-     [
-      -79.09498,
-      41.80899
-     ],
-     [
-      -79.45577,
-      41.80899
-     ],
-     [
-      -79.45577,
-      41.53768
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 905.07,
-  "before": "2026-09-25/2026-11-02",
-  "after": "2026-11-06/2026-11-08",
-  "scenes": {
-   "s1_before": 10,
-   "s1_after": 1,
-   "s2_before": 21,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261103-33.43_-117.61",
-  "hazard": "wildfire",
-  "lon": -117.6124179,
-  "lat": 33.4270275,
-  "bbox": [
-   -117.6816859,
-   33.3336696,
-   -117.5711815,
-   33.4908334
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-11-03",
-  "event_end": "2026-11-03",
-  "place": "San Clemente, Orange County",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.ocregister.com/2026/11/03/election-results-san-clementes-measure-m-decides-local-sales-tax-for-beach-wildfire-protections/",
-    "title": "Election results : San Clemente Measure M decides local sales tax for beach , wildfire protections \u2013 Orange County Register",
-    "outlet": "ocregister.com",
-    "date": "2026-11-05",
-    "quote": "Measure M asked voters to decide on whether 1 cent per dollar should be added to retail sales prices for the San Clemente Natural Hazards Initiative.",
-    "detail": "Measure M needed a simple majority of votes in favor to pass."
-   }
-  ],
-  "first_seen": "2026-11-06",
-  "updated": "2026-11-06",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Wildfire \u00b7 San Clemente, Orange County, United States (2026-11-03)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -117.68169,
-      33.33367
-     ],
-     [
-      -117.57118,
-      33.33367
-     ],
-     [
-      -117.57118,
-      33.49083
-     ],
-     [
-      -117.68169,
-      33.49083
-     ],
-     [
-      -117.68169,
-      33.33367
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 179.048,
-  "before": "2026-09-24/2026-11-01",
-  "after": "2026-11-04/2026-11-06",
-  "scenes": {
-   "s1_before": 12,
-   "s1_after": 0,
-   "s2_before": 17,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "fl-20261101-18.38_-66.56",
   "hazard": "flood",
   "lon": -66.5602412,
@@ -28446,6 +27881,75 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261216-7.82_19.65",
+  "hazard": "wildfire",
+  "lon": 19.6513,
+  "lat": 7.8222,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034646",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034646&episodeid=6&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Green impact for forestfire in 10327 ha"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-12-16)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      19.58329,
+      7.75437
+     ],
+     [
+      19.71931,
+      7.75437
+     ],
+     [
+      19.71931,
+      7.89003
+     ],
+     [
+      19.58329,
+      7.89003
+     ],
+     [
+      19.58329,
+      7.75437
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.018,
+  "before": "2026-11-06/2026-12-14",
+  "after": "2026-12-18/2026-12-22",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
   "id": "wi-20261129-34.05_-118.24",
   "hazard": "wildfire",
   "lon": -118.2427676,
@@ -28535,7 +28039,7 @@
   },
   "aoi_km2": 903.343,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-21"
+  "after": "2026-11-30/2026-12-22"
  },
  {
   "id": "wi-20261106-44.11_-71.52",
@@ -28685,7 +28189,7 @@
   },
   "aoi_km2": 225.327,
   "before": "2026-11-06/2026-12-14",
-  "after": "2026-12-18/2026-12-21"
+  "after": "2026-12-20/2026-12-22"
  },
  {
   "id": "wi-20261205--20.73_136.41",
@@ -28752,7 +28256,7 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-26/2026-12-03",
-  "after": "2026-12-10/2026-12-21"
+  "after": "2026-12-10/2026-12-22"
  },
  {
   "id": "wi-20261204-9.18_32.66",
@@ -28811,7 +28315,7 @@
   },
   "aoi_km2": 224.919,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-11/2026-12-21"
+  "after": "2026-12-11/2026-12-22"
  },
  {
   "id": "wi-20261203--18.77_145.70",
@@ -28870,7 +28374,7 @@
   },
   "aoi_km2": 225.249,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-06/2026-12-21"
+  "after": "2026-12-06/2026-12-22"
  },
  {
   "id": "wi-20261129--19.26_123.84",
@@ -28937,7 +28441,7 @@
   },
   "aoi_km2": 225.212,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-06/2026-12-21"
+  "after": "2026-12-06/2026-12-22"
  },
  {
   "id": "wi-20261127-15.82_-0.17",
@@ -28996,7 +28500,7 @@
   },
   "aoi_km2": 225.574,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-30/2026-12-21"
+  "after": "2026-11-30/2026-12-22"
  },
  {
   "id": "wi-20261118--15.52_142.81",
@@ -29055,7 +28559,7 @@
   },
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
-  "after": "2026-11-26/2026-12-21"
+  "after": "2026-11-26/2026-12-22"
  },
  {
   "id": "wi-20261107--19.70_124.79",
@@ -29577,7 +29081,7 @@
   },
   "aoi_km2": 40.668,
   "before": "2026-11-04/2026-12-12",
-  "after": "2026-12-15/2026-12-21"
+  "after": "2026-12-15/2026-12-22"
  },
  {
   "id": "wi-20261213-49.03_-119.47",
@@ -29642,7 +29146,7 @@
   },
   "aoi_km2": 27.503,
   "before": "2026-11-03/2026-12-11",
-  "after": "2026-12-14/2026-12-21"
+  "after": "2026-12-14/2026-12-22"
  },
  {
   "id": "wi-20261213-33.97_-120.09",
@@ -29707,7 +29211,7 @@
   },
   "aoi_km2": 416.66,
   "before": "2026-11-03/2026-12-11",
-  "after": "2026-12-14/2026-12-21"
+  "after": "2026-12-14/2026-12-22"
  },
  {
   "id": "wi-20261209--34.06_150.82",
@@ -29772,7 +29276,7 @@
   },
   "aoi_km2": 30.883,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-21"
+  "after": "2026-12-10/2026-12-22"
  },
  {
   "id": "wi-20261209-52.26_1.62",
@@ -29837,7 +29341,7 @@
   },
   "aoi_km2": 25.197,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-21"
+  "after": "2026-12-10/2026-12-22"
  },
  {
   "id": "wi-20261203-47.77_-119.61",
@@ -29902,7 +29406,7 @@
   },
   "aoi_km2": 906.756,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-04/2026-12-21"
+  "after": "2026-12-04/2026-12-22"
  },
  {
   "id": "wi-20261202-49.61_-119.78",
@@ -29967,7 +29471,7 @@
   },
   "aoi_km2": 25.201,
   "before": "2026-10-23/2026-11-30",
-  "after": "2026-12-03/2026-12-21"
+  "after": "2026-12-03/2026-12-22"
  },
  {
   "id": "wi-20261129--28.92_114.72",
@@ -30032,7 +29536,7 @@
   },
   "aoi_km2": 144.538,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-21"
+  "after": "2026-11-30/2026-12-22"
  },
  {
   "id": "wi-20261129-32.14_-94.31",
@@ -30097,7 +29601,7 @@
   },
   "aoi_km2": 903.041,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-21"
+  "after": "2026-11-30/2026-12-22"
  },
  {
   "id": "wi-20261128--34.21_21.59",
@@ -30162,7 +29666,7 @@
   },
   "aoi_km2": 65.381,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-29/2026-12-21"
+  "after": "2026-11-29/2026-12-22"
  },
  {
   "id": "wi-20261125-37.40_-8.32",
@@ -30227,7 +29731,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-10-16/2026-11-23",
-  "after": "2026-11-26/2026-12-21"
+  "after": "2026-11-26/2026-12-22"
  },
  {
   "id": "wi-20261124-38.47_-78.46",
@@ -30292,7 +29796,7 @@
   },
   "aoi_km2": 905.044,
   "before": "2026-10-15/2026-11-22",
-  "after": "2026-11-25/2026-12-21"
+  "after": "2026-11-25/2026-12-22"
  },
  {
   "id": "wi-20261121-36.50_-81.13",
@@ -30357,7 +29861,7 @@
   },
   "aoi_km2": 695.916,
   "before": "2026-10-12/2026-11-19",
-  "after": "2026-11-22/2026-12-21"
+  "after": "2026-11-22/2026-12-22"
  },
  {
   "id": "wi-20261120-36.17_-82.88",
@@ -30422,7 +29926,7 @@
   },
   "aoi_km2": 904.108,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-21"
+  "after": "2026-11-21/2026-12-22"
  },
  {
   "id": "wi-20261120--35.05_150.80",
@@ -30487,7 +29991,7 @@
   },
   "aoi_km2": 87.195,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-21"
+  "after": "2026-11-21/2026-12-22"
  },
  {
   "id": "wi-20261119-36.21_-112.06",
@@ -30561,7 +30065,7 @@
   },
   "aoi_km2": 25.105,
   "before": "2026-10-10/2026-11-17",
-  "after": "2026-11-20/2026-12-21"
+  "after": "2026-11-20/2026-12-22"
  },
  {
   "id": "wi-20261111-38.85_-94.41",
@@ -30626,7 +30130,7 @@
   },
   "aoi_km2": 25.116,
   "before": "2026-10-02/2026-11-09",
-  "after": "2026-11-12/2026-12-21"
+  "after": "2026-11-12/2026-12-22"
  },
  {
   "id": "wi-20261110-50.54_-116.01",
