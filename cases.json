@@ -23737,6 +23737,154 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261222-36.87_-121.82",
+  "hazard": "flood",
+  "lon": -121.8183169,
+  "lat": 36.8673852,
+  "bbox": [
+   -121.8383169,
+   36.8473852,
+   -121.7983169,
+   36.8873852
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Pajaro Dunes, Santa Cruz County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.ksbw.com/article/pajaro-dunes-king-tides-flooding-santa-cruz-county/74764879",
+    "title": "King tides flood Pajaro Dunes again in Santa Cruz County as drivers ignore warnings",
+    "outlet": "ksbw.com",
+    "date": "2026-12-22",
+    "quote": "High tides flooded the Pajaro Dunes area for the second time in less than a month",
+    "detail": "Drivers ignored warnings, and there were concerns about electric cars being undrivable in flooding. Officials mentioned ongoing efforts to address road issues and create flood zone areas."
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Pajaro Dunes, Santa Cruz County, United States (2026-12-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -121.84639,
+      36.84478
+     ],
+     [
+      -121.79025,
+      36.84478
+     ],
+     [
+      -121.79025,
+      36.88999
+     ],
+     [
+      -121.84639,
+      36.88999
+     ],
+     [
+      -121.84639,
+      36.84478
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.102,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-23",
+  "scenes": {
+   "s1_before": 12,
+   "s1_after": 1,
+   "s2_before": 8,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261222-32.72_-117.16",
+  "hazard": "flood",
+  "lon": -117.1638284,
+  "lat": 32.7157062,
+  "bbox": [
+   -117.3098161,
+   32.5347979,
+   -116.9057417,
+   33.114194
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "San Diego, San Diego County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.10news.com/news/local-news/historic-gaslamp-bar-flooded-after-downtown-san-diego-water-main-break",
+    "title": "Historic Gaslamp bar flooded after downtown San Diego water main break",
+    "outlet": "10news.com",
+    "date": "2026-12-22",
+    "quote": "Crews are racing to repair a 12-inch water main that burst in downtown San Diego early Monday morning, flooding nearby businesses",
+    "detail": "Flooding of businesses, disruption of traffic, closure of Tivoli Bar and Grill due to water damage"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-22",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 San Diego, San Diego County, United States (2026-12-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -117.32398,
+      32.58005
+     ],
+     [
+      -117.00368,
+      32.58005
+     ],
+     [
+      -117.00368,
+      32.85136
+     ],
+     [
+      -117.32398,
+      32.85136
+     ],
+     [
+      -117.32398,
+      32.58005
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 902.789,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-23",
+  "scenes": {
+   "s1_before": 23,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261221-37.71_-122.31",
   "hazard": "flood",
   "lon": -122.3077942,
@@ -27335,81 +27483,6 @@
   "status": "waiting for imagery"
  },
  {
-  "id": "fl-20261222-36.87_-121.82",
-  "hazard": "flood",
-  "lon": -121.8183169,
-  "lat": 36.8673852,
-  "bbox": [
-   -121.8383169,
-   36.8473852,
-   -121.7983169,
-   36.8873852
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-22",
-  "event_end": "2026-12-22",
-  "place": "Pajaro Dunes, Santa Cruz County",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.ksbw.com/article/pajaro-dunes-king-tides-flooding-santa-cruz-county/74764879",
-    "title": "King tides flood Pajaro Dunes again in Santa Cruz County as drivers ignore warnings",
-    "outlet": "ksbw.com",
-    "date": "2026-12-22",
-    "quote": "High tides flooded the Pajaro Dunes area for the second time in less than a month",
-    "detail": "Drivers ignored warnings, and there were concerns about electric cars being undrivable in flooding. Officials mentioned ongoing efforts to address road issues and create flood zone areas."
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "updated": "2026-12-22",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Pajaro Dunes, Santa Cruz County, United States (2026-12-22)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -121.84639,
-      36.84478
-     ],
-     [
-      -121.79025,
-      36.84478
-     ],
-     [
-      -121.79025,
-      36.88999
-     ],
-     [
-      -121.84639,
-      36.88999
-     ],
-     [
-      -121.84639,
-      36.84478
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 25.102,
-  "before": "2026-11-17/2026-12-17",
-  "after": "2026-12-22/2026-12-23",
-  "scenes": {
-   "s1_before": 12,
-   "s1_after": 0,
-   "s2_before": 8,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
   "id": "fl-20261222-28.72_-81.24",
   "hazard": "flood",
   "lon": -81.2353683,
@@ -27476,81 +27549,6 @@
    "s1_before": 3,
    "s1_after": 0,
    "s2_before": 1,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261222-32.72_-117.16",
-  "hazard": "flood",
-  "lon": -117.1638284,
-  "lat": 32.7157062,
-  "bbox": [
-   -117.3098161,
-   32.5347979,
-   -116.9057417,
-   33.114194
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-22",
-  "event_end": "2026-12-22",
-  "place": "San Diego, San Diego County",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.10news.com/news/local-news/historic-gaslamp-bar-flooded-after-downtown-san-diego-water-main-break",
-    "title": "Historic Gaslamp bar flooded after downtown San Diego water main break",
-    "outlet": "10news.com",
-    "date": "2026-12-22",
-    "quote": "Crews are racing to repair a 12-inch water main that burst in downtown San Diego early Monday morning, flooding nearby businesses",
-    "detail": "Flooding of businesses, disruption of traffic, closure of Tivoli Bar and Grill due to water damage"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "updated": "2026-12-22",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 San Diego, San Diego County, United States (2026-12-22)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -117.32398,
-      32.58005
-     ],
-     [
-      -117.00368,
-      32.58005
-     ],
-     [
-      -117.00368,
-      32.85136
-     ],
-     [
-      -117.32398,
-      32.85136
-     ],
-     [
-      -117.32398,
-      32.58005
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 902.789,
-  "before": "2026-11-17/2026-12-17",
-  "after": "2026-12-22/2026-12-23",
-  "scenes": {
-   "s1_before": 23,
-   "s1_after": 0,
-   "s2_before": 9,
    "s2_after": 0
   },
   "sensors": [
