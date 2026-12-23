@@ -1,25 +1,25 @@
 {
- "started": "2026-12-23T13:56:50+00:00",
+ "started": "2026-12-23T23:05:26+00:00",
  "sources": {
   "gdacs": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "events": 59
   },
   "cems": {
    "ok": true,
    "events": 0
   },
   "eonet": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "events": 0
   },
   "gdelt": {
-   "ok": false,
-   "error": "OSError: GDELT kept refusing requests (rate limit)"
+   "ok": true,
+   "articles": 26
   },
   "rss:wildfiretoday.com": {
    "ok": true,
-   "articles": 1
+   "articles": 2
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 1,
+  "read": 18,
   "per_hazard": {
-   "flood": 0,
-   "wildfire": 1,
+   "flood": 10,
+   "wildfire": 8,
    "vegetation": 0
   },
-  "events": 0,
+  "events": 6,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-23T14:05:04+00:00",
- "duration_s": 494,
- "cases": 400,
- "new": 0,
+ "finished": "2026-12-23T23:24:54+00:00",
+ "duration_s": 1168,
+ "cases": 406,
+ "new": 6,
  "ok": true
 }

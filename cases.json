@@ -732,6 +732,82 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261218-7.51_24.43",
+  "hazard": "wildfire",
+  "lon": 24.4273,
+  "lat": 7.5131,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-18",
+  "event_end": "2026-12-23",
+  "place": "",
+  "country": "Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034731",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034731&episodeid=1&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-18",
+    "detail": "Green impact for forestfire in 14854 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034703",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034703&episodeid=4&eventtype=WF",
+    "title": "Forest fires in Central African Republic (Green alert)",
+    "date": "2026-12-20",
+    "detail": "Green impact for forestfire in 10137 ha"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic (2026-12-18)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      24.35934,
+      7.44527
+     ],
+     [
+      24.49526,
+      7.44527
+     ],
+     [
+      24.49526,
+      7.58093
+     ],
+     [
+      24.35934,
+      7.58093
+     ],
+     [
+      24.35934,
+      7.44527
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.338,
+  "before": "2026-11-08/2026-12-16",
+  "after": "2026-12-20/2026-12-23",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 19,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261217-44.41_9.16",
   "hazard": "flood",
   "lon": 9.158,
@@ -885,7 +961,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Senegal",
   "sources": [
@@ -954,7 +1030,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1011,6 +1087,79 @@
   },
   "sensors": [
    "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261217-44.40_11.25",
+  "hazard": "flood",
+  "lon": 11.2476,
+  "lat": 44.3996,
+  "bbox": [
+   11.1589,
+   44.3352,
+   11.4146,
+   44.6068
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-17",
+  "event_end": "2026-12-22",
+  "place": "",
+  "country": "Italy",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104328",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104328&episodeid=5&eventtype=FL",
+    "title": "Flood in Italy (Green alert)",
+    "date": "2026-12-17",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Italy (2026-12-17)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      11.15906,
+      44.26394
+     ],
+     [
+      11.41444,
+      44.26394
+     ],
+     [
+      11.41444,
+      44.53526
+     ],
+     [
+      11.15906,
+      44.53526
+     ],
+     [
+      11.15906,
+      44.26394
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 613.394,
+  "before": "2026-11-12/2026-12-12",
+  "after": "2026-12-17/2026-12-23",
+  "scenes": {
+   "s1_before": 33,
+   "s1_after": 7,
+   "s2_before": 5,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
   ],
   "status": "ready"
  },
@@ -1310,7 +1459,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1674,7 +1823,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Central African Republic, Sudan",
   "sources": [
@@ -1693,6 +1842,14 @@
     "title": "Forest fires in Central African Republic, Sudan (Green alert)",
     "date": "2026-12-07",
     "detail": "Green impact for forestfire in 35663 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034648",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034648&episodeid=10&eventtype=WF",
+    "title": "Forest fires in Central African Republic, Sudan (Green alert)",
+    "date": "2026-12-14",
+    "detail": "Green impact for forestfire in 10446 ha"
    }
   ],
   "first_seen": "2026-12-22",
@@ -1823,7 +1980,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1996,7 +2153,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -2097,7 +2254,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -2282,7 +2439,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Chad",
   "sources": [
@@ -2350,7 +2507,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-21",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2411,6 +2568,75 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261213-8.40_18.56",
+  "hazard": "wildfire",
+  "lon": 18.5557,
+  "lat": 8.4023,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-13",
+  "event_end": "2026-12-23",
+  "place": "",
+  "country": "Central African Republic, Chad",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034650",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034650&episodeid=8&eventtype=WF",
+    "title": "Forest fires in Central African Republic, Chad (Green alert)",
+    "date": "2026-12-13",
+    "detail": "Green impact for forestfire in 12316 ha"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Central African Republic, Chad (2026-12-13)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      18.4876,
+      8.33447
+     ],
+     [
+      18.6238,
+      8.33447
+     ],
+     [
+      18.6238,
+      8.47013
+     ],
+     [
+      18.4876,
+      8.47013
+     ],
+     [
+      18.4876,
+      8.33447
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.28,
+  "before": "2026-11-03/2026-12-11",
+  "after": "2026-12-15/2026-12-23",
+  "scenes": {
+   "s1_before": 10,
+   "s1_after": 2,
+   "s2_before": 14,
+   "s2_after": 4
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261212-7.32_24.93",
   "hazard": "wildfire",
   "lon": 24.9342,
@@ -2418,7 +2644,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -3171,7 +3397,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-11",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -3241,6 +3467,75 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261211-6.41_28.91",
+  "hazard": "wildfire",
+  "lon": 28.9071,
+  "lat": 6.409,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-11",
+  "event_end": "2026-12-23",
+  "place": "",
+  "country": "South Sudan",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034566",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034566&episodeid=13&eventtype=WF",
+    "title": "Forest fires in South Sudan (Green alert)",
+    "date": "2026-12-11",
+    "detail": "Green impact for forestfire in 10153 ha"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 South Sudan (2026-12-11)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      28.8393,
+      6.34117
+     ],
+     [
+      28.9749,
+      6.34117
+     ],
+     [
+      28.9749,
+      6.47683
+     ],
+     [
+      28.8393,
+      6.47683
+     ],
+     [
+      28.8393,
+      6.34117
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.122,
+  "before": "2026-11-01/2026-12-09",
+  "after": "2026-12-13/2026-12-23",
+  "scenes": {
+   "s1_before": 14,
+   "s1_after": 4,
+   "s2_before": 17,
+   "s2_after": 5
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261210-8.00_24.25",
   "hazard": "wildfire",
   "lon": 24.255,
@@ -3248,7 +3543,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-10",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Central African Republic, South Sudan",
   "sources": [
@@ -3503,7 +3798,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-09",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -3817,7 +4112,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -3902,7 +4197,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -4120,7 +4415,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-07",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -4759,7 +5054,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -4778,10 +5073,18 @@
     "title": "Forest fires in Ghana (Green alert)",
     "date": "2026-12-15",
     "detail": "Green impact for forestfire in 10840 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034711",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034711&episodeid=4&eventtype=WF",
+    "title": "Forest fires in Ghana (Green alert)",
+    "date": "2026-12-14",
+    "detail": "Green impact for forestfire in 23819 ha"
    }
   ],
   "first_seen": "2026-12-20",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Ghana (2026-12-06)",
@@ -4815,7 +5118,7 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-27/2026-12-04",
-  "after": "2026-12-08/2026-12-22",
+  "after": "2026-12-08/2026-12-23",
   "scenes": {
    "s1_before": 12,
    "s1_after": 3,
@@ -5980,7 +6283,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-03",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -6812,7 +7115,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-01",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -21806,6 +22109,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261024--7.30_110.00",
+  "hazard": "flood",
+  "lon": 110.0044,
+  "lat": -7.3032,
+  "bbox": [
+   108.5559,
+   -8.4412,
+   111.869,
+   -4.0388
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-10-24",
+  "event_end": "2026-12-22",
+  "place": "",
+  "country": "Indonesia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104253",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=152&eventtype=FL",
+    "title": "Flood in Indonesia (Green alert)",
+    "date": "2026-10-24",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Indonesia (2026-10-24)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      109.86855,
+      -7.43886
+     ],
+     [
+      110.14025,
+      -7.43886
+     ],
+     [
+      110.14025,
+      -7.16754
+     ],
+     [
+      109.86855,
+      -7.16754
+     ],
+     [
+      109.86855,
+      -7.43886
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 899.779,
+  "before": "2026-09-19/2026-10-19",
+  "after": "2026-12-12/2026-12-23",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 3,
+   "s2_before": 59,
+   "s2_after": 6
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261015-4.00_101.00",
   "hazard": "flood",
   "lon": 101.0,
@@ -23051,6 +23428,163 @@
   "status": "ready"
  },
  {
+  "id": "fl-20260915--0.32_-79.22",
+  "hazard": "flood",
+  "lon": -79.2224,
+  "lat": -0.3159,
+  "bbox": [
+   -79.6162,
+   -0.6986,
+   -78.7461,
+   0.0264
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-09-15",
+  "event_end": "2026-12-21",
+  "place": "",
+  "country": "Ecuador",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104167",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=43&eventtype=FL",
+    "title": "Flood in Ecuador (Green alert)",
+    "date": "2026-09-15",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-23",
+  "updated": "2026-12-23",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Ecuador (2026-09-15)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -79.35715,
+      -0.45156
+     ],
+     [
+      -79.08765,
+      -0.45156
+     ],
+     [
+      -79.08765,
+      -0.18024
+     ],
+     [
+      -79.35715,
+      -0.18024
+     ],
+     [
+      -79.35715,
+      -0.45156
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 900.188,
+  "before": "2026-08-11/2026-09-10",
+  "after": "2026-12-11/2026-12-23",
+  "scenes": {
+   "s1_before": 14,
+   "s1_after": 6,
+   "s2_before": 3,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261222-32.72_-117.16",
+  "hazard": "flood",
+  "lon": -117.1638284,
+  "lat": 32.7157062,
+  "bbox": [
+   -117.3098161,
+   32.5347979,
+   -116.9057417,
+   33.114194
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-23",
+  "place": "San Diego, San Diego County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.10news.com/news/local-news/historic-gaslamp-bar-flooded-after-downtown-san-diego-water-main-break",
+    "title": "Historic Gaslamp bar flooded after downtown San Diego water main break",
+    "outlet": "10news.com",
+    "date": "2026-12-22",
+    "quote": "Crews are racing to repair a 12-inch water main that burst in downtown San Diego early Monday morning, flooding nearby businesses",
+    "detail": "Flooding of businesses, disruption of traffic, closure of Tivoli Bar and Grill due to water damage"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.nbcsandiego.com/weather/cooler-temperatures-coastal-flooding-expected-through-christmas-in-san-diego/4116703/",
+    "title": "Coastal flooding and cooler temperatures expected in San Diego ahead of Christmas \u2013 NBC 7 San Diego",
+    "outlet": "nbcsandiego.com",
+    "date": "2026-12-22",
+    "quote": "The highest tides are expected Dec. 23 to 25 with tides likely reaching and exceeding 8 feet, possibly eroding beaches and flooding the coasts.",
+    "detail": "coastal flooding, erosion of beaches, potential breaking of all-time tide records, risk of flooding along the coast, closure of trails around San Diego Bay, damage to infrastructure, and risk to residents and property"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-23",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Flood \u00b7 San Diego, San Diego County, United States (2026-12-22)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -117.32398,
+      32.58005
+     ],
+     [
+      -117.00368,
+      32.58005
+     ],
+     [
+      -117.00368,
+      32.85136
+     ],
+     [
+      -117.32398,
+      32.85136
+     ],
+     [
+      -117.32398,
+      32.58005
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 902.789,
+  "before": "2026-11-17/2026-12-17",
+  "after": "2026-12-22/2026-12-23",
+  "scenes": {
+   "s1_before": 23,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261204-28.81_-81.27",
   "hazard": "flood",
   "lon": -81.2680223,
@@ -23811,76 +24345,76 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261222-32.72_-117.16",
+  "id": "fl-20261222-33.22_-97.13",
   "hazard": "flood",
-  "lon": -117.1638284,
-  "lat": 32.7157062,
+  "lon": -97.1330431,
+  "lat": 33.215038,
   "bbox": [
-   -117.3098161,
-   32.5347979,
-   -116.9057417,
-   33.114194
+   -97.2665095,
+   33.1174926,
+   -97.0239419,
+   33.3582405
   ],
   "geometry_from": "news",
   "event_start": "2026-12-22",
   "event_end": "2026-12-22",
-  "place": "San Diego, San Diego County",
-  "country": "United States",
+  "place": "Rugby Lane, Denton",
+  "country": "US",
   "sources": [
    {
     "kind": "news",
-    "url": "https://www.10news.com/news/local-news/historic-gaslamp-bar-flooded-after-downtown-san-diego-water-main-break",
-    "title": "Historic Gaslamp bar flooded after downtown San Diego water main break",
-    "outlet": "10news.com",
+    "url": "https://dentonrc.com/news/denton/old-north-park-neighbors-still-seek-financial-retribution-for-2025-flooding-caused-by-construction/article_76cd77cf-a450-4013-98f0-72871ca80e18.html",
+    "title": "Old North Park neighbors still seek financial retribution for 2025 flooding caused by construction",
+    "outlet": "dentonrc.com",
     "date": "2026-12-22",
-    "quote": "Crews are racing to repair a 12-inch water main that burst in downtown San Diego early Monday morning, flooding nearby businesses",
-    "detail": "Flooding of businesses, disruption of traffic, closure of Tivoli Bar and Grill due to water damage"
+    "quote": "Rain led to flooding in April 2025 between houses on Rugby Lane and The Weldon, an apartment complex that was under construction.",
+    "detail": "flooding"
    }
   ],
   "first_seen": "2026-12-22",
   "updated": "2026-12-22",
   "score": 0.15,
   "confidence": "low",
-  "title": "Flood \u00b7 San Diego, San Diego County, United States (2026-12-22)",
+  "title": "Flood \u00b7 Rugby Lane, Denton, US (2026-12-22)",
   "task": "flood",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      -117.32398,
-      32.58005
+      -97.26651,
+      33.11749
      ],
      [
-      -117.00368,
-      32.58005
+      -97.02394,
+      33.11749
      ],
      [
-      -117.00368,
-      32.85136
+      -97.02394,
+      33.35824
      ],
      [
-      -117.32398,
-      32.85136
+      -97.26651,
+      33.35824
      ],
      [
-      -117.32398,
-      32.58005
+      -97.26651,
+      33.11749
      ]
     ]
    ]
   },
-  "aoi_km2": 902.789,
+  "aoi_km2": 603.621,
   "before": "2026-11-17/2026-12-17",
   "after": "2026-12-22/2026-12-23",
   "scenes": {
-   "s1_before": 23,
-   "s1_after": 0,
-   "s2_before": 9,
-   "s2_after": 1
+   "s1_before": 3,
+   "s1_after": 1,
+   "s2_before": 21,
+   "s2_after": 0
   },
   "sensors": [
-   "s2"
+   "s1"
   ],
   "status": "ready"
  },
@@ -27406,81 +27940,6 @@
    "s2"
   ],
   "status": "ready"
- },
- {
-  "id": "fl-20261222-33.22_-97.13",
-  "hazard": "flood",
-  "lon": -97.1330431,
-  "lat": 33.215038,
-  "bbox": [
-   -97.2665095,
-   33.1174926,
-   -97.0239419,
-   33.3582405
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-22",
-  "event_end": "2026-12-22",
-  "place": "Rugby Lane, Denton",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://dentonrc.com/news/denton/old-north-park-neighbors-still-seek-financial-retribution-for-2025-flooding-caused-by-construction/article_76cd77cf-a450-4013-98f0-72871ca80e18.html",
-    "title": "Old North Park neighbors still seek financial retribution for 2025 flooding caused by construction",
-    "outlet": "dentonrc.com",
-    "date": "2026-12-22",
-    "quote": "Rain led to flooding in April 2025 between houses on Rugby Lane and The Weldon, an apartment complex that was under construction.",
-    "detail": "flooding"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "updated": "2026-12-22",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Rugby Lane, Denton, US (2026-12-22)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -97.26651,
-      33.11749
-     ],
-     [
-      -97.02394,
-      33.11749
-     ],
-     [
-      -97.02394,
-      33.35824
-     ],
-     [
-      -97.26651,
-      33.35824
-     ],
-     [
-      -97.26651,
-      33.11749
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 603.621,
-  "before": "2026-11-17/2026-12-17",
-  "after": "2026-12-22/2026-12-23",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 21,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
  },
  {
   "id": "fl-20261222-28.72_-81.24",
