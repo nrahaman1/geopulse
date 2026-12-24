@@ -732,6 +732,74 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261219-7.87_13.09",
+  "hazard": "wildfire",
+  "lon": 13.0886,
+  "lat": 7.8725,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-19",
+  "event_end": "2026-12-24",
+  "place": "",
+  "country": "Cameroon",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034718",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034718&episodeid=5&eventtype=WF",
+    "title": "Forest fires in Cameroon (Green alert)",
+    "date": "2026-12-19",
+    "detail": "Green impact for forestfire in 10964 ha"
+   }
+  ],
+  "first_seen": "2026-12-24",
+  "updated": "2026-12-24",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Cameroon (2026-12-19)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      13.02059,
+      7.80467
+     ],
+     [
+      13.15661,
+      7.80467
+     ],
+     [
+      13.15661,
+      7.94033
+     ],
+     [
+      13.02059,
+      7.94033
+     ],
+     [
+      13.02059,
+      7.80467
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.116,
+  "before": "2026-11-09/2026-12-17",
+  "after": "2026-12-21/2026-12-24",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 8,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261218-7.51_24.43",
   "hazard": "wildfire",
   "lon": 24.4273,
@@ -739,7 +807,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-18",
-  "event_end": "2026-12-23",
+  "event_end": "2026-12-24",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -985,7 +1053,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-23",
+  "event_end": "2026-12-24",
   "place": "",
   "country": "Senegal",
   "sources": [
@@ -1483,7 +1551,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-23",
+  "event_end": "2026-12-24",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1924,6 +1992,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261216--15.82_-70.03",
+  "hazard": "flood",
+  "lon": -70.0296,
+  "lat": -15.8223,
+  "bbox": [
+   -70.0746,
+   -15.8673,
+   -69.9845,
+   -15.7772
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-16",
+  "event_end": "2026-12-23",
+  "place": "",
+  "country": "Peru",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104326",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
+    "title": "Flood in Peru (Green alert)",
+    "date": "2026-12-16",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-24",
+  "updated": "2026-12-24",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Peru (2026-12-16)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -70.0746,
+      -15.8673
+     ],
+     [
+      -69.9845,
+      -15.8673
+     ],
+     [
+      -69.9845,
+      -15.7772
+     ],
+     [
+      -70.0746,
+      -15.7772
+     ],
+     [
+      -70.0746,
+      -15.8673
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 96.187,
+  "before": "2026-11-11/2026-12-11",
+  "after": "2026-12-16/2026-12-24",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 2,
+   "s2_before": 7,
+   "s2_after": 3
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261215--14.00_-65.00",
   "hazard": "flood",
   "lon": -65.0,
@@ -2109,7 +2251,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-18",
+  "event_end": "2026-12-23",
   "place": "",
   "country": "Bolivia",
   "sources": [
@@ -5078,7 +5220,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-23",
+  "event_end": "2026-12-24",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -6307,7 +6449,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-03",
-  "event_end": "2026-12-23",
+  "event_end": "2026-12-24",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -21627,7 +21769,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-10-24",
-  "event_end": "2026-12-22",
+  "event_end": "2026-12-24",
   "place": "",
   "country": "Indonesia",
   "sources": [
@@ -23009,6 +23151,89 @@
    "s1_before": 23,
    "s1_after": 0,
    "s2_before": 9,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261222--41.41_147.13",
+  "hazard": "wildfire",
+  "lon": 147.1312202,
+  "lat": -41.4082148,
+  "bbox": [
+   147.1206009,
+   -41.421399,
+   147.178506,
+   -41.3866606
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-22",
+  "event_end": "2026-12-22",
+  "place": "Mowbray, Tasmania",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.examiner.com.au/story/9413215/heatwave-related-bushfires-could-put-lives-and-homes-at-risk/",
+    "title": "Heatwave related bushfires could put lives and homes at risk | The Examiner",
+    "outlet": "examiner.com.au",
+    "date": "2026-12-22",
+    "quote": "Tasmania Fire Service has issued bushfire advice for three areas surrounding Launceston.",
+    "detail": "Fire warning and advice issued for suburb and areas surrounding Launceston. Police door knock on Flinders Island as conditions worsened. An evacuation centre has been opened at Flinders Island Arts and Entertainment Centre, Whitemark."
+   },
+   {
+    "kind": "news",
+    "url": "https://www.theadvocate.com.au/story/9413215/heatwave-related-bushfires-could-put-lives-and-homes-at-risk/",
+    "title": "Heatwave related bushfires could put lives and homes at risk | The Advocate",
+    "outlet": "theadvocate.com.au",
+    "date": "2026-12-22",
+    "quote": "there is a fire at Mowbray, Mayfield and Rocherlea and a fire travelling towards the same area",
+    "detail": "fire warning and advice issued for suburb and areas surrounding Launceston; emergency warning issued for Five Mile Jim, Lughrata and surrounds on Flinders Island; evacuation centre opened at Flinders Island Arts and Entertainment Centre, Whitemark; complete closure of Palana Road, north from Emita F"
+   }
+  ],
+  "first_seen": "2026-12-24",
+  "updated": "2026-12-24",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 Mowbray, Tasmania, Australia (2026-12-22)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      147.11961,
+      -41.42664
+     ],
+     [
+      147.17949,
+      -41.42664
+     ],
+     [
+      147.17949,
+      -41.38142
+     ],
+     [
+      147.11961,
+      -41.38142
+     ],
+     [
+      147.11961,
+      -41.42664
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.127,
+  "before": "2026-11-12/2026-12-20",
+  "after": "2026-12-24/2026-12-24",
+  "scenes": {
+   "s1_before": 7,
+   "s1_after": 0,
+   "s2_before": 11,
    "s2_after": 1
   },
   "sensors": [
@@ -27300,81 +27525,72 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261222--41.41_147.13",
-  "hazard": "wildfire",
-  "lon": 147.1312202,
-  "lat": -41.4082148,
+  "id": "fl-20261223-30.80_-85.21",
+  "hazard": "flood",
+  "lon": -85.2063186,
+  "lat": 30.8013861,
   "bbox": [
-   147.1206009,
-   -41.421399,
-   147.178506,
-   -41.3866606
+   -85.600291,
+   30.564336,
+   -84.8580774,
+   31.000762
   ],
   "geometry_from": "news",
-  "event_start": "2026-12-22",
-  "event_end": "2026-12-22",
-  "place": "Mowbray, Tasmania",
-  "country": "Australia",
+  "event_start": "2026-12-23",
+  "event_end": "2026-12-24",
+  "place": "Jackson County, Florida",
+  "country": "US",
   "sources": [
    {
     "kind": "news",
-    "url": "https://www.examiner.com.au/story/9413215/heatwave-related-bushfires-could-put-lives-and-homes-at-risk/",
-    "title": "Heatwave related bushfires could put lives and homes at risk | The Examiner",
-    "outlet": "examiner.com.au",
-    "date": "2026-12-22",
-    "quote": "Tasmania Fire Service has issued bushfire advice for three areas surrounding Launceston.",
-    "detail": "Fire warning and advice issued for suburb and areas surrounding Launceston. Police door knock on Flinders Island as conditions worsened. An evacuation centre has been opened at Flinders Island Arts and Entertainment Centre, Whitemark."
-   },
-   {
-    "kind": "news",
-    "url": "https://www.theadvocate.com.au/story/9413215/heatwave-related-bushfires-could-put-lives-and-homes-at-risk/",
-    "title": "Heatwave related bushfires could put lives and homes at risk | The Advocate",
-    "outlet": "theadvocate.com.au",
-    "date": "2026-12-22",
-    "quote": "there is a fire at Mowbray, Mayfield and Rocherlea and a fire travelling towards the same area",
-    "detail": "fire warning and advice issued for suburb and areas surrounding Launceston; emergency warning issued for Five Mile Jim, Lughrata and surrounds on Flinders Island; evacuation centre opened at Flinders Island Arts and Entertainment Centre, Whitemark; complete closure of Palana Road, north from Emita F"
+    "url": "https://www.wjhg.com/2026/12/24/jackson-holmes-counties-declare-local-emergencies-amid-flooding/",
+    "title": "Jackson , Holmes counties declare local emergencies amid flooding",
+    "outlet": "wjhg.com",
+    "date": "2026-12-24",
+    "quote": "Jackson and Holmes counties have declared local states of emergency as flooding creates dangerous road conditions.",
+    "detail": "dangerous road conditions, significant flooding on numerous roads"
    }
   ],
   "first_seen": "2026-12-24",
   "updated": "2026-12-24",
-  "score": 0.3,
+  "score": 0.15,
   "confidence": "low",
-  "title": "Wildfire \u00b7 Mowbray, Tasmania, Australia (2026-12-22)",
-  "task": "wildfire",
+  "title": "Flood \u00b7 Jackson County, Florida, US (2026-12-23)",
+  "task": "flood",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      147.11961,
-      -41.42664
+      -85.36319,
+      30.66573
      ],
      [
-      147.17949,
-      -41.42664
+      -85.04944,
+      30.66573
      ],
      [
-      147.17949,
-      -41.38142
+      -85.04944,
+      30.93704
      ],
      [
-      147.11961,
-      -41.38142
+      -85.36319,
+      30.93704
      ],
      [
-      147.11961,
-      -41.42664
+      -85.36319,
+      30.66573
      ]
     ]
    ]
   },
-  "aoi_km2": 25.127,
-  "before": "2026-11-12/2026-12-20",
-  "after": "2026-12-24/2026-12-24",
+  "aoi_km2": 903.099,
+  "before": "2026-11-18/2026-12-18",
+  "after": "2026-12-23/2026-12-24",
   "scenes": {
-   "s1_before": 7,
+   "s1_before": 4,
    "s1_after": 0,
-   "s2_before": 11,
+   "s2_before": 6,
    "s2_after": 0
   },
   "sensors": [
