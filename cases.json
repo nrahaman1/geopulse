@@ -739,7 +739,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-20",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -807,7 +807,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-19",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Cameroon",
   "sources": [
@@ -875,7 +875,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-18",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1121,7 +1121,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Senegal",
   "sources": [
@@ -1190,7 +1190,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1619,7 +1619,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1983,7 +1983,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Central African Republic, Sudan",
   "sources": [
@@ -2387,7 +2387,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -2488,7 +2488,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-23",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -2589,6 +2589,75 @@
    "s1_before": 6,
    "s1_after": 1,
    "s2_before": 8,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261214-10.94_5.64",
+  "hazard": "wildfire",
+  "lon": 5.6403,
+  "lat": 10.9433,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-14",
+  "event_end": "2026-12-25",
+  "place": "",
+  "country": "Nigeria",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034744",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034744&episodeid=2&eventtype=WF",
+    "title": "Forest fires in Nigeria (Green alert)",
+    "date": "2026-12-14",
+    "detail": "Green impact for forestfire in 16693 ha"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "updated": "2026-12-25",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Nigeria (2026-12-14)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      5.57168,
+      10.87547
+     ],
+     [
+      5.70892,
+      10.87547
+     ],
+     [
+      5.70892,
+      11.01113
+     ],
+     [
+      5.57168,
+      11.01113
+     ],
+     [
+      5.57168,
+      10.87547
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.395,
+  "before": "2026-11-04/2026-12-12",
+  "after": "2026-12-16/2026-12-25",
+  "scenes": {
+   "s1_before": 10,
+   "s1_after": 2,
+   "s2_before": 11,
    "s2_after": 2
   },
   "sensors": [
@@ -2809,7 +2878,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Central African Republic, Chad",
   "sources": [
@@ -4431,7 +4500,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-08",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -5288,7 +5357,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -12538,6 +12607,79 @@
   },
   "sensors": [
    "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261117-30.61_-88.19",
+  "hazard": "flood",
+  "lon": -88.1915,
+  "lat": 30.6103,
+  "bbox": [
+   -88.2366,
+   30.5652,
+   -88.1465,
+   30.6553
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-17",
+  "event_end": "2026-12-24",
+  "place": "",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104290",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104290&episodeid=13&eventtype=FL",
+    "title": "Flood in United States (Green alert)",
+    "date": "2026-11-17",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "updated": "2026-12-25",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 United States (2026-11-17)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -88.2366,
+      30.5652
+     ],
+     [
+      -88.1465,
+      30.5652
+     ],
+     [
+      -88.1465,
+      30.6553
+     ],
+     [
+      -88.2366,
+      30.6553
+     ],
+     [
+      -88.2366,
+      30.5652
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 86.259,
+  "before": "2026-10-13/2026-11-12",
+  "after": "2026-12-14/2026-12-25",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 15,
+   "s2_after": 4
+  },
+  "sensors": [
    "s2"
   ],
   "status": "ready"
@@ -20976,7 +21118,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-10-24",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-25",
   "place": "",
   "country": "Indonesia",
   "sources": [
@@ -23038,6 +23180,154 @@
   "sensors": [
    "s1",
    "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261224-26.98_94.64",
+  "hazard": "flood",
+  "lon": 94.6394226,
+  "lat": 26.9834936,
+  "bbox": [
+   94.4794226,
+   26.8234936,
+   94.7994226,
+   27.1434936
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-24",
+  "event_end": "2026-12-24",
+  "place": "Assam, Sivasagar",
+  "country": "India",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.prokerala.com/news/articles/a1853250.html",
+    "title": "55 , 000 flood - hit families cannot be called ineligible : Assam CM hits back at Oppn",
+    "outlet": "prokerala.com",
+    "date": "2026-12-24",
+    "quote": "flood-affected families",
+    "detail": "damage to houses, handloom assets and livestock"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "updated": "2026-12-25",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Assam, Sivasagar, India (2026-12-24)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      94.48822,
+      26.84784
+     ],
+     [
+      94.79063,
+      26.84784
+     ],
+     [
+      94.79063,
+      27.11915
+     ],
+     [
+      94.48822,
+      27.11915
+     ],
+     [
+      94.48822,
+      26.84784
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 902.332,
+  "before": "2026-11-19/2026-12-19",
+  "after": "2026-12-24/2026-12-25",
+  "scenes": {
+   "s1_before": 9,
+   "s1_after": 2,
+   "s2_before": 9,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261223-28.92_-96.56",
+  "hazard": "flood",
+  "lon": -96.55561,
+  "lat": 28.9224028,
+  "bbox": [
+   -96.9386831,
+   28.6739872,
+   -96.3089074,
+   29.2643231
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-23",
+  "event_end": "2026-12-24",
+  "place": "Jackson County, county",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.wjhg.com/2026/12/24/jackson-holmes-counties-declare-local-emergencies-amid-flooding/",
+    "title": "Jackson , Holmes counties declare local emergencies amid flooding",
+    "outlet": "wjhg.com",
+    "date": "2026-12-24",
+    "quote": "Jackson and Holmes counties have declared local states of emergency as flooding creates dangerous road conditions.",
+    "detail": "dangerous road conditions"
+   }
+  ],
+  "first_seen": "2026-12-25",
+  "updated": "2026-12-25",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Jackson County, county, United States (2026-12-23)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -96.70956,
+      28.78675
+     ],
+     [
+      -96.40166,
+      28.78675
+     ],
+     [
+      -96.40166,
+      29.05806
+     ],
+     [
+      -96.70956,
+      29.05806
+     ],
+     [
+      -96.70956,
+      28.78675
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 903.374,
+  "before": "2026-11-18/2026-12-18",
+  "after": "2026-12-23/2026-12-25",
+  "scenes": {
+   "s1_before": 5,
+   "s1_after": 1,
+   "s2_before": 12,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
   ],
   "status": "ready"
  },
@@ -26415,81 +26705,6 @@
    "s2"
   ],
   "status": "ready"
- },
- {
-  "id": "fl-20261224-26.98_94.64",
-  "hazard": "flood",
-  "lon": 94.6394226,
-  "lat": 26.9834936,
-  "bbox": [
-   94.4794226,
-   26.8234936,
-   94.7994226,
-   27.1434936
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-24",
-  "event_end": "2026-12-24",
-  "place": "Assam, Sivasagar",
-  "country": "India",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.prokerala.com/news/articles/a1853250.html",
-    "title": "55 , 000 flood - hit families cannot be called ineligible : Assam CM hits back at Oppn",
-    "outlet": "prokerala.com",
-    "date": "2026-12-24",
-    "quote": "flood-affected families",
-    "detail": "damage to houses, handloom assets and livestock"
-   }
-  ],
-  "first_seen": "2026-12-25",
-  "updated": "2026-12-25",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Assam, Sivasagar, India (2026-12-24)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      94.48822,
-      26.84784
-     ],
-     [
-      94.79063,
-      26.84784
-     ],
-     [
-      94.79063,
-      27.11915
-     ],
-     [
-      94.48822,
-      27.11915
-     ],
-     [
-      94.48822,
-      26.84784
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 902.332,
-  "before": "2026-11-19/2026-12-19",
-  "after": "2026-12-24/2026-12-25",
-  "scenes": {
-   "s1_before": 9,
-   "s1_after": 0,
-   "s2_before": 9,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
  },
  {
   "id": "fl-20261223-30.80_-85.21",
