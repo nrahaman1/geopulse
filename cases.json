@@ -218,6 +218,88 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261220--4.46_15.23",
+  "hazard": "flood",
+  "lon": 15.2291,
+  "lat": -4.4557,
+  "bbox": [
+   15.3362,
+   -4.3987,
+   15.3674,
+   -4.379
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-20",
+  "event_end": "2026-12-25",
+  "place": "Kinshasa, Congo (Kinshasa)",
+  "country": "Democratic Republic of Congo",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104329",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL",
+    "title": "Flood in Democratic Republic of Congo (Green alert)",
+    "date": "2026-12-20",
+    "detail": "Magnitude 0"
+   },
+   {
+    "kind": "news",
+    "url": "https://thestatesmanonline.com/flooding-in-kinshasa-kills-at-least-115-people/",
+    "title": "Flooding in Kinshasa kills at least 115 people \u2013 The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "outlet": "thestatesmanonline.com",
+    "date": "2026-12-25",
+    "quote": "At least 115 people died this week in severe flooding in Kinshasa.",
+    "detail": "At least 115 people died; 12 people remain missing; communities along the banks of the Congo River were destroyed; residential areas were devastated."
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-26",
+  "score": 0.5,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Kinshasa, Congo (Kinshasa), Democratic Republic of Congo (2026-12-20)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      15.32928,
+      -4.41146
+     ],
+     [
+      15.37432,
+      -4.41146
+     ],
+     [
+      15.37432,
+      -4.36624
+     ],
+     [
+      15.32928,
+      -4.36624
+     ],
+     [
+      15.32928,
+      -4.41146
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 24.979,
+  "before": "2026-11-15/2026-12-15",
+  "after": "2026-12-20/2026-12-26",
+  "scenes": {
+   "s1_before": 8,
+   "s1_after": 2,
+   "s2_before": 1,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261119-34.05_-118.24",
   "hazard": "flood",
   "lon": -117.7601,
@@ -655,79 +737,6 @@
   "sensors": [
    "s1",
    "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261220--4.46_15.23",
-  "hazard": "flood",
-  "lon": 15.2291,
-  "lat": -4.4557,
-  "bbox": [
-   15.3362,
-   -4.3987,
-   15.3674,
-   -4.379
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-12-20",
-  "event_end": "2026-12-22",
-  "place": "",
-  "country": "Democratic Republic of Congo",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104329",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL",
-    "title": "Flood in Democratic Republic of Congo (Green alert)",
-    "date": "2026-12-20",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "updated": "2026-12-22",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Democratic Republic of Congo (2026-12-20)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      15.32928,
-      -4.41146
-     ],
-     [
-      15.37432,
-      -4.41146
-     ],
-     [
-      15.37432,
-      -4.36624
-     ],
-     [
-      15.32928,
-      -4.36624
-     ],
-     [
-      15.32928,
-      -4.41146
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 24.979,
-  "before": "2026-11-15/2026-12-15",
-  "after": "2026-12-20/2026-12-22",
-  "scenes": {
-   "s1_before": 8,
-   "s1_after": 1,
-   "s2_before": 1,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
   ],
   "status": "ready"
  },
@@ -26353,11 +26362,20 @@
     "date": "2026-12-25",
     "quote": "A roadway that cuts through Central Park was flooded as officials directed drivers to use alternate routes.",
     "detail": "flooding of roads, disruption of travel, power outages"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.ghanamma.com/2026/12/25/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods-32/",
+    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods \u2013 Ghanamma . com",
+    "outlet": "ghanamma.com",
+    "date": "2026-12-25",
+    "quote": "Streets in Queens and Brooklyn turned into rivers",
+    "detail": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked th"
    }
   ],
   "first_seen": "2026-12-26",
   "updated": "2026-12-26",
-  "score": 0.15,
+  "score": 0.3,
   "confidence": "low",
   "title": "Flood \u00b7 Central Park, New York, US (2026-12-25)",
   "task": "flood",
