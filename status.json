@@ -1,5 +1,5 @@
 {
- "started": "2026-12-26T06:03:34+00:00",
+ "started": "2026-12-26T13:16:34+00:00",
  "sources": {
   "gdacs": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "gdelt": {
    "ok": true,
-   "articles": 14
+   "articles": 19
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 12,
+  "read": 14,
   "per_hazard": {
    "flood": 10,
-   "wildfire": 1,
+   "wildfire": 3,
    "vegetation": 1
   },
   "events": 2,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-26T06:32:52+00:00",
- "duration_s": 1758,
- "cases": 383,
+ "finished": "2026-12-26T13:47:23+00:00",
+ "duration_s": 1849,
+ "cases": 384,
  "new": 1,
  "ok": true
 }

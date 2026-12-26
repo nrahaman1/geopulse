@@ -1121,7 +1121,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-25",
+  "event_end": "2026-12-26",
   "place": "",
   "country": "Senegal",
   "sources": [
@@ -1619,7 +1619,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-25",
+  "event_end": "2026-12-26",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -2605,7 +2605,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-14",
-  "event_end": "2026-12-25",
+  "event_end": "2026-12-26",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -2742,7 +2742,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-24",
+  "event_end": "2026-12-26",
   "place": "",
   "country": "Chad",
   "sources": [
@@ -5357,7 +5357,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-25",
+  "event_end": "2026-12-26",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -27080,6 +27080,68 @@
   "aoi_km2": 430.751,
   "before": "2026-09-29/2026-11-06",
   "after": "2026-11-11/2026-12-21"
+ },
+ {
+  "id": "wi-20261226-54.44_-1.89",
+  "hazard": "wildfire",
+  "lon": -1.8935414,
+  "lat": 54.4385169,
+  "bbox": [
+   -1.9700534,
+   54.4202519,
+   -1.8688553,
+   54.456783
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-26",
+  "event_end": "2026-12-26",
+  "place": "New Forest, Dorset",
+  "country": "UK",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+    "title": "One day in burning Britain : inside the wildfire crisis that took hold this summer",
+    "outlet": "theguardian.com",
+    "date": "2026-12-26",
+    "quote": "a fire crew from Verwood fire station at the site of a wildfire in the New Forest in August",
+    "detail": "13 August was the hottest day of the hottest summer ever recorded in Britain; 800 calls a day were handled by fire services; fires in Stoke-on-Trent, Stratford-upon-Avon, Norfolk, Wiltshire, Dorset, Surrey, Liverpool, Ashford, Kent, Leicestershire, and Carmarthenshire, Wales; 267,000 people evacuate"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "updated": "2026-12-26",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 New Forest, Dorset, UK (2026-12-26)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -1.97005,
+      54.41591
+     ],
+     [
+      -1.86886,
+      54.41591
+     ],
+     [
+      -1.86886,
+      54.46113
+     ],
+     [
+      -1.97005,
+      54.46113
+     ],
+     [
+      -1.97005,
+      54.41591
+     ]
+    ]
+   ]
+  }
  },
  {
   "id": "wi-20261222--37.56_143.86",
