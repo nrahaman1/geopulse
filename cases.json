@@ -1139,7 +1139,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-17",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Senegal",
   "sources": [
@@ -2422,7 +2422,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-25",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -2465,10 +2465,18 @@
     "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
     "date": "2026-12-11",
     "detail": "Green impact for forestfire in 10065 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034764",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=2&eventtype=WF",
+    "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
+    "date": "2026-12-23",
+    "detail": "Green impact for forestfire in 10248 ha"
    }
   ],
   "first_seen": "2026-12-20",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 South Sudan, Central African Republic (2026-12-15)",
@@ -2502,12 +2510,12 @@
   },
   "aoi_km2": 224.88,
   "before": "2026-11-05/2026-12-13",
-  "after": "2026-12-17/2026-12-20",
+  "after": "2026-12-17/2026-12-27",
   "scenes": {
    "s1_before": 9,
-   "s1_after": 2,
+   "s1_after": 3,
    "s2_before": 11,
-   "s2_after": 1
+   "s2_after": 3
   },
   "sensors": [
    "s1",
@@ -2523,7 +2531,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "South Sudan",
   "sources": [
