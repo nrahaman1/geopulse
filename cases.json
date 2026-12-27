@@ -748,7 +748,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-20",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -884,7 +884,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-18",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1637,7 +1637,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1932,7 +1932,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2009,7 +2009,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Central African Republic, Sudan",
   "sources": [
@@ -2640,7 +2640,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-14",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -2777,7 +2777,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-13",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Chad",
   "sources": [
@@ -2982,7 +2982,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-12",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -5392,7 +5392,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-06",
-  "event_end": "2026-12-26",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Ghana",
   "sources": [
@@ -6261,7 +6261,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-04",
-  "event_end": "2026-12-10",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Central African Republic, South Sudan, Sudan",
   "sources": [
@@ -6272,10 +6272,18 @@
     "title": "Forest fires in Central African Republic, South Sudan, Sudan (Green alert)",
     "date": "2026-12-04",
     "detail": "Green impact for forestfire in 10733 ha"
+   },
+   {
+    "kind": "gdacs",
+    "id": "WF1034714",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=13&eventtype=WF",
+    "title": "Forest fires in South Sudan, Sudan (Green alert)",
+    "date": "2026-12-13",
+    "detail": "Green impact for forestfire in 10198 ha"
    }
   ],
   "first_seen": "2026-12-09",
-  "updated": "2026-12-09",
+  "updated": "2026-12-27",
   "score": 0.35,
   "confidence": "medium",
   "title": "Wildfire \u00b7 Central African Republic, South Sudan, Sudan (2026-12-04)",
@@ -6309,12 +6317,12 @@
   },
   "aoi_km2": 225.306,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-06/2026-12-09",
+  "after": "2026-12-06/2026-12-27",
   "scenes": {
    "s1_before": 10,
-   "s1_after": 2,
+   "s1_after": 6,
    "s2_before": 16,
-   "s2_after": 4
+   "s2_after": 13
   },
   "sensors": [
    "s1",
@@ -21167,7 +21175,7 @@
   ],
   "geometry_from": "gdacs",
   "event_start": "2026-09-15",
-  "event_end": "2026-11-20",
+  "event_end": "2026-12-27",
   "place": "",
   "country": "Ecuador",
   "sources": [
