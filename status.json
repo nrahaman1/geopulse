@@ -1,21 +1,21 @@
 {
- "started": "2026-12-26T21:57:25+00:00",
+ "started": "2026-12-27T05:53:50+00:00",
  "sources": {
   "gdacs": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "events": 23
   },
   "cems": {
    "ok": true,
    "events": 0
   },
   "eonet": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "events": 0
   },
   "gdelt": {
    "ok": true,
-   "articles": 11
+   "articles": 46
   },
   "rss:wildfiretoday.com": {
    "ok": true,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 12,
+  "read": 17,
   "per_hazard": {
-   "flood": 9,
-   "wildfire": 2,
-   "vegetation": 1
+   "flood": 10,
+   "wildfire": 5,
+   "vegetation": 2
   },
   "events": 4,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-26T22:16:30+00:00",
- "duration_s": 1145,
- "cases": 384,
- "new": 0,
+ "finished": "2026-12-27T06:41:52+00:00",
+ "duration_s": 2882,
+ "cases": 370,
+ "new": 2,
  "ok": true
 }
