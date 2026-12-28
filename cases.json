@@ -15810,79 +15810,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261110-21.51_98.01",
-  "hazard": "flood",
-  "lon": 98.0098,
-  "lat": 21.5122,
-  "bbox": [
-   96.1511,
-   19.2993,
-   101.1701,
-   24.1591
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-10",
-  "event_end": "2026-11-12",
-  "place": "",
-  "country": "Myanmar",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104280",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104280&episodeid=1&eventtype=FL",
-    "title": "Flood in Myanmar (Green alert)",
-    "date": "2026-11-10",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-11-12",
-  "updated": "2026-11-12",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Myanmar (2026-11-10)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      97.86496,
-      21.37654
-     ],
-     [
-      98.15464,
-      21.37654
-     ],
-     [
-      98.15464,
-      21.64786
-     ],
-     [
-      97.86496,
-      21.64786
-     ],
-     [
-      97.86496,
-      21.37654
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 901.187,
-  "before": "2026-10-06/2026-11-05",
-  "after": "2026-11-10/2026-11-14",
-  "scenes": {
-   "s1_before": 8,
-   "s1_after": 0,
-   "s2_before": 24,
-   "s2_after": 3
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261110-7.74_25.92",
   "hazard": "wildfire",
   "lon": 25.9225,
@@ -17034,80 +16961,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261107-37.24_-8.15",
-  "hazard": "flood",
-  "lon": -8.1508,
-  "lat": 37.2448,
-  "bbox": [
-   -8.9971,
-   36.96,
-   -7.3949,
-   37.5291
-  ],
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-07",
-  "event_end": "2026-11-12",
-  "place": "",
-  "country": "Portugal",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "FL1104276",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1104276&episodeid=3&eventtype=FL",
-    "title": "Flood in Portugal (Green alert)",
-    "date": "2026-11-07",
-    "detail": "Magnitude 0"
-   }
-  ],
-  "first_seen": "2026-11-12",
-  "updated": "2026-11-12",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Flood \u00b7 Portugal (2026-11-07)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -8.32007,
-      37.10914
-     ],
-     [
-      -7.98153,
-      37.10914
-     ],
-     [
-      -7.98153,
-      37.38046
-     ],
-     [
-      -8.32007,
-      37.38046
-     ],
-     [
-      -8.32007,
-      37.10914
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 903.871,
-  "before": "2026-10-03/2026-11-02",
-  "after": "2026-11-07/2026-11-12",
-  "scenes": {
-   "s1_before": 15,
-   "s1_after": 2,
-   "s2_before": 6,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261107-9.32_22.78",
   "hazard": "wildfire",
   "lon": 22.777,
@@ -17249,74 +17102,6 @@
   },
   "sensors": [
    "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261106--19.19_143.18",
-  "hazard": "wildfire",
-  "lon": 143.1823,
-  "lat": -19.1883,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-06",
-  "event_end": "2026-11-21",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033684",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033684&episodeid=6&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-11-06",
-    "detail": "Green impact for forestfire in 10344 ha"
-   }
-  ],
-  "first_seen": "2026-11-12",
-  "updated": "2026-11-12",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-11-06)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      143.11096,
-      -19.25613
-     ],
-     [
-      143.25364,
-      -19.25613
-     ],
-     [
-      143.25364,
-      -19.12047
-     ],
-     [
-      143.11096,
-      -19.12047
-     ],
-     [
-      143.11096,
-      -19.25613
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.456,
-  "before": "2026-09-27/2026-11-04",
-  "after": "2026-11-08/2026-11-12",
-  "scenes": {
-   "s1_before": 6,
-   "s1_after": 0,
-   "s2_before": 10,
-   "s2_after": 2
-  },
-  "sensors": [
    "s2"
   ],
   "status": "ready"
@@ -18080,74 +17865,6 @@
    "s1_before": 6,
    "s1_after": 0,
    "s2_before": 8,
-   "s2_after": 2
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261105-13.96_-8.77",
-  "hazard": "wildfire",
-  "lon": -8.7721,
-  "lat": 13.9637,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-05",
-  "event_end": "2026-11-11",
-  "place": "",
-  "country": "Mali",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033637",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033637&episodeid=4&eventtype=WF",
-    "title": "Forest fires in Mali (Green alert)",
-    "date": "2026-11-05",
-    "detail": "Green impact for forestfire in 10406 ha"
-   }
-  ],
-  "first_seen": "2026-11-12",
-  "updated": "2026-11-12",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Mali (2026-11-05)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -8.84152,
-      13.89587
-     ],
-     [
-      -8.70268,
-      13.89587
-     ],
-     [
-      -8.70268,
-      14.03153
-     ],
-     [
-      -8.84152,
-      14.03153
-     ],
-     [
-      -8.84152,
-      13.89587
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 224.989,
-  "before": "2026-09-26/2026-11-03",
-  "after": "2026-11-07/2026-11-12",
-  "scenes": {
-   "s1_before": 4,
-   "s1_after": 0,
-   "s2_before": 7,
    "s2_after": 2
   },
   "sensors": [
@@ -25120,80 +24837,6 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261112-37.76_-107.65",
-  "hazard": "flood",
-  "lon": -107.6495508,
-  "lat": 37.7633081,
-  "bbox": [
-   -107.97506,
-   37.639501,
-   -107.458134,
-   37.965015
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-11-12",
-  "event_end": "2026-11-12",
-  "place": "San Juan County, New Mexico",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.koat.com/article/san-juan-county-calls-for-federal-disaster-aid-after-record-breaking-floods/74405674",
-    "title": "San Juan County calls for federal disaster aid after record - breaking floods",
-    "outlet": "koat.com",
-    "date": "2026-11-12",
-    "quote": "historic flooding caused millions in damages and left hundreds of properties destroyed",
-    "detail": "833 properties were impacted by the flooding, including 308 with major damage and 71 that were destroyed. The county is facing an estimated $8 million in losses."
-   }
-  ],
-  "first_seen": "2026-11-12",
-  "updated": "2026-11-12",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 San Juan County, New Mexico, United States (2026-11-12)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -107.82,
-      37.62765
-     ],
-     [
-      -107.4791,
-      37.62765
-     ],
-     [
-      -107.4791,
-      37.89896
-     ],
-     [
-      -107.82,
-      37.89896
-     ],
-     [
-      -107.82,
-      37.62765
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 905.033,
-  "before": "2026-10-08/2026-11-07",
-  "after": "2026-11-12/2026-11-12",
-  "scenes": {
-   "s1_before": 9,
-   "s1_after": 1,
-   "s2_before": 45,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1"
-  ],
-  "status": "ready"
- },
- {
   "id": "fl-20261112--31.91_152.46",
   "hazard": "flood",
   "lon": 152.4608481,
@@ -25264,80 +24907,6 @@
   },
   "sensors": [
    "s1"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261110-27.39_-80.89",
-  "hazard": "flood",
-  "lon": -80.8873655,
-  "lat": 27.3923408,
-  "bbox": [
-   -81.213717,
-   26.958919,
-   -80.677356,
-   27.643238
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-11-10",
-  "event_end": "2026-11-10",
-  "place": "Okeechobee County, Florida",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.wgcu.org/section/weather/2026-11-10/donations-needed-to-assist-those-impacted-by-floods-in-okeechobee-county",
-    "title": "Donations needed to assist those impacted by floods in Okeechobee County",
-    "outlet": "wgcu.org",
-    "date": "2026-11-11",
-    "quote": "As much as 13 inches of rain fell last week, flooding hundreds of homes in low-lying areas.",
-    "detail": "Donations of clothing and canned food items are being accepted after historic flooding washed over Okeechobee County."
-   }
-  ],
-  "first_seen": "2026-11-12",
-  "updated": "2026-11-12",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 Okeechobee County, Florida, United States (2026-11-10)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -81.03913,
-      27.25669
-     ],
-     [
-      -80.7356,
-      27.25669
-     ],
-     [
-      -80.7356,
-      27.528
-     ],
-     [
-      -81.03913,
-      27.528
-     ],
-     [
-      -81.03913,
-      27.25669
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 901.843,
-  "before": "2026-10-06/2026-11-05",
-  "after": "2026-11-10/2026-11-12",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 20,
-   "s2_after": 4
-  },
-  "sensors": [
-   "s2"
   ],
   "status": "ready"
  },
@@ -25637,7 +25206,7 @@
   },
   "aoi_km2": 25.166,
   "before": "2026-11-21/2026-12-21",
-  "after": "2026-12-26/2026-12-27",
+  "after": "2026-12-26/2026-12-28",
   "scenes": {
    "s1_before": 9,
    "s1_after": 0,
@@ -25721,7 +25290,7 @@
   },
   "aoi_km2": 25.129,
   "before": "2026-11-20/2026-12-20",
-  "after": "2026-12-25/2026-12-27",
+  "after": "2026-12-25/2026-12-28",
   "scenes": {
    "s1_before": 2,
    "s1_after": 0,
@@ -25824,7 +25393,7 @@
   },
   "aoi_km2": 903.343,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-27"
+  "after": "2026-11-30/2026-12-28"
  },
  {
   "id": "wi-20261216--16.12_143.05",
@@ -25891,7 +25460,7 @@
   },
   "aoi_km2": 225.327,
   "before": "2026-11-06/2026-12-14",
-  "after": "2026-12-20/2026-12-27"
+  "after": "2026-12-20/2026-12-28"
  },
  {
   "id": "wi-20261205--20.73_136.41",
@@ -25958,7 +25527,7 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-26/2026-12-03",
-  "after": "2026-12-10/2026-12-27"
+  "after": "2026-12-10/2026-12-28"
  },
  {
   "id": "wi-20261204-9.18_32.66",
@@ -26017,7 +25586,7 @@
   },
   "aoi_km2": 224.919,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-11/2026-12-27"
+  "after": "2026-12-11/2026-12-28"
  },
  {
   "id": "wi-20261203--18.77_145.70",
@@ -26076,7 +25645,7 @@
   },
   "aoi_km2": 225.249,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-06/2026-12-27"
+  "after": "2026-12-06/2026-12-28"
  },
  {
   "id": "wi-20261129--19.26_123.84",
@@ -26143,7 +25712,7 @@
   },
   "aoi_km2": 225.212,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-06/2026-12-27"
+  "after": "2026-12-06/2026-12-28"
  },
  {
   "id": "wi-20261127-15.82_-0.17",
@@ -26202,7 +25771,7 @@
   },
   "aoi_km2": 225.574,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-30/2026-12-27"
+  "after": "2026-11-30/2026-12-28"
  },
  {
   "id": "wi-20261118--15.52_142.81",
@@ -26261,7 +25830,7 @@
   },
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
-  "after": "2026-11-26/2026-12-27"
+  "after": "2026-11-26/2026-12-28"
  },
  {
   "id": "wi-20261226-54.44_-1.89",
@@ -26323,7 +25892,10 @@
      ]
     ]
    ]
-  }
+  },
+  "aoi_km2": 33.026,
+  "before": "2026-11-16/2026-12-24",
+  "after": "2026-12-28/2026-12-28"
  },
  {
   "id": "wi-20261226-51.02_-114.11",
@@ -26385,7 +25957,10 @@
      ]
     ]
    ]
-  }
+  },
+  "aoi_km2": 25.21,
+  "before": "2026-11-16/2026-12-24",
+  "after": "2026-12-28/2026-12-28"
  },
  {
   "id": "wi-20261222--37.56_143.86",
@@ -26450,7 +26025,7 @@
   },
   "aoi_km2": 852.008,
   "before": "2026-11-12/2026-12-20",
-  "after": "2026-12-23/2026-12-27"
+  "after": "2026-12-23/2026-12-28"
  },
  {
   "id": "wi-20261222-49.50_-119.59",
@@ -26515,7 +26090,7 @@
   },
   "aoi_km2": 109.672,
   "before": "2026-11-12/2026-12-20",
-  "after": "2026-12-23/2026-12-27"
+  "after": "2026-12-23/2026-12-28"
  },
  {
   "id": "wi-20261214-40.35_-90.07",
@@ -26580,7 +26155,7 @@
   },
   "aoi_km2": 40.668,
   "before": "2026-11-04/2026-12-12",
-  "after": "2026-12-15/2026-12-27"
+  "after": "2026-12-15/2026-12-28"
  },
  {
   "id": "wi-20261213-49.03_-119.47",
@@ -26645,7 +26220,7 @@
   },
   "aoi_km2": 27.503,
   "before": "2026-11-03/2026-12-11",
-  "after": "2026-12-14/2026-12-27"
+  "after": "2026-12-14/2026-12-28"
  },
  {
   "id": "wi-20261213-33.97_-120.09",
@@ -26710,7 +26285,7 @@
   },
   "aoi_km2": 416.66,
   "before": "2026-11-03/2026-12-11",
-  "after": "2026-12-14/2026-12-27"
+  "after": "2026-12-14/2026-12-28"
  },
  {
   "id": "wi-20261209--34.06_150.82",
@@ -26775,7 +26350,7 @@
   },
   "aoi_km2": 30.883,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-27"
+  "after": "2026-12-10/2026-12-28"
  },
  {
   "id": "wi-20261209-52.26_1.62",
@@ -26840,7 +26415,7 @@
   },
   "aoi_km2": 25.197,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-27"
+  "after": "2026-12-10/2026-12-28"
  },
  {
   "id": "wi-20261203-47.77_-119.61",
@@ -26905,7 +26480,7 @@
   },
   "aoi_km2": 906.756,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-04/2026-12-27"
+  "after": "2026-12-04/2026-12-28"
  },
  {
   "id": "wi-20261202-49.61_-119.78",
@@ -26970,7 +26545,7 @@
   },
   "aoi_km2": 25.201,
   "before": "2026-10-23/2026-11-30",
-  "after": "2026-12-03/2026-12-27"
+  "after": "2026-12-03/2026-12-28"
  },
  {
   "id": "wi-20261129--28.92_114.72",
@@ -27035,7 +26610,7 @@
   },
   "aoi_km2": 144.538,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-27"
+  "after": "2026-11-30/2026-12-28"
  },
  {
   "id": "wi-20261129-32.14_-94.31",
@@ -27100,7 +26675,7 @@
   },
   "aoi_km2": 903.041,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-27"
+  "after": "2026-11-30/2026-12-28"
  },
  {
   "id": "wi-20261128--34.21_21.59",
@@ -27165,7 +26740,7 @@
   },
   "aoi_km2": 65.381,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-29/2026-12-27"
+  "after": "2026-11-29/2026-12-28"
  },
  {
   "id": "wi-20261125-37.40_-8.32",
@@ -27230,7 +26805,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-10-16/2026-11-23",
-  "after": "2026-11-26/2026-12-27"
+  "after": "2026-11-26/2026-12-28"
  },
  {
   "id": "wi-20261124-38.47_-78.46",
@@ -27295,7 +26870,7 @@
   },
   "aoi_km2": 905.044,
   "before": "2026-10-15/2026-11-22",
-  "after": "2026-11-25/2026-12-27"
+  "after": "2026-11-25/2026-12-28"
  },
  {
   "id": "wi-20261121-36.50_-81.13",
@@ -27360,7 +26935,7 @@
   },
   "aoi_km2": 695.916,
   "before": "2026-10-12/2026-11-19",
-  "after": "2026-11-22/2026-12-27"
+  "after": "2026-11-22/2026-12-28"
  },
  {
   "id": "wi-20261120-36.17_-82.88",
@@ -27425,7 +27000,7 @@
   },
   "aoi_km2": 904.108,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-27"
+  "after": "2026-11-21/2026-12-28"
  },
  {
   "id": "wi-20261120--35.05_150.80",
@@ -27490,7 +27065,7 @@
   },
   "aoi_km2": 87.195,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-27"
+  "after": "2026-11-21/2026-12-28"
  },
  {
   "id": "wi-20261119-36.21_-112.06",
@@ -27564,6 +27139,6 @@
   },
   "aoi_km2": 25.105,
   "before": "2026-10-10/2026-11-17",
-  "after": "2026-11-20/2026-12-27"
+  "after": "2026-11-20/2026-12-28"
  }
 ]
