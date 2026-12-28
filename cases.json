@@ -21328,6 +21328,89 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261226-47.53_-122.32",
+  "hazard": "flood",
+  "lon": -122.3229131,
+  "lat": 47.5264675,
+  "bbox": [
+   -122.3329131,
+   47.5164675,
+   -122.3129131,
+   47.5364675
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-26",
+  "event_end": "2026-12-27",
+  "place": "South Park, Seattle",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://komonews.com/news/local/flooding-risks-linger-in-seattles-south-park-neighborhood-prompting-emergency-response",
+    "title": "Flooding risks linger in Seattle South Park neighborhood prompting emergency response",
+    "outlet": "komonews.com",
+    "date": "2026-12-26",
+    "quote": "Water levels rose to approximately 12.6 feet at high tide around 7:30 a.m. Saturday, according to Seattle Public Utilities (SPU).",
+    "detail": "street flooding in the industrial area, potential flooding in specified areas through Dec. 31"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.kiro7.com/news/local/seattles-south-park-hit-by-holiday-king-tide-flooding-duwamish-river-levels-climb/UZ2ZBDH3NZBYLFH5272SHBKMFU/",
+    "title": "Seattle South Park hit by holiday King Tide flooding as Duwamish River levels climb \u2013 KIRO 7 News Seattle",
+    "outlet": "kiro7.com",
+    "date": "2026-12-27",
+    "quote": "A round of King Tides has brought flooding to Seattle\u2019s South Park neighborhood.",
+    "detail": "flooding"
+   }
+  ],
+  "first_seen": "2026-12-27",
+  "updated": "2026-12-27",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Flood \u00b7 South Park, Seattle, United States (2026-12-26)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.35617,
+      47.50386
+     ],
+     [
+      -122.28965,
+      47.50386
+     ],
+     [
+      -122.28965,
+      47.54908
+     ],
+     [
+      -122.35617,
+      47.54908
+     ],
+     [
+      -122.35617,
+      47.50386
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.166,
+  "before": "2026-11-21/2026-12-21",
+  "after": "2026-12-26/2026-12-28",
+  "scenes": {
+   "s1_before": 9,
+   "s1_after": 1,
+   "s2_before": 3,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261222-32.72_-117.16",
   "hazard": "flood",
   "lon": -117.1638284,
@@ -21902,6 +21985,81 @@
    "s1_after": 6,
    "s2_before": 10,
    "s2_after": 5
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261225--32.92_151.78",
+  "hazard": "flood",
+  "lon": 151.7795348,
+  "lat": -32.9192953,
+  "bbox": [
+   151.7596295,
+   -32.937805,
+   151.803932,
+   -32.901482
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-25",
+  "event_end": "2026-12-25",
+  "place": "Newcastle",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.newcastleherald.com.au/story/9414563/disaster-declaration-expected-following-christmas-day-deluge/",
+    "title": "Disaster declaration expected following Christmas Day deluge",
+    "outlet": "newcastleherald.com.au",
+    "date": "2026-12-28",
+    "quote": "A flash flood swept through parts of Newcastle on Christmas night.",
+    "detail": "Damage to over 800 properties, 16 people moved into emergency accommodation, hundreds of properties and vehicles submerged."
+   }
+  ],
+  "first_seen": "2026-12-28",
+  "updated": "2026-12-28",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Newcastle, Australia (2026-12-25)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      151.75503,
+      -32.94225
+     ],
+     [
+      151.80853,
+      -32.94225
+     ],
+     [
+      151.80853,
+      -32.89703
+     ],
+     [
+      151.75503,
+      -32.89703
+     ],
+     [
+      151.75503,
+      -32.94225
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.085,
+  "before": "2026-11-20/2026-12-20",
+  "after": "2026-12-25/2026-12-28",
+  "scenes": {
+   "s1_before": 5,
+   "s1_after": 1,
+   "s2_before": 9,
+   "s2_after": 2
   },
   "sensors": [
    "s1",
@@ -25134,90 +25292,6 @@
    "s2"
   ],
   "status": "ready"
- },
- {
-  "id": "fl-20261226-47.53_-122.32",
-  "hazard": "flood",
-  "lon": -122.3229131,
-  "lat": 47.5264675,
-  "bbox": [
-   -122.3329131,
-   47.5164675,
-   -122.3129131,
-   47.5364675
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-26",
-  "event_end": "2026-12-27",
-  "place": "South Park, Seattle",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://komonews.com/news/local/flooding-risks-linger-in-seattles-south-park-neighborhood-prompting-emergency-response",
-    "title": "Flooding risks linger in Seattle South Park neighborhood prompting emergency response",
-    "outlet": "komonews.com",
-    "date": "2026-12-26",
-    "quote": "Water levels rose to approximately 12.6 feet at high tide around 7:30 a.m. Saturday, according to Seattle Public Utilities (SPU).",
-    "detail": "street flooding in the industrial area, potential flooding in specified areas through Dec. 31"
-   },
-   {
-    "kind": "news",
-    "url": "https://www.kiro7.com/news/local/seattles-south-park-hit-by-holiday-king-tide-flooding-duwamish-river-levels-climb/UZ2ZBDH3NZBYLFH5272SHBKMFU/",
-    "title": "Seattle South Park hit by holiday King Tide flooding as Duwamish River levels climb \u2013 KIRO 7 News Seattle",
-    "outlet": "kiro7.com",
-    "date": "2026-12-27",
-    "quote": "A round of King Tides has brought flooding to Seattle\u2019s South Park neighborhood.",
-    "detail": "flooding"
-   }
-  ],
-  "first_seen": "2026-12-27",
-  "updated": "2026-12-27",
-  "score": 0.3,
-  "confidence": "low",
-  "title": "Flood \u00b7 South Park, Seattle, United States (2026-12-26)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -122.35617,
-      47.50386
-     ],
-     [
-      -122.28965,
-      47.50386
-     ],
-     [
-      -122.28965,
-      47.54908
-     ],
-     [
-      -122.35617,
-      47.54908
-     ],
-     [
-      -122.35617,
-      47.50386
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 25.166,
-  "before": "2026-11-21/2026-12-21",
-  "after": "2026-12-26/2026-12-28",
-  "scenes": {
-   "s1_before": 9,
-   "s1_after": 0,
-   "s2_before": 3,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
  },
  {
   "id": "fl-20261225-40.78_-73.97",
