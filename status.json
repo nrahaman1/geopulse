@@ -1,25 +1,25 @@
 {
- "started": "2026-12-28T22:35:44+00:00",
+ "started": "2026-12-29T07:17:03+00:00",
  "sources": {
   "gdacs": {
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "events": 31
   },
   "cems": {
    "ok": true,
    "events": 0
   },
   "eonet": {
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "events": 0
   },
   "gdelt": {
    "ok": true,
-   "articles": 40
+   "articles": 43
   },
   "rss:wildfiretoday.com": {
-   "ok": false,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
+   "ok": true,
+   "articles": 0
   },
   "rss:inciweb.wildfire.gov": {
    "ok": false,
@@ -31,18 +31,18 @@
   }
  },
  "news": {
-  "read": 12,
+  "read": 11,
   "per_hazard": {
    "flood": 10,
-   "wildfire": 1,
+   "wildfire": 0,
    "vegetation": 1
   },
-  "events": 2,
+  "events": 1,
   "model": "qwen3:8b"
  },
- "finished": "2026-12-28T23:01:47+00:00",
- "duration_s": 1562,
- "cases": 365,
- "new": 1,
+ "finished": "2026-12-29T07:50:09+00:00",
+ "duration_s": 1986,
+ "cases": 357,
+ "new": 10,
  "ok": true
 }
