@@ -630,6 +630,99 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261221-37.71_-122.31",
+  "hazard": "flood",
+  "lon": -122.3077942,
+  "lat": 37.7140291,
+  "bbox": [
+   -122.5074198,
+   37.4459815,
+   -122.0339246,
+   37.9830932
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-21",
+  "event_end": "2026-12-30",
+  "place": "San Francisco Bay, Marin County",
+  "country": "United States",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.whro.org/2026-12-21/el-nino-flooding-raises-a-tough-question-should-communities-move",
+    "title": "El Ni\u00f1o flooding raises a tough question : should communities move ? ",
+    "outlet": "whro.org",
+    "date": "2026-12-21",
+    "quote": "Roads flooded in San Francisco Bay's Marin County in November, when a high tide rose a foot above normal due to the powerful El Ni\u00f1o.",
+    "detail": "The extreme water levels are forcing tough conversations in San Rafael, as well as other waterfront cities on the West Coast. Studies show it's just a preview of future flooding, as sea levels continue to rise with climate change."
+   },
+   {
+    "kind": "news",
+    "url": "https://www.ecoticias.com/en/bay-area-flooding-corte-madera-creek-ross-marin-county-crest-december-29/55001/",
+    "title": "Bay Area flooding sent Corte Madera Creek more than a foot above flood stage on Tuesday night , and the ground is still soaked",
+    "outlet": "ecoticias.com",
+    "date": "2026-12-30",
+    "quote": "Corte Madera Creek rose to eighteen point one one feet in Ross on Tuesday night, more than a foot above flood stage",
+    "detail": "Flooding of roads, flood warnings, flood watches, and landslide reports"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.claycord.com/2026/12/29/flash-flood-warning-issued-for-contra-costa-county-as-heavy-rain-batters-east-bay/",
+    "title": "Flash Flood Warning Issued For Contra Costa County As Heavy Rain Batters East Bay",
+    "outlet": "claycord.com",
+    "date": "2026-12-30",
+    "quote": "Heavy Rain Batters East Bay",
+    "detail": "flash flooding already occurring in Rodeo, Hayward and along Interstate 880"
+   }
+  ],
+  "first_seen": "2026-12-22",
+  "updated": "2026-12-31",
+  "score": 0.45,
+  "confidence": "medium",
+  "title": "Flood \u00b7 San Francisco Bay, Marin County, United States (2026-12-21)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -122.47813,
+      37.57837
+     ],
+     [
+      -122.13746,
+      37.57837
+     ],
+     [
+      -122.13746,
+      37.84968
+     ],
+     [
+      -122.47813,
+      37.84968
+     ],
+     [
+      -122.47813,
+      37.57837
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 903.883,
+  "before": "2026-11-16/2026-12-16",
+  "after": "2026-12-21/2026-12-31",
+  "scenes": {
+   "s1_before": 16,
+   "s1_after": 6,
+   "s2_before": 4,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261203-30.39_-89.48",
   "hazard": "flood",
   "lon": -89.4782116,
@@ -948,7 +1041,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-26",
-  "event_end": "2026-12-30",
+  "event_end": "2026-12-31",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1372,7 +1465,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-20",
-  "event_end": "2026-12-30",
+  "event_end": "2026-12-31",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1508,7 +1601,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-18",
-  "event_end": "2026-12-30",
+  "event_end": "2026-12-31",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2589,7 +2682,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-30",
+  "event_end": "2026-12-31",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -3152,7 +3245,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-15",
-  "event_end": "2026-12-30",
+  "event_end": "2026-12-31",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -16257,74 +16350,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261111-9.56_22.37",
-  "hazard": "wildfire",
-  "lon": 22.3748,
-  "lat": 9.5601,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-11",
-  "event_end": "2026-11-18",
-  "place": "",
-  "country": "Central African Republic",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033810",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033810&episodeid=9&eventtype=WF",
-    "title": "Forest fires in Central African Republic (Green alert)",
-    "date": "2026-11-11",
-    "detail": "Green impact for forestfire in 10013 ha"
-   }
-  ],
-  "first_seen": "2026-11-15",
-  "updated": "2026-11-15",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Central African Republic (2026-11-11)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      22.30648,
-      9.49227
-     ],
-     [
-      22.44312,
-      9.49227
-     ],
-     [
-      22.44312,
-      9.62793
-     ],
-     [
-      22.30648,
-      9.62793
-     ],
-     [
-      22.30648,
-      9.49227
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.029,
-  "before": "2026-10-02/2026-11-09",
-  "after": "2026-11-13/2026-11-15",
-  "scenes": {
-   "s1_before": 9,
-   "s1_after": 0,
-   "s2_before": 7,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261111-10.82_5.97",
   "hazard": "wildfire",
   "lon": 5.9696,
@@ -16794,142 +16819,6 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261109--15.69_135.21",
-  "hazard": "wildfire",
-  "lon": 135.2145,
-  "lat": -15.689,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-09",
-  "event_end": "2026-11-15",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033838",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033838&episodeid=2&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-11-09",
-    "detail": "Green impact for forestfire in 10007 ha"
-   }
-  ],
-  "first_seen": "2026-11-15",
-  "updated": "2026-11-15",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-11-09)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      135.14452,
-      -15.75683
-     ],
-     [
-      135.28448,
-      -15.75683
-     ],
-     [
-      135.28448,
-      -15.62117
-     ],
-     [
-      135.14452,
-      -15.62117
-     ],
-     [
-      135.14452,
-      -15.75683
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.048,
-  "before": "2026-09-30/2026-11-07",
-  "after": "2026-11-11/2026-11-15",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 7,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261109-10.79_19.91",
-  "hazard": "wildfire",
-  "lon": 19.9124,
-  "lat": 10.7916,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-09",
-  "event_end": "2026-11-15",
-  "place": "",
-  "country": "Chad",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033743",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033743&episodeid=10&eventtype=WF",
-    "title": "Forest fires in Chad (Green alert)",
-    "date": "2026-11-09",
-    "detail": "Green impact for forestfire in 10082 ha"
-   }
-  ],
-  "first_seen": "2026-11-15",
-  "updated": "2026-11-15",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Chad (2026-11-09)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      19.84381,
-      10.72377
-     ],
-     [
-      19.98099,
-      10.72377
-     ],
-     [
-      19.98099,
-      10.85943
-     ],
-     [
-      19.84381,
-      10.85943
-     ],
-     [
-      19.84381,
-      10.72377
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.023,
-  "before": "2026-09-30/2026-11-07",
-  "after": "2026-11-11/2026-11-15",
-  "scenes": {
-   "s1_before": 3,
-   "s1_after": 0,
-   "s2_before": 17,
-   "s2_after": 4
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
   "id": "wi-20261108--18.69_123.46",
   "hazard": "wildfire",
   "lon": 123.459,
@@ -17296,75 +17185,6 @@
    "s1_after": 2,
    "s2_before": 13,
    "s2_after": 8
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261106-9.70_30.55",
-  "hazard": "wildfire",
-  "lon": 30.5535,
-  "lat": 9.6963,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-06",
-  "event_end": "2026-11-21",
-  "place": "",
-  "country": "Sudan, South Sudan",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033849",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033849&episodeid=3&eventtype=WF",
-    "title": "Forest fires in Sudan, South Sudan (Green alert)",
-    "date": "2026-11-06",
-    "detail": "Green impact for forestfire in 14604 ha"
-   }
-  ],
-  "first_seen": "2026-11-15",
-  "updated": "2026-11-15",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Sudan, South Sudan (2026-11-06)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      30.48515,
-      9.62847
-     ],
-     [
-      30.62185,
-      9.62847
-     ],
-     [
-      30.62185,
-      9.76413
-     ],
-     [
-      30.48515,
-      9.76413
-     ],
-     [
-      30.48515,
-      9.62847
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.314,
-  "before": "2026-09-27/2026-11-04",
-  "after": "2026-11-08/2026-11-15",
-  "scenes": {
-   "s1_before": 11,
-   "s1_after": 1,
-   "s2_before": 11,
-   "s2_after": 4
   },
   "sensors": [
    "s1",
@@ -17894,75 +17714,6 @@
    "s1_after": 1,
    "s2_before": 10,
    "s2_after": 1
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "wi-20261101--12.15_136.55",
-  "hazard": "wildfire",
-  "lon": 136.5547,
-  "lat": -12.152,
-  "bbox": null,
-  "geometry_from": "gdacs",
-  "event_start": "2026-11-01",
-  "event_end": "2026-11-16",
-  "place": "",
-  "country": "Australia",
-  "sources": [
-   {
-    "kind": "gdacs",
-    "id": "WF1033739",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1033739&episodeid=9&eventtype=WF",
-    "title": "Forest fires in Australia (Green alert)",
-    "date": "2026-11-01",
-    "detail": "Green impact for forestfire in 10896 ha"
-   }
-  ],
-  "first_seen": "2026-11-15",
-  "updated": "2026-11-15",
-  "score": 0.35,
-  "confidence": "medium",
-  "title": "Wildfire \u00b7 Australia (2026-11-01)",
-  "task": "wildfire",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      136.48578,
-      -12.21983
-     ],
-     [
-      136.62362,
-      -12.21983
-     ],
-     [
-      136.62362,
-      -12.08417
-     ],
-     [
-      136.48578,
-      -12.08417
-     ],
-     [
-      136.48578,
-      -12.21983
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 225.127,
-  "before": "2026-09-22/2026-10-30",
-  "after": "2026-11-03/2026-11-15",
-  "scenes": {
-   "s1_before": 7,
-   "s1_after": 2,
-   "s2_before": 11,
-   "s2_after": 3
   },
   "sensors": [
    "s1",
@@ -20491,6 +20242,89 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261225-40.78_-73.97",
+  "hazard": "flood",
+  "lon": -73.9653627,
+  "lat": 40.7827725,
+  "bbox": [
+   -73.9814075,
+   40.7647275,
+   -73.9496061,
+   40.8003135
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-25",
+  "event_end": "2026-12-25",
+  "place": "Central Park, New York",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.fox17online.com/weather/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads",
+    "title": "Christmas Eve travelers face delayed flights and flooded roads",
+    "outlet": "fox17online.com",
+    "date": "2026-12-25",
+    "quote": "A roadway that cuts through Central Park was flooded as officials directed drivers to use alternate routes.",
+    "detail": "flooding of roads, disruption of travel, power outages"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.ghanamma.com/2026/12/25/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods-32/",
+    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods \u2013 Ghanamma . com",
+    "outlet": "ghanamma.com",
+    "date": "2026-12-25",
+    "quote": "Streets in Queens and Brooklyn turned into rivers",
+    "detail": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked th"
+   }
+  ],
+  "first_seen": "2026-12-26",
+  "updated": "2026-12-26",
+  "score": 0.3,
+  "confidence": "low",
+  "title": "Flood \u00b7 Central Park, New York, US (2026-12-25)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -73.99517,
+      40.75991
+     ],
+     [
+      -73.93585,
+      40.75991
+     ],
+     [
+      -73.93585,
+      40.80513
+     ],
+     [
+      -73.99517,
+      40.80513
+     ],
+     [
+      -73.99517,
+      40.75991
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.129,
+  "before": "2026-11-20/2026-12-20",
+  "after": "2026-12-25/2026-12-31",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 9,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261222-32.72_-117.16",
   "hazard": "flood",
   "lon": -117.1638284,
@@ -21584,80 +21418,6 @@
    "s1_before": 3,
    "s1_after": 0,
    "s2_before": 1,
-   "s2_after": 1
-  },
-  "sensors": [
-   "s2"
-  ],
-  "status": "ready"
- },
- {
-  "id": "fl-20261221-37.71_-122.31",
-  "hazard": "flood",
-  "lon": -122.3077942,
-  "lat": 37.7140291,
-  "bbox": [
-   -122.5074198,
-   37.4459815,
-   -122.0339246,
-   37.9830932
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-21",
-  "event_end": "2026-12-21",
-  "place": "San Francisco Bay, Marin County",
-  "country": "United States",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.whro.org/2026-12-21/el-nino-flooding-raises-a-tough-question-should-communities-move",
-    "title": "El Ni\u00f1o flooding raises a tough question : should communities move ? ",
-    "outlet": "whro.org",
-    "date": "2026-12-21",
-    "quote": "Roads flooded in San Francisco Bay's Marin County in November, when a high tide rose a foot above normal due to the powerful El Ni\u00f1o.",
-    "detail": "The extreme water levels are forcing tough conversations in San Rafael, as well as other waterfront cities on the West Coast. Studies show it's just a preview of future flooding, as sea levels continue to rise with climate change."
-   }
-  ],
-  "first_seen": "2026-12-22",
-  "updated": "2026-12-22",
-  "score": 0.15,
-  "confidence": "low",
-  "title": "Flood \u00b7 San Francisco Bay, Marin County, United States (2026-12-21)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -122.47813,
-      37.57837
-     ],
-     [
-      -122.13746,
-      37.57837
-     ],
-     [
-      -122.13746,
-      37.84968
-     ],
-     [
-      -122.47813,
-      37.84968
-     ],
-     [
-      -122.47813,
-      37.57837
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 903.883,
-  "before": "2026-11-16/2026-12-16",
-  "after": "2026-12-21/2026-12-22",
-  "scenes": {
-   "s1_before": 16,
-   "s1_after": 0,
-   "s2_before": 4,
    "s2_after": 1
   },
   "sensors": [
@@ -24212,95 +23972,11 @@
   },
   "aoi_km2": 99.842,
   "before": "2026-11-18/2026-12-18",
-  "after": "2026-12-23/2026-12-30",
+  "after": "2026-12-23/2026-12-31",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
    "s2_before": 5,
-   "s2_after": 0
-  },
-  "sensors": [
-   "s1",
-   "s2"
-  ],
-  "status": "waiting for imagery"
- },
- {
-  "id": "fl-20261225-40.78_-73.97",
-  "hazard": "flood",
-  "lon": -73.9653627,
-  "lat": 40.7827725,
-  "bbox": [
-   -73.9814075,
-   40.7647275,
-   -73.9496061,
-   40.8003135
-  ],
-  "geometry_from": "news",
-  "event_start": "2026-12-25",
-  "event_end": "2026-12-25",
-  "place": "Central Park, New York",
-  "country": "US",
-  "sources": [
-   {
-    "kind": "news",
-    "url": "https://www.fox17online.com/weather/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads",
-    "title": "Christmas Eve travelers face delayed flights and flooded roads",
-    "outlet": "fox17online.com",
-    "date": "2026-12-25",
-    "quote": "A roadway that cuts through Central Park was flooded as officials directed drivers to use alternate routes.",
-    "detail": "flooding of roads, disruption of travel, power outages"
-   },
-   {
-    "kind": "news",
-    "url": "https://www.ghanamma.com/2026/12/25/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods-32/",
-    "title": "Small fixes helping cities like New York recover faster from heavy rains and floods \u2013 Ghanamma . com",
-    "outlet": "ghanamma.com",
-    "date": "2026-12-25",
-    "quote": "Streets in Queens and Brooklyn turned into rivers",
-    "detail": "Streets in Queens and Brooklyn turned into rivers, subway stations flooded, as the National Weather Service issued 13 flood warnings for the area over the summer. It was the city's wettest summer in five years, and the rain kept coming into the fall, including a slow-moving nor'easter that soaked th"
-   }
-  ],
-  "first_seen": "2026-12-26",
-  "updated": "2026-12-26",
-  "score": 0.3,
-  "confidence": "low",
-  "title": "Flood \u00b7 Central Park, New York, US (2026-12-25)",
-  "task": "flood",
-  "aoi": {
-   "type": "Polygon",
-   "coordinates": [
-    [
-     [
-      -73.99517,
-      40.75991
-     ],
-     [
-      -73.93585,
-      40.75991
-     ],
-     [
-      -73.93585,
-      40.80513
-     ],
-     [
-      -73.99517,
-      40.80513
-     ],
-     [
-      -73.99517,
-      40.75991
-     ]
-    ]
-   ]
-  },
-  "aoi_km2": 25.129,
-  "before": "2026-11-20/2026-12-20",
-  "after": "2026-12-25/2026-12-30",
-  "scenes": {
-   "s1_before": 2,
-   "s1_after": 0,
-   "s2_before": 9,
    "s2_after": 0
   },
   "sensors": [
@@ -24371,7 +24047,7 @@
   },
   "aoi_km2": 902.714,
   "before": "2026-11-24/2026-12-24",
-  "after": "2026-12-29/2026-12-30",
+  "after": "2026-12-29/2026-12-31",
   "scenes": {
    "s1_before": 3,
    "s1_after": 0,
@@ -24474,7 +24150,7 @@
   },
   "aoi_km2": 903.343,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-30"
+  "after": "2026-11-30/2026-12-31"
  },
  {
   "id": "wi-20261216--16.12_143.05",
@@ -24541,7 +24217,7 @@
   },
   "aoi_km2": 225.327,
   "before": "2026-11-06/2026-12-14",
-  "after": "2026-12-20/2026-12-30"
+  "after": "2026-12-20/2026-12-31"
  },
  {
   "id": "wi-20261205--20.73_136.41",
@@ -24608,7 +24284,7 @@
   },
   "aoi_km2": 225.338,
   "before": "2026-10-26/2026-12-03",
-  "after": "2026-12-10/2026-12-30"
+  "after": "2026-12-10/2026-12-31"
  },
  {
   "id": "wi-20261204-9.18_32.66",
@@ -24667,7 +24343,7 @@
   },
   "aoi_km2": 224.919,
   "before": "2026-10-25/2026-12-02",
-  "after": "2026-12-11/2026-12-30"
+  "after": "2026-12-11/2026-12-31"
  },
  {
   "id": "wi-20261203--18.77_145.70",
@@ -24726,7 +24402,7 @@
   },
   "aoi_km2": 225.249,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-06/2026-12-30"
+  "after": "2026-12-06/2026-12-31"
  },
  {
   "id": "wi-20261129--19.26_123.84",
@@ -24793,7 +24469,7 @@
   },
   "aoi_km2": 225.212,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-12-06/2026-12-30"
+  "after": "2026-12-06/2026-12-31"
  },
  {
   "id": "wi-20261127-15.82_-0.17",
@@ -24852,7 +24528,7 @@
   },
   "aoi_km2": 225.574,
   "before": "2026-10-18/2026-11-25",
-  "after": "2026-11-30/2026-12-30"
+  "after": "2026-11-30/2026-12-31"
  },
  {
   "id": "wi-20261118--15.52_142.81",
@@ -24911,7 +24587,7 @@
   },
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
-  "after": "2026-11-26/2026-12-30"
+  "after": "2026-11-26/2026-12-31"
  },
  {
   "id": "wi-20261226-54.44_-1.89",
@@ -24976,7 +24652,7 @@
   },
   "aoi_km2": 33.026,
   "before": "2026-11-16/2026-12-24",
-  "after": "2026-12-27/2026-12-30"
+  "after": "2026-12-27/2026-12-31"
  },
  {
   "id": "wi-20261226-51.02_-114.11",
@@ -25041,7 +24717,7 @@
   },
   "aoi_km2": 25.21,
   "before": "2026-11-16/2026-12-24",
-  "after": "2026-12-27/2026-12-30"
+  "after": "2026-12-27/2026-12-31"
  },
  {
   "id": "wi-20261222--37.56_143.86",
@@ -25106,7 +24782,7 @@
   },
   "aoi_km2": 852.008,
   "before": "2026-11-12/2026-12-20",
-  "after": "2026-12-23/2026-12-30"
+  "after": "2026-12-23/2026-12-31"
  },
  {
   "id": "wi-20261222-49.50_-119.59",
@@ -25171,7 +24847,7 @@
   },
   "aoi_km2": 109.672,
   "before": "2026-11-12/2026-12-20",
-  "after": "2026-12-23/2026-12-30"
+  "after": "2026-12-23/2026-12-31"
  },
  {
   "id": "wi-20261214-40.35_-90.07",
@@ -25236,7 +24912,7 @@
   },
   "aoi_km2": 40.668,
   "before": "2026-11-04/2026-12-12",
-  "after": "2026-12-15/2026-12-30"
+  "after": "2026-12-15/2026-12-31"
  },
  {
   "id": "wi-20261213-49.03_-119.47",
@@ -25301,7 +24977,7 @@
   },
   "aoi_km2": 27.503,
   "before": "2026-11-03/2026-12-11",
-  "after": "2026-12-14/2026-12-30"
+  "after": "2026-12-14/2026-12-31"
  },
  {
   "id": "wi-20261213-33.97_-120.09",
@@ -25366,7 +25042,7 @@
   },
   "aoi_km2": 416.66,
   "before": "2026-11-03/2026-12-11",
-  "after": "2026-12-14/2026-12-30"
+  "after": "2026-12-14/2026-12-31"
  },
  {
   "id": "wi-20261209--34.06_150.82",
@@ -25431,7 +25107,7 @@
   },
   "aoi_km2": 30.883,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-30"
+  "after": "2026-12-10/2026-12-31"
  },
  {
   "id": "wi-20261209-52.26_1.62",
@@ -25496,7 +25172,7 @@
   },
   "aoi_km2": 25.197,
   "before": "2026-10-30/2026-12-07",
-  "after": "2026-12-10/2026-12-30"
+  "after": "2026-12-10/2026-12-31"
  },
  {
   "id": "wi-20261203-47.77_-119.61",
@@ -25561,7 +25237,7 @@
   },
   "aoi_km2": 906.756,
   "before": "2026-10-24/2026-12-01",
-  "after": "2026-12-04/2026-12-30"
+  "after": "2026-12-04/2026-12-31"
  },
  {
   "id": "wi-20261202-49.61_-119.78",
@@ -25626,7 +25302,7 @@
   },
   "aoi_km2": 25.201,
   "before": "2026-10-23/2026-11-30",
-  "after": "2026-12-03/2026-12-30"
+  "after": "2026-12-03/2026-12-31"
  },
  {
   "id": "wi-20261129--28.92_114.72",
@@ -25691,7 +25367,7 @@
   },
   "aoi_km2": 144.538,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-30"
+  "after": "2026-11-30/2026-12-31"
  },
  {
   "id": "wi-20261129-32.14_-94.31",
@@ -25756,7 +25432,7 @@
   },
   "aoi_km2": 903.041,
   "before": "2026-10-20/2026-11-27",
-  "after": "2026-11-30/2026-12-30"
+  "after": "2026-11-30/2026-12-31"
  },
  {
   "id": "wi-20261128--34.21_21.59",
@@ -25821,7 +25497,7 @@
   },
   "aoi_km2": 65.381,
   "before": "2026-10-19/2026-11-26",
-  "after": "2026-11-29/2026-12-30"
+  "after": "2026-11-29/2026-12-31"
  },
  {
   "id": "wi-20261125-37.40_-8.32",
@@ -25886,7 +25562,7 @@
   },
   "aoi_km2": 25.107,
   "before": "2026-10-16/2026-11-23",
-  "after": "2026-11-26/2026-12-30"
+  "after": "2026-11-26/2026-12-31"
  },
  {
   "id": "wi-20261124-38.47_-78.46",
@@ -25951,7 +25627,7 @@
   },
   "aoi_km2": 905.044,
   "before": "2026-10-15/2026-11-22",
-  "after": "2026-11-25/2026-12-30"
+  "after": "2026-11-25/2026-12-31"
  },
  {
   "id": "wi-20261121-36.50_-81.13",
@@ -26016,7 +25692,7 @@
   },
   "aoi_km2": 695.916,
   "before": "2026-10-12/2026-11-19",
-  "after": "2026-11-22/2026-12-30"
+  "after": "2026-11-22/2026-12-31"
  },
  {
   "id": "wi-20261120-36.17_-82.88",
@@ -26081,7 +25757,7 @@
   },
   "aoi_km2": 904.108,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-30"
+  "after": "2026-11-21/2026-12-31"
  },
  {
   "id": "wi-20261120--35.05_150.80",
@@ -26146,7 +25822,7 @@
   },
   "aoi_km2": 87.195,
   "before": "2026-10-11/2026-11-18",
-  "after": "2026-11-21/2026-12-30"
+  "after": "2026-11-21/2026-12-31"
  },
  {
   "id": "wi-20261119-36.21_-112.06",
