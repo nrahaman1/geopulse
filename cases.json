@@ -761,7 +761,7 @@
   ],
   "geometry_from": "news",
   "event_start": "2026-12-21",
-  "event_end": "2026-12-30",
+  "event_end": "2026-12-31",
   "place": "San Francisco Bay, Marin County",
   "country": "United States",
   "sources": [
@@ -791,10 +791,19 @@
     "date": "2026-12-30",
     "quote": "Heavy Rain Batters East Bay",
     "detail": "flash flooding already occurring in Rodeo, Hayward and along Interstate 880"
+   },
+   {
+    "kind": "news",
+    "url": "https://www.insurancejournal.com/news/west/2026/12/31/897642.htm",
+    "title": "Californians Turn to Disaster Apps to Navigate Flooding",
+    "outlet": "insurancejournal.com",
+    "date": "2026-12-31",
+    "quote": "Californians Turn to Disaster Apps to Navigate Flooding",
+    "detail": "Users of Watch Duty have viewed flood incidents 1.6 million times since alerts were added in June, and WET, which mostly focuses on Marin County, has been downloaded 40,000 times since that time. Watch Duty sent out a string of alerts when torrential rains triggered widespread flooding in an affluen"
    }
   ],
   "first_seen": "2026-12-22",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "score": 0.45,
   "confidence": "medium",
   "title": "Flood \u00b7 San Francisco Bay, Marin County, United States (2026-12-21)",
@@ -828,7 +837,7 @@
   },
   "aoi_km2": 903.883,
   "before": "2026-11-16/2026-12-16",
-  "after": "2026-12-21/2026-12-31",
+  "after": "2026-12-21/2027-01-01",
   "scenes": {
    "s1_before": 16,
    "s1_after": 6,
@@ -1160,7 +1169,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-26",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1213,6 +1222,74 @@
    "s1_before": 6,
    "s1_after": 0,
    "s2_before": 10,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "wi-20261226-5.84_26.91",
+  "hazard": "wildfire",
+  "lon": 26.9102,
+  "lat": 5.8385,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-26",
+  "event_end": "2027-01-01",
+  "place": "",
+  "country": "South Sudan, Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034788",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034788&episodeid=6&eventtype=WF",
+    "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
+    "date": "2026-12-26",
+    "detail": "Green impact for forestfire in 11121 ha"
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 South Sudan, Central African Republic (2026-12-26)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      26.84248,
+      5.77067
+     ],
+     [
+      26.97792,
+      5.77067
+     ],
+     [
+      26.97792,
+      5.90633
+     ],
+     [
+      26.84248,
+      5.90633
+     ],
+     [
+      26.84248,
+      5.77067
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.843,
+  "before": "2026-11-16/2026-12-24",
+  "after": "2026-12-28/2027-01-01",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 9,
    "s2_after": 1
   },
   "sensors": [
@@ -1447,7 +1524,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-25",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Ethiopia, South Sudan",
   "sources": [
@@ -1516,7 +1593,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-25",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -1653,7 +1730,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-24",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Ghana, Burkina Faso",
   "sources": [
@@ -1795,7 +1872,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-22",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -2000,7 +2077,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-18",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -2628,7 +2705,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Ethiopia, South Sudan",
   "sources": [
@@ -3090,7 +3167,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -4101,7 +4178,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-14",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-01",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -11355,6 +11432,80 @@
   },
   "sensors": [
    "s1"
+  ],
+  "status": "ready"
+ },
+ {
+  "id": "fl-20261126--31.42_-64.18",
+  "hazard": "flood",
+  "lon": -64.1834,
+  "lat": -31.4167,
+  "bbox": [
+   -64.3101,
+   -31.5251,
+   -64.0572,
+   -31.3083
+  ],
+  "geometry_from": "gdacs",
+  "event_start": "2026-11-26",
+  "event_end": "2026-12-31",
+  "place": "",
+  "country": "Argentina",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "FL1104305",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=13&eventtype=FL",
+    "title": "Flood in Argentina (Green alert)",
+    "date": "2026-11-26",
+    "detail": "Magnitude 0"
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Flood \u00b7 Argentina (2026-11-26)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -64.3101,
+      -31.5251
+     ],
+     [
+      -64.0572,
+      -31.5251
+     ],
+     [
+      -64.0572,
+      -31.3083
+     ],
+     [
+      -64.3101,
+      -31.3083
+     ],
+     [
+      -64.3101,
+      -31.5251
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 577.77,
+  "before": "2026-10-22/2026-11-21",
+  "after": "2026-12-21/2027-01-01",
+  "scenes": {
+   "s1_before": 9,
+   "s1_after": 3,
+   "s2_before": 10,
+   "s2_after": 1
+  },
+  "sensors": [
+   "s1",
+   "s2"
   ],
   "status": "ready"
  },
@@ -20812,6 +20963,80 @@
   "status": "ready"
  },
  {
+  "id": "fl-20261229-31.19_-81.99",
+  "hazard": "flood",
+  "lon": -81.9943569,
+  "lat": 31.1928547,
+  "bbox": [
+   -82.284328,
+   31.01063,
+   -81.731694,
+   31.373246
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-29",
+  "event_end": "2026-12-29",
+  "place": "Brantley County, Georgia",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.actionnewsjax.com/news/local/months-after-devastating-wildfire-brantley-county-faces-historic-satilla-river-flooding/GNJ32LGW4VEKXAAULGL3WVI5LQ/",
+    "title": "Months after devastating wildfire , Brantley County faces historic Satilla River flooding",
+    "outlet": "actionnewsjax.com",
+    "date": "2026-12-29",
+    "quote": "Historic flooding from the Satilla River is damaging dozens of homes across Southeast Georgia",
+    "detail": "threatening communities in Brantley County as water levels climb well above normal"
+   }
+  ],
+  "first_seen": "2026-12-30",
+  "updated": "2026-12-30",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Brantley County, Georgia, US (2026-12-29)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -82.15188,
+      31.0572
+     ],
+     [
+      -81.83684,
+      31.0572
+     ],
+     [
+      -81.83684,
+      31.32851
+     ],
+     [
+      -82.15188,
+      31.32851
+     ],
+     [
+      -82.15188,
+      31.0572
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 902.714,
+  "before": "2026-11-24/2026-12-24",
+  "after": "2026-12-29/2027-01-01",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 10,
+   "s2_after": 2
+  },
+  "sensors": [
+   "s2"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "fl-20261225--32.92_151.78",
   "hazard": "flood",
   "lon": 151.7795348,
@@ -23707,72 +23932,354 @@
   "status": "ready"
  },
  {
-  "id": "fl-20261229-31.19_-81.99",
+  "id": "wi-20261230-10.74_5.56",
+  "hazard": "wildfire",
+  "lon": 5.5597,
+  "lat": 10.7444,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-30",
+  "event_end": "2027-01-01",
+  "place": "",
+  "country": "Nigeria",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034812",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034812&episodeid=5&eventtype=WF",
+    "title": "Forest fires in Nigeria (Green alert)",
+    "date": "2026-12-30",
+    "detail": "Green impact for forestfire in 10879 ha"
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Nigeria (2026-12-30)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      5.49112,
+      10.67657
+     ],
+     [
+      5.62828,
+      10.67657
+     ],
+     [
+      5.62828,
+      10.81223
+     ],
+     [
+      5.49112,
+      10.81223
+     ],
+     [
+      5.49112,
+      10.67657
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.383,
+  "before": "2026-11-20/2026-12-28",
+  "after": "2027-01-01/2027-01-01",
+  "scenes": {
+   "s1_before": 10,
+   "s1_after": 0,
+   "s2_before": 21,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "wi-20261229--17.26_134.17",
+  "hazard": "wildfire",
+  "lon": 134.1682,
+  "lat": -17.2571,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-29",
+  "event_end": "2027-01-01",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034796",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034796&episodeid=6&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-29",
+    "detail": "Green impact for forestfire in 11237 ha"
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-29)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      134.09765,
+      -17.32493
+     ],
+     [
+      134.23875,
+      -17.32493
+     ],
+     [
+      134.23875,
+      -17.18927
+     ],
+     [
+      134.09765,
+      -17.18927
+     ],
+     [
+      134.09765,
+      -17.32493
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.138,
+  "before": "2026-11-19/2026-12-27",
+  "after": "2026-12-31/2027-01-01",
+  "scenes": {
+   "s1_before": 3,
+   "s1_after": 0,
+   "s2_before": 30,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "wi-20261229--22.47_132.49",
+  "hazard": "wildfire",
+  "lon": 132.4942,
+  "lat": -22.4675,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-29",
+  "event_end": "2027-01-01",
+  "place": "",
+  "country": "Australia",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034813",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034813&episodeid=7&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-29",
+    "detail": "Green impact for forestfire in 11290 ha"
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Australia (2026-12-29)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      132.42129,
+      -22.53533
+     ],
+     [
+      132.56711,
+      -22.53533
+     ],
+     [
+      132.56711,
+      -22.39967
+     ],
+     [
+      132.42129,
+      -22.39967
+     ],
+     [
+      132.42129,
+      -22.53533
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.646,
+  "before": "2026-11-19/2026-12-27",
+  "after": "2026-12-31/2027-01-01",
+  "scenes": {
+   "s1_before": 5,
+   "s1_after": 0,
+   "s2_before": 20,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "fl-20270101-34.42_-117.30",
   "hazard": "flood",
-  "lon": -81.9943569,
-  "lat": 31.1928547,
+  "lon": -117.3035971,
+  "lat": 34.4216656,
   "bbox": [
-   -82.284328,
-   31.01063,
-   -81.731694,
-   31.373246
+   -117.4398699,
+   34.3042373,
+   -117.2377603,
+   34.4714042
   ],
   "geometry_from": "news",
-  "event_start": "2026-12-29",
-  "event_end": "2026-12-29",
-  "place": "Brantley County, Georgia",
-  "country": "US",
+  "event_start": "2027-01-01",
+  "event_end": "2027-01-01",
+  "place": "Hesperia, San Bernardino County",
+  "country": "United States",
   "sources": [
    {
     "kind": "news",
-    "url": "https://www.actionnewsjax.com/news/local/months-after-devastating-wildfire-brantley-county-faces-historic-satilla-river-flooding/GNJ32LGW4VEKXAAULGL3WVI5LQ/",
-    "title": "Months after devastating wildfire , Brantley County faces historic Satilla River flooding",
-    "outlet": "actionnewsjax.com",
-    "date": "2026-12-29",
-    "quote": "Historic flooding from the Satilla River is damaging dozens of homes across Southeast Georgia",
-    "detail": "threatening communities in Brantley County as water levels climb well above normal"
+    "url": "https://cedarnews.net/newstasks/1388954/flash-flood-warning-issued-for-san-bernardino-county-california-3/",
+    "title": "Flash flood warning issued for San Bernardino County , California",
+    "outlet": "cedarnews.net",
+    "date": "2027-01-01",
+    "quote": "Trained weather spotters reported heavy rain in Hesperia near Lugo. Spotter reported multiple impassible roads, overflowing creeks, and ongoing flood rescues. Between 0.5 and 1.25 inches of rain have fallen. The expected rainfall rate is 0.5 to 0.75 inches in 1 hour. Flash flooding is already occurring.",
+    "detail": "Life threatening flash flooding of creeks and streams, urban areas, highways, streets and underpasses."
    }
   ],
-  "first_seen": "2026-12-30",
-  "updated": "2026-12-30",
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
   "score": 0.15,
   "confidence": "low",
-  "title": "Flood \u00b7 Brantley County, Georgia, US (2026-12-29)",
+  "title": "Flood \u00b7 Hesperia, San Bernardino County, United States (2027-01-01)",
   "task": "flood",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      -82.15188,
-      31.0572
+      -117.43987,
+      34.30424
      ],
      [
-      -81.83684,
-      31.0572
+      -117.23776,
+      34.30424
      ],
      [
-      -81.83684,
-      31.32851
+      -117.23776,
+      34.4714
      ],
      [
-      -82.15188,
-      31.32851
+      -117.43987,
+      34.4714
      ],
      [
-      -82.15188,
-      31.0572
+      -117.43987,
+      34.30424
      ]
     ]
    ]
   },
-  "aoi_km2": 902.714,
-  "before": "2026-11-24/2026-12-24",
-  "after": "2026-12-29/2027-01-01",
+  "aoi_km2": 344.383,
+  "before": "2026-11-27/2026-12-27",
+  "after": "2027-01-01/2027-01-01",
   "scenes": {
-   "s1_before": 3,
+   "s1_before": 10,
    "s1_after": 0,
    "s2_before": 10,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "fl-20261230-42.87_-84.90",
+  "hazard": "flood",
+  "lon": -84.9030517,
+  "lat": 42.8692006,
+  "bbox": [
+   -84.9260695,
+   42.8524425,
+   -84.867058,
+   42.8839195
+  ],
+  "geometry_from": "news",
+  "event_start": "2026-12-30",
+  "event_end": "2026-12-30",
+  "place": "Portland, Michigan",
+  "country": "US",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://www.wilx.com/2026/12/30/floods-tornadoes-wildfire-smoke-mid-michigans-extreme-weather-2026/",
+    "title": "Floods , tornadoes and wildfire smoke : Mid - Michigan extreme weather in 2026",
+    "outlet": "wilx.com",
+    "date": "2026-12-30",
+    "quote": "Ice jam floods downtown Portland basements",
+    "detail": "Floodwaters reached basements downtown."
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Flood \u00b7 Portland, Michigan, US (2026-12-30)",
+  "task": "flood",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -84.92721,
+      42.84557
+     ],
+     [
+      -84.86592,
+      42.84557
+     ],
+     [
+      -84.86592,
+      42.89079
+     ],
+     [
+      -84.92721,
+      42.89079
+     ],
+     [
+      -84.92721,
+      42.84557
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 25.157,
+  "before": "2026-11-25/2026-12-25",
+  "after": "2026-12-30/2027-01-01",
+  "scenes": {
+   "s1_before": 2,
+   "s1_after": 0,
+   "s2_before": 1,
    "s2_after": 0
   },
   "sensors": [
