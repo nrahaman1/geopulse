@@ -943,6 +943,74 @@
   "status": "ready"
  },
  {
+  "id": "wi-20261230-10.74_5.56",
+  "hazard": "wildfire",
+  "lon": 5.5597,
+  "lat": 10.7444,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-30",
+  "event_end": "2027-01-02",
+  "place": "",
+  "country": "Nigeria",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034812",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034812&episodeid=5&eventtype=WF",
+    "title": "Forest fires in Nigeria (Green alert)",
+    "date": "2026-12-30",
+    "detail": "Green impact for forestfire in 10879 ha"
+   }
+  ],
+  "first_seen": "2027-01-01",
+  "updated": "2027-01-01",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 Nigeria (2026-12-30)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      5.49112,
+      10.67657
+     ],
+     [
+      5.62828,
+      10.67657
+     ],
+     [
+      5.62828,
+      10.81223
+     ],
+     [
+      5.49112,
+      10.81223
+     ],
+     [
+      5.49112,
+      10.67657
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 225.383,
+  "before": "2026-11-20/2026-12-28",
+  "after": "2027-01-01/2027-01-02",
+  "scenes": {
+   "s1_before": 10,
+   "s1_after": 1,
+   "s2_before": 21,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1"
+  ],
+  "status": "ready"
+ },
+ {
   "id": "wi-20261229--17.26_134.17",
   "hazard": "wildfire",
   "lon": 134.1682,
@@ -950,7 +1018,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-29",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1253,7 +1321,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-26",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -1321,7 +1389,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-26",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -1608,7 +1676,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-25",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Ethiopia, South Sudan",
   "sources": [
@@ -1677,7 +1745,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-25",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "South Sudan",
   "sources": [
@@ -1746,7 +1814,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-25",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -1882,7 +1950,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-24",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Ghana, Burkina Faso",
   "sources": [
@@ -2024,7 +2092,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-22",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -2093,7 +2161,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-20",
-  "event_end": "2026-12-31",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "South Sudan, Central African Republic",
   "sources": [
@@ -2229,7 +2297,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-18",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -3319,7 +3387,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-16",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Central African Republic",
   "sources": [
@@ -4330,7 +4398,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-14",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Nigeria",
   "sources": [
@@ -23422,66 +23490,135 @@
   "status": "ready"
  },
  {
-  "id": "wi-20261230-10.74_5.56",
+  "id": "wi-20261231--16.43_132.46",
   "hazard": "wildfire",
-  "lon": 5.5597,
-  "lat": 10.7444,
+  "lon": 132.4578,
+  "lat": -16.432,
   "bbox": null,
   "geometry_from": "gdacs",
-  "event_start": "2026-12-30",
-  "event_end": "2027-01-01",
+  "event_start": "2026-12-31",
+  "event_end": "2027-01-02",
   "place": "",
-  "country": "Nigeria",
+  "country": "Australia",
   "sources": [
    {
     "kind": "gdacs",
-    "id": "WF1034812",
-    "url": "https://www.gdacs.org/report.aspx?eventid=1034812&episodeid=5&eventtype=WF",
-    "title": "Forest fires in Nigeria (Green alert)",
-    "date": "2026-12-30",
-    "detail": "Green impact for forestfire in 10879 ha"
+    "id": "WF1034835",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034835&episodeid=3&eventtype=WF",
+    "title": "Forest fires in Australia (Green alert)",
+    "date": "2026-12-31",
+    "detail": "Green impact for forestfire in 10740 ha"
    }
   ],
-  "first_seen": "2027-01-01",
-  "updated": "2027-01-01",
+  "first_seen": "2027-01-02",
+  "updated": "2027-01-02",
   "score": 0.35,
   "confidence": "medium",
-  "title": "Wildfire \u00b7 Nigeria (2026-12-30)",
+  "title": "Wildfire \u00b7 Australia (2026-12-31)",
   "task": "wildfire",
   "aoi": {
    "type": "Polygon",
    "coordinates": [
     [
      [
-      5.49112,
-      10.67657
+      132.38756,
+      -16.49983
      ],
      [
-      5.62828,
-      10.67657
+      132.52804,
+      -16.49983
      ],
      [
-      5.62828,
-      10.81223
+      132.52804,
+      -16.36417
      ],
      [
-      5.49112,
-      10.81223
+      132.38756,
+      -16.36417
      ],
      [
-      5.49112,
-      10.67657
+      132.38756,
+      -16.49983
      ]
     ]
    ]
   },
-  "aoi_km2": 225.383,
-  "before": "2026-11-20/2026-12-28",
-  "after": "2027-01-01/2027-01-02",
+  "aoi_km2": 225.471,
+  "before": "2026-11-21/2026-12-29",
+  "after": "2027-01-02/2027-01-02",
   "scenes": {
-   "s1_before": 10,
+   "s1_before": 3,
    "s1_after": 0,
-   "s2_before": 21,
+   "s2_before": 18,
+   "s2_after": 0
+  },
+  "sensors": [
+   "s1",
+   "s2"
+  ],
+  "status": "waiting for imagery"
+ },
+ {
+  "id": "wi-20261231-6.42_26.50",
+  "hazard": "wildfire",
+  "lon": 26.505,
+  "lat": 6.417,
+  "bbox": null,
+  "geometry_from": "gdacs",
+  "event_start": "2026-12-31",
+  "event_end": "2027-01-02",
+  "place": "",
+  "country": "South Sudan, Central African Republic",
+  "sources": [
+   {
+    "kind": "gdacs",
+    "id": "WF1034848",
+    "url": "https://www.gdacs.org/report.aspx?eventid=1034848&episodeid=1&eventtype=WF",
+    "title": "Forest fires in South Sudan, Central African Republic (Green alert)",
+    "date": "2026-12-31",
+    "detail": "Green impact for forestfire in 10350 ha"
+   }
+  ],
+  "first_seen": "2027-01-02",
+  "updated": "2027-01-02",
+  "score": 0.35,
+  "confidence": "medium",
+  "title": "Wildfire \u00b7 South Sudan, Central African Republic (2026-12-31)",
+  "task": "wildfire",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      26.4372,
+      6.34917
+     ],
+     [
+      26.5728,
+      6.34917
+     ],
+     [
+      26.5728,
+      6.48483
+     ],
+     [
+      26.4372,
+      6.48483
+     ],
+     [
+      26.4372,
+      6.34917
+     ]
+    ]
+   ]
+  },
+  "aoi_km2": 224.887,
+  "before": "2026-11-21/2026-12-29",
+  "after": "2027-01-02/2027-01-02",
+  "scenes": {
+   "s1_before": 6,
+   "s1_after": 0,
+   "s2_before": 11,
    "s2_after": 0
   },
   "sensors": [
@@ -23498,7 +23635,7 @@
   "bbox": null,
   "geometry_from": "gdacs",
   "event_start": "2026-12-29",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "",
   "country": "Australia",
   "sources": [
@@ -23572,7 +23709,7 @@
   ],
   "geometry_from": "news",
   "event_start": "2027-01-01",
-  "event_end": "2027-01-01",
+  "event_end": "2027-01-02",
   "place": "Hesperia, San Bernardino County",
   "country": "United States",
   "sources": [
@@ -23584,11 +23721,20 @@
     "date": "2027-01-01",
     "quote": "Trained weather spotters reported heavy rain in Hesperia near Lugo. Spotter reported multiple impassible roads, overflowing creeks, and ongoing flood rescues. Between 0.5 and 1.25 inches of rain have fallen. The expected rainfall rate is 0.5 to 0.75 inches in 1 hour. Flash flooding is already occurring.",
     "detail": "Life threatening flash flooding of creeks and streams, urban areas, highways, streets and underpasses."
+   },
+   {
+    "kind": "news",
+    "url": "https://www.nbclosangeles.com/weather-news/flash-flood-emergency-declared-as-mojave-river-overtops-levees-near-victorville/3988715/",
+    "title": "Flash flood emergency as Mojave River overtops levees near Victorville \u2013 NBC Los Angeles",
+    "outlet": "nbclosangeles.com",
+    "date": "2027-01-02",
+    "quote": "The National Weather Service issued a flash flood emergency Friday evening for Victorville, Hesperia and areas along the Mojave River in San Bernardino County after the river overtopped levees.",
+    "detail": "Residents in low-lying areas along the Mojave River were urged to immediately seek higher ground. Authorities advised residents against traveling unless they were fleeing an area threatened by flooding or were under an evacuation order. Motorists were warned not to drive through flooded roadways."
    }
   ],
   "first_seen": "2027-01-01",
-  "updated": "2027-01-01",
-  "score": 0.15,
+  "updated": "2027-01-02",
+  "score": 0.3,
   "confidence": "low",
   "title": "Flood \u00b7 Hesperia, San Bernardino County, United States (2027-01-01)",
   "task": "flood",
@@ -24237,6 +24383,68 @@
   "aoi_km2": 225.247,
   "before": "2026-10-09/2026-11-16",
   "after": "2026-11-26/2027-01-02"
+ },
+ {
+  "id": "wi-20270102-36.78_-3.40",
+  "hazard": "wildfire",
+  "lon": -3.3959177,
+  "lat": 36.7755224,
+  "bbox": [
+   -3.4284533,
+   36.7295573,
+   -3.3383352,
+   36.8220879
+  ],
+  "geometry_from": "news",
+  "event_start": "2027-01-02",
+  "event_end": "2027-01-02",
+  "place": "L\u00fajar, Granada",
+  "country": "Spain",
+  "sources": [
+   {
+    "kind": "news",
+    "url": "https://cedarnews.net/newstasks/1394462/wildfire-granada-prompts-evacuations-lujar-lagos-first/",
+    "title": "Granada wildfire prompts evacuations in L\u00fajar and Lagos , first forest fire declared in Andaluc\u00eda in 2027",
+    "outlet": "cedarnews.net",
+    "date": "2027-01-02",
+    "quote": "The first forest fire declared in Andaluc\u00eda in 2027 prompted preventive evacuations in L\u00fajar and Lagos.",
+    "detail": "preventive evacuations"
+   }
+  ],
+  "first_seen": "2027-01-02",
+  "updated": "2027-01-02",
+  "score": 0.15,
+  "confidence": "low",
+  "title": "Wildfire \u00b7 L\u00fajar, Granada, Spain (2027-01-02)",
+  "task": "wildfire",
+  "status": "too recent",
+  "aoi": {
+   "type": "Polygon",
+   "coordinates": [
+    [
+     [
+      -3.42845,
+      36.72956
+     ],
+     [
+      -3.33834,
+      36.72956
+     ],
+     [
+      -3.33834,
+      36.82209
+     ],
+     [
+      -3.42845,
+      36.82209
+     ],
+     [
+      -3.42845,
+      36.72956
+     ]
+    ]
+   ]
+  }
  },
  {
   "id": "wi-20261226-54.44_-1.89",
